@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>World RSS - News &amp; Current Affairs</title>
-    <dateCreated>2026-11-22</dateCreated>
+    <dateCreated>2026-11-29</dateCreated>
     <ownerName>israeli-rss-feeds</ownerName>
   </head>
   <body>
@@ -155,6 +155,7 @@
       <outline type="rss" text="GMA News Online / News" title="GMA News Online / News" xmlUrl="https://data.gmanews.tv/gno/rss/news/feed.xml" htmlUrl="http://www.gmanetwork.com/news/news/"/>
       <outline type="rss" text="INQUIRER.net" title="INQUIRER.net" xmlUrl="https://www.inquirer.net/fullfeed/" htmlUrl="http://www.inquirer.net/"/>
       <outline type="rss" text="Interaksyon" title="Interaksyon" xmlUrl="https://www.interaksyon.com/feed/" htmlUrl="https://interaksyon.philstar.com"/>
+      <outline type="rss" text="PhilNews.XYZ" title="PhilNews.XYZ" xmlUrl="https://www.philnews.xyz/feeds/posts/default?alt=rss" htmlUrl="https://www.philnews.xyz"/>
       <outline type="rss" text="philstar.com - RSS Headlines" title="philstar.com - RSS Headlines" xmlUrl="https://www.philstar.com/rss/headlines" htmlUrl="https://www.philstar.com/rss/headlines"/>
       <outline type="rss" text="TechPinas : Philippines&#x27; Technology News, Tips and Reviews Blog" title="TechPinas : Philippines&#x27; Technology News, Tips and Reviews Blog" xmlUrl="http://feeds.feedburner.com/Techpinas" htmlUrl="http://www.techpinas.com/"/>
       <outline type="rss" text="Top Gear: The Philippine authority on cars and the automotive industry" title="Top Gear: The Philippine authority on cars and the automotive industry" xmlUrl="https://www.topgear.com.ph/feed/rss1" htmlUrl="https://www.topgear.com.ph"/>

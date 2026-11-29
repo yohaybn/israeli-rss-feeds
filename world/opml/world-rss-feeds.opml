@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>World RSS Feeds (verified, from plenaryapp/awesome-rss-feeds)</title>
-    <dateCreated>2026-11-22</dateCreated>
+    <dateCreated>2026-11-29</dateCreated>
     <ownerName>israeli-rss-feeds</ownerName>
   </head>
   <body>
@@ -155,6 +155,7 @@
       <outline type="rss" text="GMA News Online / News" title="GMA News Online / News" xmlUrl="https://data.gmanews.tv/gno/rss/news/feed.xml" htmlUrl="http://www.gmanetwork.com/news/news/"/>
       <outline type="rss" text="INQUIRER.net" title="INQUIRER.net" xmlUrl="https://www.inquirer.net/fullfeed/" htmlUrl="http://www.inquirer.net/"/>
       <outline type="rss" text="Interaksyon" title="Interaksyon" xmlUrl="https://www.interaksyon.com/feed/" htmlUrl="https://interaksyon.philstar.com"/>
+      <outline type="rss" text="PhilNews.XYZ" title="PhilNews.XYZ" xmlUrl="https://www.philnews.xyz/feeds/posts/default?alt=rss" htmlUrl="https://www.philnews.xyz"/>
       <outline type="rss" text="philstar.com - RSS Headlines" title="philstar.com - RSS Headlines" xmlUrl="https://www.philstar.com/rss/headlines" htmlUrl="https://www.philstar.com/rss/headlines"/>
       <outline type="rss" text="TechPinas : Philippines&#x27; Technology News, Tips and Reviews Blog" title="TechPinas : Philippines&#x27; Technology News, Tips and Reviews Blog" xmlUrl="http://feeds.feedburner.com/Techpinas" htmlUrl="http://www.techpinas.com/"/>
       <outline type="rss" text="Top Gear: The Philippine authority on cars and the automotive industry" title="Top Gear: The Philippine authority on cars and the automotive industry" xmlUrl="https://www.topgear.com.ph/feed/rss1" htmlUrl="https://www.topgear.com.ph"/>
@@ -236,7 +237,6 @@
       <outline type="rss" text="Daring Fireball" title="Daring Fireball" xmlUrl="https://daringfireball.net/feeds/main" htmlUrl="https://daringfireball.net/"/>
       <outline type="rss" text="Darknet – Hacking Tools, Hacker News &amp; Cyber Security" title="Darknet – Hacking Tools, Hacker News &amp; Cyber Security" xmlUrl="http://feeds.feedburner.com/darknethackers" htmlUrl="https://www.darknet.org.uk"/>
       <outline type="rss" text="David Walsh Blog" title="David Walsh Blog" xmlUrl="https://davidwalsh.name/feed" htmlUrl="https://davidwalsh.name"/>
-      <outline type="rss" text="Developing Android Apps" title="Developing Android Apps" xmlUrl="https://www.reddit.com/r/androiddev.rss" htmlUrl="https://www.reddit.com/r/androiddev"/>
       <outline type="rss" text="Droid Life – Opinionated Android news." title="Droid Life – Opinionated Android news." xmlUrl="https://www.droid-life.com/feed/" htmlUrl="https://www.droid-life.com/"/>
       <outline type="rss" text="Engadget - Technology News &amp; Expert Reviews" title="Engadget - Technology News &amp; Expert Reviews" xmlUrl="https://www.engadget.com/rss.xml" htmlUrl="https://www.engadget.com/"/>
       <outline type="rss" text="Engineering at Meta" title="Engineering at Meta" xmlUrl="https://engineering.fb.com/feed/" htmlUrl="https://engineering.fb.com/"/>
@@ -383,7 +383,6 @@
       <outline type="rss" text="Kooora" title="Kooora" xmlUrl="https://feeds.footballco.com/kooora/feed/6p5bsxot7te8yick" htmlUrl="https://www.kooora.com/"/>
       <outline type="rss" text="NDTV News Search Records Found 1000" title="NDTV News Search Records Found 1000" xmlUrl="http://feeds.feedburner.com/ndtvsports-cricket" htmlUrl="https://www.ndtv.com/"/>
       <outline type="rss" text="NYT &gt; Sports &gt; Soccer" title="NYT &gt; Sports &gt; Soccer" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Soccer.xml" htmlUrl="https://www.nytimes.com/section/sports/soccer"/>
-      <outline type="rss" text="NYT &gt; Sports &gt; Tennis" title="NYT &gt; Sports &gt; Tennis" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Tennis.xml" htmlUrl="https://www.nytimes.com/section/sports/tennis"/>
       <outline type="rss" text="Pakistan Cricket" title="Pakistan Cricket" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCiWrjBhlICf_L_RK5y6Vrxw" htmlUrl="https://www.youtube.com/channel/UCiWrjBhlICf_L_RK5y6Vrxw"/>
       <outline type="rss" text="Perfect Tennis" title="Perfect Tennis" xmlUrl="https://www.perfect-tennis.com/feed/" htmlUrl="https://www.perfect-tennis.com"/>
       <outline type="rss" text="Reddit Sports" title="Reddit Sports" xmlUrl="https://www.reddit.com/r/sports.rss" htmlUrl="https://www.reddit.com/r/sports"/>
@@ -511,7 +510,6 @@
       <outline type="rss" text="The Ancient Gaming Noob" title="The Ancient Gaming Noob" xmlUrl="http://feeds.feedburner.com/TheAncientGamingNoob" htmlUrl="https://tagn.wordpress.com"/>
       <outline type="rss" text="The Escapist" title="The Escapist" xmlUrl="https://www.escapistmagazine.com/v2/feed/" htmlUrl="https://www.escapistmagazine.com/"/>
       <outline type="rss" text="The Week in Chess" title="The Week in Chess" xmlUrl="https://theweekinchess.com/twic-rss-feed" htmlUrl="https://theweekinchess.com/"/>
-      <outline type="rss" text="TouchArcade - iPhone, iPad, Android Games Forum" title="TouchArcade - iPhone, iPad, Android Games Forum" xmlUrl="https://toucharcade.com/community/forums/-/index.rss" htmlUrl="https://toucharcade.com/community/"/>
     </outline>
     <outline text="Food &amp; Cooking" title="Food &amp; Cooking">
       <outline type="rss" text="Binging with Babish" title="Binging with Babish" xmlUrl="https://www.youtube.com/feeds/videos.xml?user=bgfilms" htmlUrl="https://www.youtube.com/channel/UCJHA_jMfCvEnv-3kRjTCQXw"/>
@@ -592,8 +590,8 @@
       <outline type="rss" text="IKEA Hackers" title="IKEA Hackers" xmlUrl="https://ikeahackers.net/feed" htmlUrl="https://ikeahackers.net"/>
       <outline type="rss" text="In My Own Style" title="In My Own Style" xmlUrl="https://inmyownstyle.com/feed" htmlUrl="https://inmyownstyle.com/"/>
       <outline type="rss" text="Interior Design (Interior Architecture)" title="Interior Design (Interior Architecture)" xmlUrl="https://www.reddit.com/r/InteriorDesign/.rss" htmlUrl="https://www.reddit.com/r/InteriorDesign/"/>
-      <outline type="rss" text="Interior design | Dezeen" title="Interior design | Dezeen" xmlUrl="https://www.dezeen.com/interiors/feed/" htmlUrl="http://InteriordesignstoriesfromDezeenmagazine"/>
-      <outline type="rss" text="Latest from Ideal Home in News" title="Latest from Ideal Home in News" xmlUrl="https://www.idealhome.co.uk/feed" htmlUrl="https://www.idealhome.co.uk/feed"/>
+      <outline type="rss" text="Interior design | Dezeen" title="Interior design | Dezeen" xmlUrl="https://www.dezeen.com/interiors/feed/" htmlUrl="https://www.dezeen.com/interiors/"/>
+      <outline type="rss" text="Latest from Ideal Home in News" title="Latest from Ideal Home in News" xmlUrl="https://www.idealhome.co.uk/feed" htmlUrl="https://www.idealhome.co.uk"/>
       <outline type="rss" text="Living Big In A Tiny House" title="Living Big In A Tiny House" xmlUrl="https://www.youtube.com/feeds/videos.xml?user=livingbigtinyhouse" htmlUrl="https://www.youtube.com/channel/UCoNTMWgGuXtGPLv9UeJZwBw"/>
       <outline type="rss" text="MakeUseOf" title="MakeUseOf" xmlUrl="https://www.makeuseof.com/feed/" htmlUrl="https://www.makeuseof.com"/>
       <outline type="rss" text="Property News Arabic" title="Property News Arabic" xmlUrl="https://www.propertynewsarabic.com/feed/" htmlUrl="https://www.propertynewsarabic.com/"/>

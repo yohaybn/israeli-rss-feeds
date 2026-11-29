@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>World RSS - Gaming</title>
-    <dateCreated>2026-11-22</dateCreated>
+    <dateCreated>2026-11-29</dateCreated>
     <ownerName>israeli-rss-feeds</ownerName>
   </head>
   <body>
@@ -32,7 +32,6 @@
       <outline type="rss" text="The Ancient Gaming Noob" title="The Ancient Gaming Noob" xmlUrl="http://feeds.feedburner.com/TheAncientGamingNoob" htmlUrl="https://tagn.wordpress.com"/>
       <outline type="rss" text="The Escapist" title="The Escapist" xmlUrl="https://www.escapistmagazine.com/v2/feed/" htmlUrl="https://www.escapistmagazine.com/"/>
       <outline type="rss" text="The Week in Chess" title="The Week in Chess" xmlUrl="https://theweekinchess.com/twic-rss-feed" htmlUrl="https://theweekinchess.com/"/>
-      <outline type="rss" text="TouchArcade - iPhone, iPad, Android Games Forum" title="TouchArcade - iPhone, iPad, Android Games Forum" xmlUrl="https://toucharcade.com/community/forums/-/index.rss" htmlUrl="https://toucharcade.com/community/"/>
     </outline>
   </body>
 </opml>

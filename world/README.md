@@ -37,19 +37,19 @@
 ## הקטלוג
 
 <!-- catalog:start -->
-**696 פידים מאומתים ב-18 מתוך 21 קטגוריות** (עודכן 2026-11-22; 229 פידים מהמקור נפסלו בבדיקה - הפירוט ב-[`FEEDS-STATUS.md`](FEEDS-STATUS.md)).
+**694 פידים מאומתים ב-18 מתוך 21 קטגוריות** (עודכן 2026-11-29; 231 פידים מהמקור נפסלו בבדיקה - הפירוט ב-[`FEEDS-STATUS.md`](FEEDS-STATUS.md)).
 
 | קטגוריה | פידים | קטגוריות במקור |
 |---|---|---|
-| חדשות ואקטואליה (News & Current Affairs) | 194 | News, כל קובצי המדינות, רשימה ידנית (curated.json) |
-| טכנולוגיה וגאדג'טים (Technology & Gadgets) | 102 | Tech, Android, Apple, Programming, Android Development, iOS Development, Web Development, UI - UX, Cyber security, רשימה ידנית (curated.json) |
+| חדשות ואקטואליה (News & Current Affairs) | 195 | News, כל קובצי המדינות, רשימה ידנית (curated.json) |
+| טכנולוגיה וגאדג'טים (Technology & Gadgets) | 101 | Tech, Android, Apple, Programming, Android Development, iOS Development, Web Development, UI - UX, Cyber security, רשימה ידנית (curated.json) |
 | כלכלה ועסקים (Economy & Business) | 52 | Business & Economy, Startups, Personal finance, Cryptocurrency, רשימה ידנית (curated.json) |
-| ספורט (Sports) | 36 | Sports, Football, Cricket, Tennis, רשימה ידנית (curated.json) |
+| ספורט (Sports) | 35 | Sports, Football, Cricket, Tennis, רשימה ידנית (curated.json) |
 | תרבות ופנאי (Culture & Entertainment) | 24 | Movies, Television, Books, History, Photography, רשימה ידנית (curated.json) |
 | בריאות ורפואה (Health & Medicine) | 2 | רשימה ידנית (curated.json) |
 | מדע וסביבה (Science & Environment) | 49 | Science, Space, Environment, Nature, Animal & Wildlife, רשימה ידנית (curated.json) |
 | מוזיקה (Music) | 4 | Music, רשימה ידנית (curated.json) |
-| גיימינג (Gaming) | 26 | Gaming, Chess, רשימה ידנית (curated.json) |
+| גיימינג (Gaming) | 25 | Gaming, Chess, רשימה ידנית (curated.json) |
 | אוכל וקולינריה (Food & Cooking) | 14 | Food, רשימה ידנית (curated.json) |
 | תיירות ופנאי (Travel & Leisure) | 9 | Travel, רשימה ידנית (curated.json) |
 | רכב ותחבורה (Cars & Transportation) | 14 | Cars, רשימה ידנית (curated.json) |
@@ -215,6 +215,7 @@
 | [GMA News Online / News](https://data.gmanews.tv/gno/rss/news/feed.xml) | gmanetwork.com | en | Country: Philippines |
 | [INQUIRER.net](https://www.inquirer.net/fullfeed/) | inquirer.net | en | Country: Philippines |
 | [Interaksyon](https://www.interaksyon.com/feed/) | interaksyon.philstar.com | en | Country: Philippines |
+| [PhilNews.XYZ](https://www.philnews.xyz/feeds/posts/default?alt=rss) | philnews.xyz | en | Country: Philippines |
 | [philstar.com - RSS Headlines](https://www.philstar.com/rss/headlines) | philstar.com | en | Country: Philippines |
 | [TechPinas : Philippines' Technology News, Tips and Reviews Blog](http://feeds.feedburner.com/Techpinas) | techpinas.com | en | Country: Philippines |
 | [Top Gear: The Philippine authority on cars and the automotive industry](https://www.topgear.com.ph/feed/rss1) | topgear.com.ph | en | Country: Philippines |
@@ -299,7 +300,6 @@
 | [Daring Fireball](https://daringfireball.net/feeds/main) | daringfireball.net | en | Apple |
 | [Darknet – Hacking Tools, Hacker News & Cyber Security](http://feeds.feedburner.com/darknethackers) | darknet.org.uk | en | Cyber security |
 | [David Walsh Blog](https://davidwalsh.name/feed) | davidwalsh.name | en | Web Development |
-| [Developing Android Apps](https://www.reddit.com/r/androiddev.rss) | reddit.com | en | Android Development |
 | [Droid Life – Opinionated Android news.](https://www.droid-life.com/feed/) | droid-life.com | en | Android |
 | [Engadget - Technology News & Expert Reviews](https://www.engadget.com/rss.xml) | engadget.com | en | Tech |
 | [Engineering at Meta](https://engineering.fb.com/feed/) | engineering.fb.com | en | Programming |
@@ -452,7 +452,6 @@
 | [Kooora](https://feeds.footballco.com/kooora/feed/6p5bsxot7te8yick) | kooora.com | ar | Curated |
 | [NDTV News Search Records Found 1000](http://feeds.feedburner.com/ndtvsports-cricket) | ndtv.com | en | Cricket |
 | [NYT > Sports > Soccer](https://rss.nytimes.com/services/xml/rss/nyt/Soccer.xml) | nytimes.com | en | Football |
-| [NYT > Sports > Tennis](https://rss.nytimes.com/services/xml/rss/nyt/Tennis.xml) | nytimes.com | en | Tennis |
 | [Pakistan Cricket](https://www.youtube.com/feeds/videos.xml?channel_id=UCiWrjBhlICf_L_RK5y6Vrxw) | youtube.com | en | Cricket |
 | [Perfect Tennis](https://www.perfect-tennis.com/feed/) | perfect-tennis.com | en | Tennis |
 | [Reddit Sports](https://www.reddit.com/r/sports.rss) | reddit.com | en | Sports |
@@ -595,7 +594,6 @@
 | [The Ancient Gaming Noob](http://feeds.feedburner.com/TheAncientGamingNoob) | tagn.wordpress.com | en | Gaming |
 | [The Escapist](https://www.escapistmagazine.com/v2/feed/) | escapistmagazine.com | en | Gaming |
 | [The Week in Chess](https://theweekinchess.com/twic-rss-feed) | theweekinchess.com | en | Chess |
-| [TouchArcade - iPhone, iPad, Android Games Forum](https://toucharcade.com/community/forums/-/index.rss) | toucharcade.com | en | Gaming |
 
 ### אוכל וקולינריה (Food & Cooking)
 
@@ -691,7 +689,7 @@
 | [IKEA Hackers](https://ikeahackers.net/feed) | ikeahackers.net | en | DIY |
 | [In My Own Style](https://inmyownstyle.com/feed) | inmyownstyle.com | en | Interior design |
 | [Interior Design (Interior Architecture)](https://www.reddit.com/r/InteriorDesign/.rss) | reddit.com | en | Interior design |
-| [Interior design \| Dezeen](https://www.dezeen.com/interiors/feed/) | interiordesignstoriesfromdezeenmagazine | en | Interior design |
+| [Interior design \| Dezeen](https://www.dezeen.com/interiors/feed/) | dezeen.com | en | Interior design |
 | [Latest from Ideal Home in News](https://www.idealhome.co.uk/feed) | idealhome.co.uk | en | Interior design |
 | [Living Big In A Tiny House](https://www.youtube.com/feeds/videos.xml?user=livingbigtinyhouse) | youtube.com | en | Architecture |
 | [MakeUseOf](https://www.makeuseof.com/feed/) | makeuseof.com | en | DIY |

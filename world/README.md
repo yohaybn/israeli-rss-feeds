@@ -37,31 +37,31 @@
 ## הקטלוג
 
 <!-- catalog:start -->
-**694 פידים מאומתים ב-18 מתוך 21 קטגוריות** (עודכן 2026-11-29; 231 פידים מהמקור נפסלו בבדיקה - הפירוט ב-[`FEEDS-STATUS.md`](FEEDS-STATUS.md)).
+**692 פידים מאומתים ב-18 מתוך 21 קטגוריות** (עודכן 2026-12-06; 233 פידים מהמקור נפסלו בבדיקה - הפירוט ב-[`FEEDS-STATUS.md`](FEEDS-STATUS.md)).
 
 | קטגוריה | פידים | קטגוריות במקור |
 |---|---|---|
-| חדשות ואקטואליה (News & Current Affairs) | 195 | News, כל קובצי המדינות, רשימה ידנית (curated.json) |
-| טכנולוגיה וגאדג'טים (Technology & Gadgets) | 101 | Tech, Android, Apple, Programming, Android Development, iOS Development, Web Development, UI - UX, Cyber security, רשימה ידנית (curated.json) |
+| חדשות ואקטואליה (News & Current Affairs) | 196 | News, כל קובצי המדינות, רשימה ידנית (curated.json) |
+| טכנולוגיה וגאדג'טים (Technology & Gadgets) | 99 | Tech, Android, Apple, Programming, Android Development, iOS Development, Web Development, UI - UX, Cyber security, רשימה ידנית (curated.json) |
 | כלכלה ועסקים (Economy & Business) | 52 | Business & Economy, Startups, Personal finance, Cryptocurrency, רשימה ידנית (curated.json) |
 | ספורט (Sports) | 35 | Sports, Football, Cricket, Tennis, רשימה ידנית (curated.json) |
-| תרבות ופנאי (Culture & Entertainment) | 24 | Movies, Television, Books, History, Photography, רשימה ידנית (curated.json) |
+| תרבות ופנאי (Culture & Entertainment) | 23 | Movies, Television, Books, History, Photography, רשימה ידנית (curated.json) |
 | בריאות ורפואה (Health & Medicine) | 2 | רשימה ידנית (curated.json) |
 | מדע וסביבה (Science & Environment) | 49 | Science, Space, Environment, Nature, Animal & Wildlife, רשימה ידנית (curated.json) |
 | מוזיקה (Music) | 4 | Music, רשימה ידנית (curated.json) |
-| גיימינג (Gaming) | 25 | Gaming, Chess, רשימה ידנית (curated.json) |
+| גיימינג (Gaming) | 26 | Gaming, Chess, רשימה ידנית (curated.json) |
 | אוכל וקולינריה (Food & Cooking) | 14 | Food, רשימה ידנית (curated.json) |
-| תיירות ופנאי (Travel & Leisure) | 9 | Travel, רשימה ידנית (curated.json) |
+| תיירות ופנאי (Travel & Leisure) | 10 | Travel, רשימה ידנית (curated.json) |
 | רכב ותחבורה (Cars & Transportation) | 14 | Cars, רשימה ידנית (curated.json) |
 | אופנה ולייף סטייל (Fashion & Lifestyle) | 14 | Fashion, Beauty, רשימה ידנית (curated.json) |
 | נדל"ן ועיצוב הבית (Real Estate & Home Design) | 31 | Interior design, Architecture, DIY, רשימה ידנית (curated.json) |
 | הורות ומשפחה (Parenting & Family) | 0 | - |
 | דעה וטורים אישיים (Opinion & Personal Columns) | 3 | רשימה ידנית (curated.json) |
-| פודקאסטים (Podcasts) | 75 | כל פיד עם פרקי אודיו, מכל נושא, רשימה ידנית (curated.json) |
+| פודקאסטים (Podcasts) | 74 | כל פיד עם פרקי אודיו, מכל נושא, רשימה ידנית (curated.json) |
 | קריירה ועבודה (Career & Work) | 0 | - |
 | צרכנות ומבצעים (Consumer & Deals) | 0 | - |
 | תרבות דיגיטלית ורשת (Digital Culture & Web) | 24 | Funny, Memes, רשימה ידנית (curated.json) |
-| בינה מלאכותית (Artificial Intelligence) | 23 | רשימה ידנית (curated.json) |
+| בינה מלאכותית (Artificial Intelligence) | 22 | רשימה ידנית (curated.json) |
 
 ### חדשות ואקטואליה (News & Current Affairs)
 
@@ -192,6 +192,7 @@
 | [News On Japan](http://www.newsonjapan.com/rss/top.xml) | newsonjapan.com | ja | Country: Japan |
 | [NYT > Japan](https://www.nytimes.com/svc/collections/v1/publish/http://www.nytimes.com/topic/destination/japan/rss.xml) | nytimes.com | en | Country: Japan |
 | [朝日新聞デジタル](http://rss.asahi.com/rss/asahi/newsheadlines.rdf) | asahi.com | ja | Country: Japan |
+| [DVB Multimedia Group](http://www.dvb.no/feed) | burmese.dvb.no | my | Country: Myanmar (Burma) |
 | [24 Horas](https://24-horas.mx/feed/) | 24-horas.mx | es | Country: Mexico |
 | [8 Columnas](https://8columnas.com.mx/feed/) | 8columnas.com.mx | es | Country: Mexico |
 | [DEBATE](https://www.debate.com.mx/rss/feed.xml) | debate.com.mx | es | Country: Mexico |
@@ -233,7 +234,7 @@
 | [RMF24.pl](https://www.rmf24.pl/feed) | rmf24.pl | pl | Country: Poland |
 | [www.wirtualnemedia.pl](https://www.wirtualnemedia.pl/rss/wirtualnemedia_rss.xml) | wirtualnemedia.pl | pl | Country: Poland |
 | [Lenta.ru : Новости](https://lenta.ru/rss) | lenta.ru | ru | Country: Russia |
-| [PravdaReport](https://www.pravdareport.com/export.xml) | english.pravda.ru | en | Country: Russia |
+| [PravdaReport](https://pravdareport.com/export.xml) | pravdareport.com | en | Country: Russia |
 | [RT - Daily news](https://www.rt.com/rss/) | rt-english.com | en | Country: Russia |
 | [TASS](https://tass.com/rss/v2.xml) | tass.com | en | Country: Russia |
 | [The Moscow Times - Independent News From Russia](https://www.themoscowtimes.com/rss/news) | themoscowtimes.com | en | Country: Russia |
@@ -313,7 +314,6 @@
 | [inessential.com](https://inessential.com/xml/rss.xml) | inessential.com | en | iOS Development |
 | [InfoQ](https://feed.infoq.com) | infoq.com | en | Programming |
 | [iXBT](https://www.ixbt.com/export/news.rss) | ixbt.com | ru | Curated |
-| [Jake Wharton](https://jakewharton.com/atom.xml) | jakewharton.com | en | Android Development |
 | [JUST™ Creative](https://feeds.feedburner.com/JustCreativeDesignBlog) | justcreative.com | en | UI - UX |
 | [Krebs on Security](https://krebsonsecurity.com/feed/) | krebsonsecurity.com | en | Cyber security |
 | [Latest from Android Central](http://feeds.androidcentral.com/androidcentral) | androidcentral.com | en | Android |
@@ -340,7 +340,6 @@
 | [r/iPhone](https://www.reddit.com/r/iphone/.rss) | reddit.com | en | Apple |
 | [ReadWrite](https://readwrite.com/feed/) | readwrite.com | en | Tech |
 | [Schneier on Security](http://www.schneier.com/blog/index.rdf) | schneier.com | en | Cyber security |
-| [Scott Hanselman's Blog](http://feeds.hanselman.com/ScottHanselman) | hanselman.com | en | Programming |
 | [Scripting News](http://scripting.com/rss.xml) | scripting.com | en | Programming |
 | [Security Affairs](http://securityaffairs.co/wordpress/feed) | securityaffairs.com | en | Cyber security |
 | [Slashdot](https://rss.slashdot.org/Slashdot/slashdotMain) | slashdot.org | en | Tech |
@@ -353,7 +352,7 @@
 | [Tech-wd](https://www.tech-wd.com/wd/feed/) | tech-wd.com | ar | Curated |
 | [Technical Information Security Content & Discussion](https://www.reddit.com/r/netsec/.rss) | reddit.com | en | Cyber security |
 | [The Airbnb Tech Blog - Medium](https://medium.com/feed/airbnb-engineering) | medium.com | en | Programming |
-| [The GitHub Blog](https://github.blog/feed/) | github.blog | en | Programming |
+| [The GitHub Blog](https://github.blog/feed/) | blog.github.com | en | Programming |
 | [The Hacker News](http://thehackernews.com/feeds/posts/default) | thehackernews.com | en | Cyber security |
 | [The JetBrains Blog](https://blog.jetbrains.com/feed/) | blog.jetbrains.com | en | Programming |
 | [The Keyword](https://blog.google/rss/) | blog.google | en | Tech |
@@ -402,7 +401,7 @@
 | [Inc.com](https://www.inc.com/rss/) | inc.com | en | Startups |
 | [INCRYPTED](https://incrypted.net/feed/) | incrypted.com | ru | Cryptocurrency |
 | [Kommersant](https://www.kommersant.ru/RSS/news.xml) | kommersant.ru | ru | Curated |
-| [Kraken Blog](https://blog.kraken.com/feed) | blog.kraken.com | en | Cryptocurrency |
+| [Kraken Blog](https://blog.kraken.com/feed/) | blog.kraken.com | en | Cryptocurrency |
 | [Making Sense Of Cents](https://www.makingsenseofcents.com/feed) | makingsenseofcents.com | en | Personal finance |
 | [Marie Forleo](https://www.youtube.com/feeds/videos.xml?user=marieforleo) | youtube.com | en | Startups |
 | [Money Crashers](https://www.moneycrashers.com/feed/) | moneycrashers.com | en | Personal finance |
@@ -490,7 +489,6 @@
 | [PetaPixel](https://petapixel.com/feed/) | petapixel.com | en | Photography |
 | [Raseef22](https://raseef22.net/feed) | raseef22.net | ar | Curated |
 | [So many books, so little time](https://www.reddit.com/r/books/.rss) | reddit.com | en | Books |
-| [Strobist](http://feeds.feedburner.com/blogspot/WOBq) | strobist.blogspot.com | en | Photography |
 | [TVLine - All TV. No Interference. TV News & Spoilers by TVLine](https://www.tvline.com/feed/) | tvline.com | en | Television |
 | [Variety](https://variety.com/feed/) | variety.com | en | Movies |
 | [📺Television News and Discussion](https://www.reddit.com/r/television/.rss) | reddit.com | en | Television |
@@ -572,6 +570,7 @@
 | [agadmator's Chess Channel](https://www.youtube.com/feeds/videos.xml?channel_id=UCL5YbN5WLFD8dLIegT5QAbA) | youtube.com | en | Chess |
 | [Better Chess](https://betterchess.net/feed/) | betterchess.net | en | Chess |
 | [Chess News](https://en.chessbase.com/feed) | en.chessbase.com | en | Chess |
+| [Chess Talk](https://www.youtube.com/feeds/videos.xml?channel_id=UC6HDXr-sNPnWLF_Q-y3KduA) | youtube.com | en | Chess |
 | [Chess \| The Guardian](https://www.theguardian.com/sport/chess/rss) | theguardian.com | en | Chess |
 | [Chess.com](https://www.youtube.com/feeds/videos.xml?user=wwwChesscom) | youtube.com | en | Chess |
 | [Chess.com News](https://www.chess.com/rss/news) | chess.com | en | Chess |
@@ -625,6 +624,7 @@
 | [NYT > Travel](https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml) | nytimes.com | en | Travel |
 | [TFIL (Traveling to EVERY COUNTRY in A-Z Order)](https://www.youtube.com/feeds/videos.xml?user=ECastee) | youtube.com | en | Travel |
 | [The Points Guy Articles](http://feeds.feedburner.com/thepointsguy) | thepointsguy.com | en | Travel |
+| [Travel Blog -](https://www.nomadicmatt.com/travel-blog/feed/) | nomadicmatt.com | en | Travel |
 | [Travel Dudes](https://traveldudes.com/feed/) | traveldudes.com | en | Travel |
 | [Travel \| The Guardian](https://www.theguardian.com/uk/travel/rss) | theguardian.com | en | Travel |
 
@@ -781,7 +781,6 @@
 | [the memory palace](http://feeds.thememorypalace.us/thememorypalace) | thememorypalace.us | en | History |
 | [The Ramsey Show](https://daveramsey.libsyn.com/rss) | ramseysolutions.com | en | Personal finance |
 | [The Stack Overflow Podcast](https://feeds.simplecast.com/XA_851k3) | art19.com | en | Programming |
-| [The Stacking Benjamins Show](https://feeds.megaphone.fm/stacking-benjamins) | art19.com | en | Personal finance |
 | [The Startup Junkies Podcast](https://startupjunkie.libsyn.com/rss) | startupjunkie.org | en | Startups |
 | [The Tim Ferriss Show](https://rss.art19.com/tim-ferriss-show) | tim.blog | en | Startups |
 | [The Vergecast](https://feeds.megaphone.fm/vergecast) | theverge.com | en | Tech |
@@ -845,5 +844,4 @@
 | [TechCrunch AI](https://techcrunch.com/category/artificial-intelligence/feed/) | techcrunch.com | en | Curated |
 | [The Decoder](https://the-decoder.com/feed/) | the-decoder.com | en | Curated |
 | [The Verge AI](https://www.theverge.com/rss/ai-artificial-intelligence/index.xml) | theverge.com | en | Curated |
-| [VentureBeat AI](https://venturebeat.com/category/ai/feed) | venturebeat.com | en | Curated |
 <!-- catalog:end -->

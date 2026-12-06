@@ -1,20 +1,18 @@
-# World feeds status - 2026-11-29
+# World feeds status - 2026-12-06
 
-Candidates (upstream + curated): 925 unique feeds. In catalog: 694. Rejected: 231.
+Candidates (upstream + curated): 925 unique feeds. In catalog: 692. Rejected: 233.
 
-## Dead (HTTP error, not a feed, or no items) - 81
+## Dead (HTTP error, not a feed, or no items) - 80
 
 -  (Country: Mexico) - HTTP 404  
   `https://www.eluniversal.com.mx/seccion/1671/rss.xml`
 - - The Manila Times (Country: Philippines) - HTTP 404  
   `https://www.manilatimes.net/rssfeed/`
-- Abante Tonite (Country: Philippines) - HTTP 520  
-  `https://tonite.abante.com.ph/feed/`
+- Agencia EFE | www.efe.com | English edition (Country: Spain) - not a valid feed: not well-formed (invalid token): line 31, column 51  
+  `https://www.efe.com/efe/english/4/rss`
 - All - Kyodo News+ (Country: Japan) - HTTP 404  
   `https://english.kyodonews.net/rss/all.xml`
-- All Content (Country: Nigeria) - HTTP 404  
-  `http://saharareporters.com/feeds/latest/feed`
-- Android Community (Android) - URLError: <urlopen error timed out>  
+- Android Community (Android) - URLError: <urlopen error [Errno -5] No address associated with hostname>  
   `https://androidcommunity.com/feed/`
 - Android Police (Android) - HTTP 404  
   `http://feeds.feedburner.com/AndroidPolice`
@@ -36,8 +34,6 @@ Candidates (upstream + curated): 925 unique feeds. In catalog: 694. Rejected: 23
   `http://feeds.feedburner.com/daily-express-news-showbiz`
 - Developing Android Apps (Android Development) - HTTP 404  
   `https://reddit.com/r/androiddev.rss`
-- DVB Multimedia Group (Country: Myanmar (Burma)) - not a valid feed: not well-formed (invalid token): line 1, column 53048  
-  `http://www.dvb.no/feed`
 - El Diario (Country: Mexico) - not a valid feed: not well-formed (invalid token): line 8, column 67  
   `https://diario.mx/jrz/media/sitemaps/rss.xml`
 - El Periódico - portada (Country: Spain) - no items  
@@ -48,7 +44,7 @@ Candidates (upstream + curated): 925 unique feeds. In catalog: 694. Rejected: 23
   `https://ewn.co.za/RSS%20Feeds/Latest%20News`
 - FOCUS Online (Country: Germany) - HTTP 404  
   `https://rss.focus.de/fol/XML/rss_folnews.xml`
-- Focusing on Wildlife (Animal & Wildlife) - not a valid feed: junk after document element: line 278, column 80  
+- Focusing on Wildlife (Animal & Wildlife) - not a valid feed: junk after document element: line 249, column 80  
   `https://focusingonwildlife.com/news/feed/`
 - https://www.sunstar.com.ph/ (Country: Philippines) - HTTP 404  
   `https://www.sunstar.com.ph/rssFeed/selected`
@@ -68,6 +64,8 @@ Candidates (upstream + curated): 925 unique feeds. In catalog: 694. Rejected: 23
   `https://www.pna.gov.ph/latest.rss`
 - Libero Quotidiano (Country: Italy) - HTTP 404  
   `https://www.liberoquotidiano.it/rss.xml`
+- Live Hindustan Rss feed (Country: India) - HTTP 503  
+  `https://feed.livehindustan.com/rss/3127`
 - Liz Marie Blog (Interior design) - RemoteDisconnected: Remote end closed connection without response  
   `https://www.lizmarieblog.com/feed/`
 - Marathi News: मराठी बातम्या,  Latest News in Marathi, Breaking Marathi News, Marathi News Paper | Maharashtra Times (Country: India) - HTTP 404  
@@ -120,6 +118,8 @@ Candidates (upstream + curated): 925 unique feeds. In catalog: 694. Rejected: 23
   `https://www.themercury.com.au/rss`
 - The Privacy, Security, & OSINT Show (Cyber security) - no items  
   `http://feeds.soundcloud.com/users/soundcloud:users:261098918/sounds.rss`
+- The Stacking Benjamins Show (Personal finance) - HTTP 404  
+  `https://feeds.megaphone.fm/stacking-benjamins`
 - The Standard - Latest News (Country: Hong Kong SAR China) - not a valid feed: not well-formed (invalid token): line 8, column 74  
   `https://www.thestandard.com.hk/newsfeed/latest/news.xml`
 - ThePrint (Country: India) - not a valid feed: mismatched tag: line 17, column 10  
@@ -130,7 +130,7 @@ Candidates (upstream + curated): 925 unique feeds. In catalog: 694. Rejected: 23
   `https://www.timeslive.co.za/rss/`
 - Top Stories News - Gujarat Samachar : World's Leading Gujarati Newspaper (Country: India) - HTTP 404  
   `https://www.gujaratsamachar.com/rss/top-stories`
-- Toronto Star (Country: Canada) - not a valid feed: not well-formed (invalid token): line 409, column 26  
+- Toronto Star (Country: Canada) - not a valid feed: not well-formed (invalid token): line 440, column 26  
   `https://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.topstories.rss`
 - TouchArcade - iPhone, iPad, Android Games Forum (Gaming) - HTTP 503  
   `https://toucharcade.com/community/forums/-/index.rss`
@@ -164,262 +164,264 @@ Candidates (upstream + curated): 925 unique feeds. In catalog: 694. Rejected: 23
   `https://news.livedoor.com/topics/rss/top.xml`
 - 頭條日報 Headline Daily - 頭條網 (Country: Hong Kong SAR China) - not a valid feed: not well-formed (invalid token): line 69, column 100  
   `https://hd.stheadline.com/rss/news/daily/`
-- 香港新聞RSS - 香港經濟日報 hket.com (Country: Hong Kong SAR China) - HTTP 405  
-  `https://www.hket.com/rss/hongkong`
 
-## Stale (no item in 90 days) - 123
+## Stale (no item in 90 days) - 124
 
-- "Human Nature" Blog Feed (Environment) - newest item 403d old  
+- "Human Nature" Blog Feed (Environment) - newest item 410d old  
   `http://feeds.feedburner.com/ConservationInternationalBlog`
-- A List Apart: The Full Feed (Web Development) - newest item 151d old  
+- A List Apart: The Full Feed (Web Development) - newest item 158d old  
   `https://alistapart.com/main/feed/`
-- A Weekly Dose of Architecture Books (Architecture) - newest item 775d old  
+- A Weekly Dose of Architecture Books (Architecture) - newest item 782d old  
   `http://feeds.feedburner.com/archidose`
-- Aestas Book Blog (Books) - newest item 1633d old  
+- Aestas Book Blog (Books) - newest item 1640d old  
   `https://aestasbookblog.com/feed/`
-- AI at Meta Blog (Curated) - newest item 125d old  
+- AI at Meta Blog (Curated) - newest item 132d old  
   `https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml`
-- Android Authority Podcast (Android) - newest item 2493d old  
+- Android Authority Podcast (Android) - newest item 2500d old  
   `https://androidauthority.libsyn.com/rss`
-- Android Central Podcast (Android) - newest item 975d old  
+- Android Central Podcast (Android) - newest item 982d old  
   `http://feeds.feedburner.com/AndroidCentralPodcast`
-- Android Developers - Medium (Android Development) - newest item 344d old  
+- Android Developers - Medium (Android Development) - newest item 351d old  
   `https://medium.com/feed/androiddevelopers`
-- Android in MindOrks on Medium (Android Development) - newest item 774d old  
+- Android in MindOrks on Medium (Android Development) - newest item 781d old  
   `https://medium.com/feed/mindorks/tagged/android`
-- Android in The Airbnb Tech Blog on Medium (Android Development) - newest item 961d old  
+- Android in The Airbnb Tech Blog on Medium (Android Development) - newest item 968d old  
   `https://medium.com/feed/airbnb-engineering/tagged/android`
 - Arab48 (Arabic) (Curated) - no item dates  
   `https://www.arab48.com/feed`
-- Augmented Code (iOS Development) - newest item 740d old  
+- Augmented Code (iOS Development) - newest item 747d old  
   `https://augmentedcode.io/feed/`
-- BBC Earth Podcast (Nature) - newest item 1440d old  
+- BBC Earth Podcast (Nature) - newest item 1447d old  
   `https://rss.acast.com/bbcearthpodcast`
-- Benoit Pasquier (iOS Development) - newest item 1267d old  
+- Benoit Pasquier (iOS Development) - newest item 1274d old  
   `https://benoitpasquier.com/index.xml`
-- Better Programming - Medium (Programming) - newest item 1114d old  
+- Better Programming - Medium (Programming) - newest item 1121d old  
   `https://medium.com/feed/better-programming`
-- Bitcoin & Crypto Trading: Ledger Cast (Cryptocurrency) - newest item 1016d old  
+- Bitcoin & Crypto Trading: Ledger Cast (Cryptocurrency) - newest item 1023d old  
   `https://feeds.simplecast.com/j5Cx9jps`
-- Blog on Feld Thoughts (Startups) - newest item 538d old  
+- Blog on Feld Thoughts (Startups) - newest item 545d old  
   `https://feld.com/archives/tag/blog/feed`
-- BuyUcoin Talks - Medium (Cryptocurrency) - newest item 1047d old  
+- BuyUcoin Talks - Medium (Cryptocurrency) - newest item 1054d old  
   `https://medium.com/feed/buyucoin-talks`
-- Can't Bowl Can't Throw Cricket Show (Cricket) - newest item 1377d old  
+- Can't Bowl Can't Throw Cricket Show (Cricket) - newest item 1384d old  
   `http://feeds.feedburner.com/cantbowlcantthrow`
-- Chess Talk (Chess) - newest item 144d old  
-  `https://www.youtube.com/feeds/videos.xml?channel_id=UC6HDXr-sNPnWLF_Q-y3KduA`
-- Chris Keenan Codes (Android Development) - newest item 619d old  
+- Chris Keenan Codes (Android Development) - newest item 626d old  
   `https://chrynan.codes/rss/`
-- CNN.com - RSS Channel - App International Edition (Country: United States) - newest item 1320d old  
+- CNN.com - RSS Channel - App International Edition (Country: United States) - newest item 1327d old  
   `http://rss.cnn.com/rss/edition.rss`
-- CNN.com - RSS Channel - App Travel Section (Travel) - newest item 1024d old  
+- CNN.com - RSS Channel - App Travel Section (Travel) - newest item 1031d old  
   `http://rss.cnn.com/rss/cnn_travel.rss`
-- CNN.com - RSS Channel - Sport (Sports) - newest item 1322d old  
+- CNN.com - RSS Channel - Sport (Sports) - newest item 1329d old  
   `http://rss.cnn.com/rss/edition_sport.rss`
-- CNN.com - RSS Channel - Sport - Football (Football) - newest item 1499d old  
+- CNN.com - RSS Channel - Sport - Football (Football) - newest item 1506d old  
   `http://rss.cnn.com/rss/edition_football.rss`
-- CNN.com - RSS Channel - Sport - Tennis (Tennis) - newest item 1202d old  
+- CNN.com - RSS Channel - Sport - Tennis (Tennis) - newest item 1209d old  
   `http://rss.cnn.com/rss/edition_tennis.rss`
-- CNN.com - RSS Channel - World (News) - newest item 1168d old  
+- CNN.com - RSS Channel - World (News) - newest item 1175d old  
   `http://rss.cnn.com/rss/edition_world.rss`
-- Cracked: All Posts (Funny) - newest item 339d old  
+- Cracked: All Posts (Funny) - newest item 346d old  
   `http://feeds.feedburner.com/CrackedRSS`
-- Cricket – The Roar (Cricket) - newest item 311d old  
+- Cricket – The Roar (Cricket) - newest item 318d old  
   `https://www.theroar.com.au/cricket/feed/`
-- Cult of Android (Android) - newest item 1670d old  
+- Cult of Android (Android) - newest item 1677d old  
   `https://www.cultofandroid.com/feed`
-- Dan Carlin's Hardcore History (History) - newest item 120d old  
+- Dan Carlin's Hardcore History (History) - newest item 127d old  
   `https://feeds.feedburner.com/dancarlin/history?format=xml`
-- decoist (Interior design) - newest item 174d old  
+- decoist (Interior design) - newest item 181d old  
   `https://www.decoist.com/feed/`
-- Dinner: A Love Story (Food) - newest item 334d old  
+- Dinner: A Love Story (Food) - newest item 341d old  
   `http://www.dinneralovestory.com/feed/`
-- droidcon SF (Android Development) - newest item 2910d old  
+- droidcon SF (Android Development) - newest item 2917d old  
   `https://www.youtube.com/feeds/videos.xml?channel_id=UCKubKoe1CBw_-n_GXetEQbg`
-- Eagle News (Country: Philippines) - newest item 756d old  
+- Eagle News (Country: Philippines) - newest item 763d old  
   `https://www.eaglenews.ph/feed/`
-- Engineering at Slack (Programming) - newest item 137d old  
+- Engineering at Slack (Programming) - newest item 144d old  
   `https://slack.engineering/feed`
-- Essential Tennis Podcast - Instruction, Lessons, Tips (Tennis) - newest item 743d old  
+- Essential Tennis Podcast - Instruction, Lessons, Tips (Tennis) - newest item 750d old  
   `https://feed.podbean.com/essentialtennis/feed.xml`
-- Explosm.net (Funny) - newest item 1804d old  
+- Explosm.net (Funny) - newest item 1811d old  
   `http://feeds.feedburner.com/Explosm`
-- Food52 (Food) - newest item 502d old  
+- Food52 (Food) - newest item 509d old  
   `http://feeds.feedburner.com/food52-TheAandMBlog`
-- From Head To Toe (Beauty) - newest item 2294d old  
+- From Head To Toe (Beauty) - newest item 2301d old  
   `http://feeds.feedburner.com/frmheadtotoe`
-- Frugalwoods (Personal finance) - newest item 1199d old  
+- Frugalwoods (Personal finance) - newest item 1206d old  
   `https://feeds.feedburner.com/Frugalwoods`
-- Fubiz Media (Interior design) - newest item 150d old  
+- Fubiz Media (Interior design) - newest item 157d old  
   `http://feeds.feedburner.com/fubiz`
-- Good Financial Cents® (Personal finance) - newest item 898d old  
+- Good Financial Cents® (Personal finance) - newest item 905d old  
   `https://www.goodfinancialcents.com/feed/`
 - Google Developers Blog (Programming) - no item dates  
   `http://feeds.feedburner.com/GDBcode`
-- Google Online Security Blog (Cyber security) - newest item 219d old  
+- Google Online Security Blog (Cyber security) - newest item 226d old  
   `http://googleonlinesecurity.blogspot.com/atom.xml`
-- Google TechTalks (Programming) - newest item 172d old  
+- Google TechTalks (Programming) - newest item 179d old  
   `https://www.youtube.com/feeds/videos.xml?user=GoogleTechTalks`
-- Green Kitchen Stories (Food) - newest item 985d old  
+- Green Kitchen Stories (Food) - newest item 992d old  
   `https://greenkitchenstories.com/feed/`
-- HackerNoon.com - Medium (Programming) - newest item 2025d old  
+- HackerNoon.com - Medium (Programming) - newest item 2032d old  
   `https://medium.com/feed/hackernoon`
-- Handstand Sam (Android Development) - newest item 325d old  
+- Handstand Sam (Android Development) - newest item 332d old  
   `https://handstandsam.com/feed/`
-- Harry Potter and the Sacred Text (Books) - newest item 246d old  
+- Harry Potter and the Sacred Text (Books) - newest item 253d old  
   `https://rss.acast.com/harrypottersacredtext`
-- HistoryNet (History) - newest item 891d old  
+- HistoryNet (History) - newest item 898d old  
   `http://www.historynet.com/feed`
-- Interior Design Ideas (Interior design) - newest item 108d old  
+- Interior Design Ideas (Interior design) - newest item 115d old  
   `http://www.home-designing.com/feed`
-- Into The Gloss - Beauty Tips, Trends, And Product Reviews (Beauty) - newest item 633d old  
+- Into The Gloss - Beauty Tips, Trends, And Product Reviews (Beauty) - newest item 640d old  
   `https://feeds.feedburner.com/intothegloss/oqoU`
-- Invisibilia (Science) - newest item 134d old  
+- Invisibilia (Science) - newest item 141d old  
   `https://feeds.npr.org/510307/podcast.xml`
-- Japan Times latest articles (Country: Japan) - newest item 640d old  
+- Jake Wharton (Android Development) - newest item 102d old  
+  `https://jakewharton.com/atom.xml`
+- Japan Times latest articles (Country: Japan) - newest item 647d old  
   `https://www.japantimes.co.jp/feed/topstories/`
-- Java, SQL and jOOQ. (Programming) - newest item 206d old  
+- Java, SQL and jOOQ. (Programming) - newest item 213d old  
   `https://blog.jooq.org/feed`
-- Joel on Software (Programming) - newest item 1441d old  
+- Joel on Software (Programming) - newest item 1448d old  
   `https://www.joelonsoftware.com/feed/`
 - Kirkus Reviews (Books) - no item dates  
   `https://www.kirkusreviews.com/feeds/rss/`
-- Kotlin (Android Development) - newest item 787d old  
+- Kotlin (Android Development) - newest item 794d old  
   `https://www.youtube.com/feeds/videos.xml?playlist_id=PLQ176FUIyIUa6SChjajjVc-LMzxWiz6dy`
-- Learn To Trade The Market (Personal finance) - newest item 1987d old  
+- Learn To Trade The Market (Personal finance) - newest item 1994d old  
   `https://www.learntotradethemarket.com/feed`
-- Listen Money Matters - Free your inner financial badass. All the stuff you should know about personal finance. (Personal finance) - newest item 2393d old  
+- Listen Money Matters - Free your inner financial badass. All the stuff you should know about personal finance. (Personal finance) - newest item 2400d old  
   `https://feeds.megaphone.fm/listen-money-matters`
-- Live Hindustan Rss feed (Country: India) - newest item 775d old  
-  `https://feed.livehindustan.com/rss/3127`
-- Live Life Travel (Travel) - newest item 2331d old  
+- Live Life Travel (Travel) - newest item 2338d old  
   `https://www.livelifetravel.world/feed/`
-- MacRumors: Mac News and Rumors - Mac Blog (Apple) - newest item 1894d old  
+- MacRumors: Mac News and Rumors - Mac Blog (Apple) - newest item 1901d old  
   `http://feeds.macrumors.com/MacRumors-Mac`
-- Makeup and Beauty Blog | Makeup Reviews, Swatches and How-To Makeup (Gaming) - newest item 314d old  
+- Makeup and Beauty Blog | Makeup Reviews, Swatches and How-To Makeup (Gaming) - newest item 321d old  
   `https://www.makeupandbeautyblog.com/feed/`
-- Malicious Life (Cyber security) - newest item 719d old  
+- Malicious Life (Cyber security) - newest item 726d old  
   `https://malicious.life/feed/podcast/`
-- Metal Injection (Music) - newest item 242d old  
+- Metal Injection (Music) - newest item 249d old  
   `http://feeds.feedburner.com/metalinjection`
-- Millennial Money (Personal finance) - newest item 655d old  
+- Millennial Money (Personal finance) - newest item 662d old  
   `https://millennialmoney.com/feed/`
-- Million Mile Secrets (Travel) - newest item 856d old  
+- Million Mile Secrets (Travel) - newest item 863d old  
   `http://feeds.feedburner.com/MillionMileSecrets`
-- Mobile A11y (iOS Development) - newest item 145d old  
+- Mobile A11y (iOS Development) - newest item 152d old  
   `https://mobilea11y.com/index.xml`
-- Moneycontrol Latest News (Country: India) - newest item 950d old  
+- Moneycontrol Latest News (Country: India) - newest item 957d old  
   `http://www.moneycontrol.com/rss/latestnews.xml`
-- Najnowsze (Country: Poland) - newest item 139d old  
+- Najnowsze (Country: Poland) - newest item 146d old  
   `http://feeds.feedburner.com/wPolitycepl`
-- News Agency UNIAN (Country: Ukraine) - newest item 919d old  
+- News Agency UNIAN (Country: Ukraine) - newest item 926d old  
   `https://rss.unian.net/site/news_eng.rss`
-- News, Latest News, Today's News Headlines, Breaking News, LIVE News - Oneindia (Country: India) - newest item 1409d old  
+- News, Latest News, Today's News Headlines, Breaking News, LIVE News - Oneindia (Country: India) - newest item 1416d old  
   `https://www.oneindia.com/rss/news-fb.xml`
-- NEWSru.com :: Главные новости (Country: Russia) - newest item 2008d old  
+- NEWSru.com :: Главные новости (Country: Russia) - newest item 2015d old  
   `https://rss.newsru.com/top/big/`
-- NYT > Sports > Tennis (Tennis) - newest item 100d old  
+- NYT > Sports > Tennis (Tennis) - newest item 107d old  
   `https://rss.nytimes.com/services/xml/rss/nyt/Tennis.xml`
-- Oh Happy Day! (DIY) - newest item 1516d old  
+- Oh Happy Day! (DIY) - newest item 1524d old  
   `http://ohhappyday.com/feed/`
-- OkKotlin (Android Development) - newest item 2527d old  
+- OkKotlin (Android Development) - newest item 2534d old  
   `https://okkotlin.com/rss.xml`
-- Ole Begemann (iOS Development) - newest item 347d old  
+- Ole Begemann (iOS Development) - newest item 354d old  
   `https://oleb.net/blog/atom.xml`
-- One Big Photo (Photography) - newest item 918d old  
+- One Big Photo (Photography) - newest item 925d old  
   `http://feeds.feedburner.com/OneBigPhoto`
-- Overflow - Buffer Resources (Programming) - newest item 261d old  
+- Overflow - Buffer Resources (Programming) - newest item 268d old  
   `https://buffer.com/resources/overflow/rss/`
 - Paul Graham: Essays (Startups) - no item dates  
   `http://www.aaronsw.com/2002/feeds/pgessays.rss`
-- PHD Comics (Funny) - newest item 1762d old  
+- PHD Comics (Funny) - newest item 1769d old  
   `http://phdcomics.com/gradfeed.php`
-- Programming Archives - The Crazy Programmer (Programming) - newest item 249d old  
+- Programming Archives - The Crazy Programmer (Programming) - newest item 256d old  
   `https://www.thecrazyprogrammer.com/category/programming/feed`
-- Rabbit Ramblings (Memes) - newest item 188d old  
+- Rabbit Ramblings (Memes) - newest item 195d old  
   `http://feeds.feedburner.com/blogspot/GlZMR`
-- Reply All (Tech) - newest item 244d old  
+- Reply All (Tech) - newest item 251d old  
   `https://feeds.megaphone.fm/replyall`
-- Robert Heaton | Blog (Programming) - newest item 536d old  
+- Robert Heaton | Blog (Programming) - newest item 543d old  
   `https://robertheaton.com/feed.xml`
-- Rocket (Tech) - newest item 1066d old  
+- Rocket (Tech) - newest item 1073d old  
   `https://www.relay.fm/rocket/feed`
-- RSS DiariodelWeb.it (Country: Italy) - newest item 1451d old  
+- RSS DiariodelWeb.it (Country: Italy) - newest item 1458d old  
   `https://www.diariodelweb.it/rss/home/`
-- Saket Narayan (Android Development) - newest item 189d old  
+- Saket Narayan (Android Development) - newest item 196d old  
   `https://saket.me/feed/`
+- Scott Hanselman's Blog (Programming) - newest item 100d old  
+  `http://feeds.hanselman.com/ScottHanselman`
 - SEBI RSS Feed (Country: India) - no item dates  
   `https://www.sebi.gov.in/sebirss.xml`
-- Serious Eats (Food) - newest item 764d old  
+- Serious Eats (Food) - newest item 771d old  
   `https://www.youtube.com/feeds/videos.xml?user=SeriousEats`
-- Serious Eats: Recipes (Food) - newest item 2068d old  
+- Serious Eats: Recipes (Food) - newest item 2075d old  
   `http://feeds.feedburner.com/seriouseats/recipes`
-- Sink In - Tech Learnings (Web Development) - newest item 139d old  
+- Sink In - Tech Learnings (Web Development) - newest item 146d old  
   `https://gosink.in/rss/`
-- SoundCloud Backstage Blog (Programming) - newest item 110d old  
+- SoundCloud Backstage Blog (Programming) - newest item 117d old  
   `https://developers.soundcloud.com/blog/blog.rss`
-- Speedhunters (Cars) - newest item 599d old  
+- Speedhunters (Cars) - newest item 606d old  
   `http://feeds.feedburner.com/speedhunters`
-- Sprouted Kitchen (Food) - newest item 670d old  
+- Sprouted Kitchen (Food) - newest item 677d old  
   `https://www.sproutedkitchen.com/home?format=rss`
-- The 6 Figure Developer (Programming) - newest item 1567d old  
+- Strobist (Photography) - newest item 102d old  
+  `http://feeds.feedburner.com/blogspot/WOBq`
+- The 6 Figure Developer (Programming) - newest item 1574d old  
   `http://6figuredev.com/feed/rss/`
-- The Atomic Birdhouse (iOS Development) - newest item 1655d old  
+- The Atomic Birdhouse (iOS Development) - newest item 1662d old  
   `https://atomicbird.com/index.xml`
-- The Bitcoin Knowledge Podcast (Cryptocurrency) - newest item 447d old  
+- The Bitcoin Knowledge Podcast (Cryptocurrency) - newest item 454d old  
   `https://www.bitcoin.kn/feed/podcast/`
-- The Boston Globe (Photography) - newest item 2398d old  
+- The Boston Globe (Photography) - newest item 2405d old  
   `https://www.bostonglobe.com/rss/bigpicture`
-- The Daily Star (Country: Bangladesh) - newest item 1591d old  
+- The Daily Star (Country: Bangladesh) - newest item 1598d old  
   `https://www.thedailystar.net/frontpage/rss.xml`
-- The Growth Show (Business & Economy) - newest item 715d old  
+- The Growth Show (Business & Economy) - newest item 722d old  
   `http://thegrowthshow.hubspot.libsynpro.com/`
-- The News International - Pakistan (Country: Pakistan) - newest item 373d old  
+- The News International - Pakistan (Country: Pakistan) - newest item 380d old  
   `https://www.thenews.com.pk/rss/1/1`
-- The PIT Show: Reflections and Interviews in the Tech World (Programming) - newest item 1999d old  
+- The PIT Show: Reflections and Interviews in the Tech World (Programming) - newest item 2006d old  
   `https://feeds.transistor.fm/productivity-in-tech-podcast`
-- the TV addict (Television) - newest item 620d old  
+- the TV addict (Television) - newest item 627d old  
   `http://feeds.feedburner.com/thetvaddict/AXob`
-- The Wildlife India (Animal & Wildlife) - newest item 192d old  
+- The Wildlife India (Animal & Wildlife) - newest item 199d old  
   `https://www.thewildlifeindia.com/feeds/posts/default`
-- The Women in Tech Show: A Technical Podcast (Programming) - newest item 1215d old  
+- The Women in Tech Show: A Technical Podcast (Programming) - newest item 1222d old  
   `https://thewomenintechshow.com/category/podcast/feed/`
-- thechesswebsite (Chess) - newest item 398d old  
+- thechesswebsite (Chess) - newest item 405d old  
   `https://www.youtube.com/feeds/videos.xml?user=thechesswebsite`
-- Threatpost (Cyber security) - newest item 1551d old  
+- Threatpost (Cyber security) - newest item 1558d old  
   `http://threatpost.com/feed`
-- Today in Web 3 (Cryptocurrency) - newest item 1772d old  
+- Today in Web 3 (Cryptocurrency) - newest item 1779d old  
   `https://feeds.soundcloud.com/users/soundcloud:users:844321453/sounds.rss`
-- Travel Blog - (Travel) - newest item 123d old  
-  `https://www.nomadicmatt.com/travel-blog/feed/`
-- TV (Television) - newest item 1445d old  
+- TV (Television) - newest item 1452d old  
   `https://www.bleedingcool.com/tv/feed/`
-- Usability Geek (UI - UX) - newest item 1061d old  
+- Usability Geek (UI - UX) - newest item 1068d old  
   `https://usabilitygeek.com/feed/`
-- Use Your Loaf - iOS Development News & Tips (iOS Development) - newest item 167d old  
+- Use Your Loaf - iOS Development News & Tips (iOS Development) - newest item 174d old  
   `https://useyourloaf.com/blog/rss.xml`
-- UX Movement (UI - UX) - newest item 619d old  
+- UX Movement (UI - UX) - newest item 626d old  
   `https://uxmovement.com/feed/`
-- Wokeread (Books) - newest item 2219d old  
+- VentureBeat AI (Curated) - newest item 101d old  
+  `https://venturebeat.com/category/ai/feed`
+- Wokeread (Books) - newest item 2226d old  
   `https://wokeread.home.blog/feed/`
-- WonderHowTo (DIY) - newest item 242d old  
+- WonderHowTo (DIY) - newest item 249d old  
   `https://www.wonderhowto.com/rss.xml`
-- WSJ.com: World News (Country: United States) - newest item 670d old  
+- WSJ.com: World News (Country: United States) - newest item 677d old  
   `https://feeds.a.dj.com/rss/RSSWorldNews.xml`
-- You Must Remember This (History) - newest item 4316d old  
+- You Must Remember This (History) - newest item 4323d old  
   `https://feeds.megaphone.fm/YMRT7068253588`
-- YuckSauce (Memes) - newest item 713d old  
+- YuckSauce (Memes) - newest item 720d old  
   `https://yucksauce.com/feed/`
-- Zarah Dominguez (Android Development) - newest item 362d old  
+- Zarah Dominguez (Android Development) - newest item 369d old  
   `https://zarah.dev/feed.xml`
-- zsmb.co (Android Development) - newest item 488d old  
+- zsmb.co (Android Development) - newest item 495d old  
   `https://zsmb.co/index.xml`
 
-## Blocked (401/403/429, or YouTube feeds - could not be verified from CI) - 27
+## Blocked (401/403/429, or YouTube feeds - could not be verified from CI) - 29
 
-- Agencia EFE | www.efe.com | English edition (Country: Spain) - HTTP 429  
-  `https://www.efe.com/efe/english/4/rss`
+- Abante Tonite (Country: Philippines) - HTTP 403  
+  `https://tonite.abante.com.ph/feed/`
+- All Content (Country: Nigeria) - HTTP 403  
+  `http://saharareporters.com/feeds/latest/feed`
 - Bangla News (Country: Bangladesh) - HTTP 403  
   `https://www.banglanews24.com/rss/rss.xml`
 - BICOL STANDARD | Bicol News | Bicol Newspaper (Country: Philippines) - HTTP 403  
@@ -472,3 +474,5 @@ Candidates (upstream + curated): 925 unique feeds. In catalog: 694. Rejected: 23
   `https://guardian.ng/feed/`
 - Top World News- News18.com (Country: India) - HTTP 403  
   `https://www.news18.com/rss/world.xml`
+- 香港新聞RSS - 香港經濟日報 hket.com (Country: Hong Kong SAR China) - HTTP 403  
+  `https://www.hket.com/rss/hongkong`

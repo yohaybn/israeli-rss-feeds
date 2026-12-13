@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>World RSS - Science &amp; Environment</title>
-    <dateCreated>2026-12-06</dateCreated>
+    <dateCreated>2026-12-13</dateCreated>
     <ownerName>israeli-rss-feeds</ownerName>
   </head>
   <body>
@@ -47,7 +47,6 @@
       <outline type="rss" text="Real Wild" title="Real Wild" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCbq-4OJxnziD3awH-aTezeA" htmlUrl="https://www.youtube.com/channel/UCbq-4OJxnziD3awH-aTezeA"/>
       <outline type="rss" text="Reddit Science" title="Reddit Science" xmlUrl="https://www.reddit.com/r/science/.rss" htmlUrl="https://www.reddit.com/r/science/"/>
       <outline type="rss" text="Reflections of the Natural World" title="Reflections of the Natural World" xmlUrl="https://reflectionsofthenaturalworld.com/feed/" htmlUrl="https://reflectionsofthenaturalworld.com"/>
-      <outline type="rss" text="Science" title="Science" xmlUrl="https://gizmodo.com/tag/science/rss" htmlUrl="https://gizmodo.com/tag/science"/>
       <outline type="rss" text="Science Latest" title="Science Latest" xmlUrl="https://www.wired.com/feed/category/science/latest/rss" htmlUrl="https://www.wired.com"/>
       <outline type="rss" text="Scientific American Content: Global" title="Scientific American Content: Global" xmlUrl="http://rss.sciam.com/ScientificAmerican-Global" htmlUrl="https://www.scientificamerican.com"/>
       <outline type="rss" text="Space | The Guardian" title="Space | The Guardian" xmlUrl="https://www.theguardian.com/science/space/rss" htmlUrl="https://www.theguardian.com/science/space"/>

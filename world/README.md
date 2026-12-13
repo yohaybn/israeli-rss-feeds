@@ -37,19 +37,19 @@
 ## הקטלוג
 
 <!-- catalog:start -->
-**692 פידים מאומתים ב-18 מתוך 21 קטגוריות** (עודכן 2026-12-06; 233 פידים מהמקור נפסלו בבדיקה - הפירוט ב-[`FEEDS-STATUS.md`](FEEDS-STATUS.md)).
+**693 פידים מאומתים ב-18 מתוך 21 קטגוריות** (עודכן 2026-12-13; 232 פידים מהמקור נפסלו בבדיקה - הפירוט ב-[`FEEDS-STATUS.md`](FEEDS-STATUS.md)).
 
 | קטגוריה | פידים | קטגוריות במקור |
 |---|---|---|
-| חדשות ואקטואליה (News & Current Affairs) | 196 | News, כל קובצי המדינות, רשימה ידנית (curated.json) |
-| טכנולוגיה וגאדג'טים (Technology & Gadgets) | 99 | Tech, Android, Apple, Programming, Android Development, iOS Development, Web Development, UI - UX, Cyber security, רשימה ידנית (curated.json) |
+| חדשות ואקטואליה (News & Current Affairs) | 195 | News, כל קובצי המדינות, רשימה ידנית (curated.json) |
+| טכנולוגיה וגאדג'טים (Technology & Gadgets) | 100 | Tech, Android, Apple, Programming, Android Development, iOS Development, Web Development, UI - UX, Cyber security, רשימה ידנית (curated.json) |
 | כלכלה ועסקים (Economy & Business) | 52 | Business & Economy, Startups, Personal finance, Cryptocurrency, רשימה ידנית (curated.json) |
 | ספורט (Sports) | 35 | Sports, Football, Cricket, Tennis, רשימה ידנית (curated.json) |
-| תרבות ופנאי (Culture & Entertainment) | 23 | Movies, Television, Books, History, Photography, רשימה ידנית (curated.json) |
+| תרבות ופנאי (Culture & Entertainment) | 24 | Movies, Television, Books, History, Photography, רשימה ידנית (curated.json) |
 | בריאות ורפואה (Health & Medicine) | 2 | רשימה ידנית (curated.json) |
-| מדע וסביבה (Science & Environment) | 49 | Science, Space, Environment, Nature, Animal & Wildlife, רשימה ידנית (curated.json) |
+| מדע וסביבה (Science & Environment) | 48 | Science, Space, Environment, Nature, Animal & Wildlife, רשימה ידנית (curated.json) |
 | מוזיקה (Music) | 4 | Music, רשימה ידנית (curated.json) |
-| גיימינג (Gaming) | 26 | Gaming, Chess, רשימה ידנית (curated.json) |
+| גיימינג (Gaming) | 28 | Gaming, Chess, רשימה ידנית (curated.json) |
 | אוכל וקולינריה (Food & Cooking) | 14 | Food, רשימה ידנית (curated.json) |
 | תיירות ופנאי (Travel & Leisure) | 10 | Travel, רשימה ידנית (curated.json) |
 | רכב ותחבורה (Cars & Transportation) | 14 | Cars, רשימה ידנית (curated.json) |
@@ -57,7 +57,7 @@
 | נדל"ן ועיצוב הבית (Real Estate & Home Design) | 31 | Interior design, Architecture, DIY, רשימה ידנית (curated.json) |
 | הורות ומשפחה (Parenting & Family) | 0 | - |
 | דעה וטורים אישיים (Opinion & Personal Columns) | 3 | רשימה ידנית (curated.json) |
-| פודקאסטים (Podcasts) | 74 | כל פיד עם פרקי אודיו, מכל נושא, רשימה ידנית (curated.json) |
+| פודקאסטים (Podcasts) | 73 | כל פיד עם פרקי אודיו, מכל נושא, רשימה ידנית (curated.json) |
 | קריירה ועבודה (Career & Work) | 0 | - |
 | צרכנות ומבצעים (Consumer & Deals) | 0 | - |
 | תרבות דיגיטלית ורשת (Digital Culture & Web) | 24 | Funny, Memes, רשימה ידנית (curated.json) |
@@ -148,7 +148,6 @@
 | [Hong Kong Free Press HKFP](https://hongkongfp.com/feed/) | hongkongfp.com | en | Country: Hong Kong SAR China |
 | [hongkongnews.net latest rss headlines](http://feeds.hongkongnews.net/rss/b82693edf38ebff8) | hongkongnews.net | en | Country: Hong Kong SAR China |
 | [Republika Online RSS Feed](https://www.republika.co.id/rss/) | republika.co.id | id | Country: Indonesia |
-| [All: BreakingNews.ie](https://feeds.breakingnews.ie/bntopstories) | breakingnews.ie | en | Country: Ireland |
 | [Irish Mirror - Home](https://www.irishmirror.ie/?service=rss) | irishmirror.ie | en | Country: Ireland |
 | [IrishCentral.com - Top Stories](https://feeds.feedburner.com/IrishCentral) | irishcentral.com | en | Country: Ireland |
 | [IrishExaminer.com](https://feeds.feedburner.com/ietopstories) | feeds.feedburner.com | en | Country: Ireland |
@@ -294,7 +293,6 @@
 | [Crunch Hype](http://feeds.feedburner.com/TechCrunch) | techncruncher.blogspot.com | en | Tech |
 | [CSS-Tricks](https://css-tricks.com/feed/) | css-tricks.com | en | Web Development |
 | [Cult of Mac](https://www.cultofmac.com/feed) | cultofmac.com | en | Apple |
-| [Cyanogen Mods](https://cyanogenmods.org/feed/) | cyanogenmods.org | en | Android |
 | [cybersecurity](https://www.reddit.com/r/cybersecurity/.rss) | reddit.com | en | Cyber security |
 | [cybersecurity \| TechCrunch](https://techcrunch.com/tag/cybersecurity/feed/) | techcrunch.com | en | Cyber security |
 | [Dan Lew Codes](https://blog.danlew.net/rss/) | blog.danlew.net | en | Android Development |
@@ -304,6 +302,7 @@
 | [Droid Life – Opinionated Android news.](https://www.droid-life.com/feed/) | droid-life.com | en | Android |
 | [Engadget - Technology News & Expert Reviews](https://www.engadget.com/rss.xml) | engadget.com | en | Tech |
 | [Engineering at Meta](https://engineering.fb.com/feed/) | engineering.fb.com | en | Programming |
+| [Engineering at Slack](https://slack.engineering/feed/) | slack.engineering | en | Programming |
 | [Etsy Engineering \| Code as Craft](https://codeascraft.com/feed/atom/) | etsy.com | en | Programming |
 | [GitLab](https://about.gitlab.com/atom.xml) | about.gitlab.com | en | Programming |
 | [Gizmodo](https://gizmodo.com/rss) | gizmodo.com | en | Tech |
@@ -364,6 +363,7 @@
 | [Unbox Therapy](https://www.youtube.com/feeds/videos.xml?user=unboxtherapy) | youtube.com | en | Tech |
 | [User Experience](https://www.reddit.com/r/userexperience/.rss) | reddit.com | en | UI - UX |
 | [UX Collective - Medium](https://uxdesign.cc/feed) | uxdesign.cc | en | UI - UX |
+| [UX Movement](https://uxmovement.com/feed/) | uxmovement.com | en | UI - UX |
 | [www.theregister.com - Articles](http://www.theregister.co.uk/security/headlines.atom) | theregister.com | en | Cyber security |
 | [www.theregister.com - Articles](https://www.theregister.com/headlines.rss) | theregister.com | en | Tech |
 | [Zac Sweers](https://www.zacsweers.dev/rss/) | zacsweers.dev | en | Android Development |
@@ -489,6 +489,7 @@
 | [PetaPixel](https://petapixel.com/feed/) | petapixel.com | en | Photography |
 | [Raseef22](https://raseef22.net/feed) | raseef22.net | ar | Curated |
 | [So many books, so little time](https://www.reddit.com/r/books/.rss) | reddit.com | en | Books |
+| [TV](https://bleedingcool.com/tv/feed/) | bleedingcool.com | en | Television |
 | [TVLine - All TV. No Interference. TV News & Spoilers by TVLine](https://www.tvline.com/feed/) | tvline.com | en | Television |
 | [Variety](https://variety.com/feed/) | variety.com | en | Movies |
 | [📺Television News and Discussion](https://www.reddit.com/r/television/.rss) | reddit.com | en | Television |
@@ -544,7 +545,6 @@
 | [Real Wild](https://www.youtube.com/feeds/videos.xml?channel_id=UCbq-4OJxnziD3awH-aTezeA) | youtube.com | en | Animal & Wildlife |
 | [Reddit Science](https://www.reddit.com/r/science/.rss) | reddit.com | en | Science |
 | [Reflections of the Natural World](https://reflectionsofthenaturalworld.com/feed/) | reflectionsofthenaturalworld.com | en | Nature |
-| [Science](https://gizmodo.com/tag/science/rss) | gizmodo.com | en | Science |
 | [Science Latest](https://www.wired.com/feed/category/science/latest/rss) | wired.com | en | Science |
 | [Scientific American Content: Global](http://rss.sciam.com/ScientificAmerican-Global) | scientificamerican.com | en | Science |
 | [Space \| The Guardian](https://www.theguardian.com/science/space/rss) | theguardian.com | en | Space |
@@ -585,6 +585,8 @@
 | [Indie Games Plus](https://indiegamesplus.com/feed/) | indiegamesplus.com | en | Gaming |
 | [Kotaku](https://kotaku.com/rss) | kotaku.com | en | Gaming |
 | [Lichess's Blog](https://lichess.org/blog.atom) | lichess.org | en | Chess |
+| [Makeup and Beauty Blog \| Makeup Reviews, Swatches and How-To Makeup](https://makeupandbeautyblog.com/feed/) | makeupandbeautyblog.com | en | Gaming |
+| [PlayStation.Blog](http://feeds.feedburner.com/psblog) | blog.playstation.com | en | Gaming |
 | [Polygon.com](https://www.polygon.com/rss/index.xml) | polygon.com | en | Gaming |
 | [r/Chess](https://www.reddit.com/r/chess/.rss) | reddit.com | en | Chess |
 | [r/gaming](https://www.reddit.com/r/gaming.rss) | reddit.com | en | Gaming |
@@ -752,7 +754,6 @@
 | [Nerd's Eye View \| Kitces.com](http://feeds.feedblitz.com/kitcesnerdseyeview&x=1) | kitces.com | en | Personal finance |
 | [Perpetual Chess Podcast](https://feeds.megaphone.fm/BLU4811105299) | perpetualchesspod.com | en | Chess |
 | [Planet Money](https://feeds.npr.org/510289/podcast.xml) | npr.org | en | Business & Economy |
-| [PlayStation.Blog](http://feeds.feedburner.com/psblog) | blog.playstation.com | en | Gaming |
 | [Podcast Archives - Software Engineering Daily](https://softwareengineeringdaily.com/category/podcast/feed) | softwareengineeringdaily.com | en | Programming |
 | [Probably Science](https://probablyscience.libsyn.com/rss) | probablyscience.com | en | Science |
 | [Programming Throwdown](http://feeds.feedburner.com/ProgrammingThrowdown) | programmingthrowdown.com | en | Programming |

@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>World RSS - Economy &amp; Business</title>
-    <dateCreated>2026-12-13</dateCreated>
+    <dateCreated>2026-12-20</dateCreated>
     <ownerName>israeli-rss-feeds</ownerName>
   </head>
   <body>
@@ -14,7 +14,6 @@
       <outline type="rss" text="Bitcoin News" title="Bitcoin News" xmlUrl="https://news.bitcoin.com/feed/" htmlUrl="https://news.bitcoin.com/"/>
       <outline type="rss" text="Bloomberg Originals" title="Bloomberg Originals" xmlUrl="https://www.youtube.com/feeds/videos.xml?user=Bloomberg" htmlUrl="https://www.youtube.com/channel/UCUMZ7gohGI9HcU9VNsr2FJQ"/>
       <outline type="rss" text="Breaking News on Seeking Alpha" title="Breaking News on Seeking Alpha" xmlUrl="https://seekingalpha.com/market_currents.xml" htmlUrl="https://seekingalpha.com/news/all"/>
-      <outline type="rss" text="Budgets Are Sexy" title="Budgets Are Sexy" xmlUrl="https://feeds2.feedburner.com/budgetsaresexy" htmlUrl="https://budgetsaresexy.com/"/>
       <outline type="rss" text="Business Insider" title="Business Insider" xmlUrl="https://www.youtube.com/feeds/videos.xml?user=businessinsider" htmlUrl="https://www.youtube.com/channel/UCcyq283he07B7_KUX07mmtA"/>
       <outline type="rss" text="Cointelegraph.com News" title="Cointelegraph.com News" xmlUrl="https://cointelegraph.com/rss" htmlUrl="https://cointelegraph.com"/>
       <outline type="rss" text="Cryptocurrency News &amp; Discussion" title="Cryptocurrency News &amp; Discussion" xmlUrl="https://www.reddit.com/r/CryptoCurrency/.rss" htmlUrl="https://www.reddit.com/r/CryptoCurrency/"/>
@@ -50,6 +49,7 @@
       <outline type="rss" text="Product Hunt — The best new products, every day" title="Product Hunt — The best new products, every day" xmlUrl="https://www.producthunt.com/feed" htmlUrl="https://www.producthunt.com"/>
       <outline type="rss" text="SavingAdvice.com Blog" title="SavingAdvice.com Blog" xmlUrl="https://www.savingadvice.com/feed/" htmlUrl="https://www.savingadvice.com/"/>
       <outline type="rss" text="Small Business Trends" title="Small Business Trends" xmlUrl="https://feeds2.feedburner.com/SmallBusinessTrends" htmlUrl="https://smallbiztrends.com/"/>
+      <outline type="rss" text="Smart Passive Income" title="Smart Passive Income" xmlUrl="http://feeds.feedburner.com/smartpassiveincome" htmlUrl="https://www.smartpassiveincome.com/"/>
       <outline type="rss" text="Steve Blank" title="Steve Blank" xmlUrl="https://steveblank.com/feed/" htmlUrl="https://steveblank.com"/>
       <outline type="rss" text="The College Investor" title="The College Investor" xmlUrl="https://thecollegeinvestor.com/feed/" htmlUrl="https://thecollegeinvestor.com"/>
       <outline type="rss" text="The Intercom Blog" title="The Intercom Blog" xmlUrl="https://www.intercom.com/blog/feed" htmlUrl="https://www.intercom.com/blog"/>

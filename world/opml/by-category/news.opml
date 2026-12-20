@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>World RSS - News &amp; Current Affairs</title>
-    <dateCreated>2026-12-13</dateCreated>
+    <dateCreated>2026-12-20</dateCreated>
     <ownerName>israeli-rss-feeds</ownerName>
   </head>
   <body>
@@ -55,20 +55,20 @@
       <outline type="rss" text="The Rio Times" title="The Rio Times" xmlUrl="https://www.riotimesonline.com/feed/" htmlUrl="https://www.riotimesonline.com/"/>
       <outline type="rss" text="UOL" title="UOL" xmlUrl="http://rss.home.uol.com.br/index.xml" htmlUrl="https://www.uol.com.br"/>
       <outline type="rss" text="CBC | Top Stories News" title="CBC | Top Stories News" xmlUrl="https://www.cbc.ca/cmlink/rss-topstories" htmlUrl="https://www.cbc.ca/news/?cmp=rss"/>
+      <outline type="rss" text="Financial Post" title="Financial Post" xmlUrl="https://business.financialpost.com/feed/" htmlUrl="https://financialpost.com/"/>
       <outline type="rss" text="globalnews.ca" title="globalnews.ca" xmlUrl="https://globalnews.ca/feed/" htmlUrl="https://globalnews.ca"/>
       <outline type="rss" text="LaPresse.ca - Actualités" title="LaPresse.ca - Actualités" xmlUrl="https://www.lapresse.ca/actualites/rss" htmlUrl="https://www.lapresse.ca/actualites/"/>
-      <outline type="rss" text="National Post" title="National Post" xmlUrl="https://nationalpost.com/feed" htmlUrl="https://nationalpost.com"/>
+      <outline type="rss" text="National Post" title="National Post" xmlUrl="https://nationalpost.com/feed/" htmlUrl="https://nationalpost.com/"/>
       <outline type="rss" text="Ottawa Citizen" title="Ottawa Citizen" xmlUrl="https://ottawacitizen.com/feed" htmlUrl="https://ottawacitizen.com"/>
-      <outline type="rss" text="The Province" title="The Province" xmlUrl="https://theprovince.com/feed" htmlUrl="https://theprovince.com"/>
+      <outline type="rss" text="The Province" title="The Province" xmlUrl="https://theprovince.com/feed/" htmlUrl="https://theprovince.com/"/>
       <outline type="rss" text="Toronto Sun - RSS Feed" title="Toronto Sun - RSS Feed" xmlUrl="https://torontosun.com/category/news/feed" htmlUrl="https://torontosun.com/"/>
-      <outline type="rss" text="Aktuell - FAZ.NET" title="Aktuell - FAZ.NET" xmlUrl="https://www.faz.net/rss/aktuell/" htmlUrl="https://www.faz.net/aktuell/"/>
       <outline type="rss" text="Deutsche Welle" title="Deutsche Welle" xmlUrl="https://rss.dw.com/rdf/rss-en-all" htmlUrl="https://www.dw.com/english/?maca=en-rss-en-all-1573-rdf"/>
       <outline type="rss" text="tagesschau.de - Die Nachrichten der ARD" title="tagesschau.de - Die Nachrichten der ARD" xmlUrl="http://www.tagesschau.de/xml/rss2" htmlUrl="https://www.tagesschau.de/infoservices/alle-meldungen-100.html"/>
       <outline type="rss" text="ZEIT ONLINE | Nachrichten, Hintergründe und Debatten" title="ZEIT ONLINE | Nachrichten, Hintergründe und Debatten" xmlUrl="http://newsfeed.zeit.de/index" htmlUrl="https://www.zeit.de/index"/>
       <outline type="rss" text="EL PAÍS: el periódico global" title="EL PAÍS: el periódico global" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada" htmlUrl="https://elpais.com"/>
       <outline type="rss" text="ElDiario.es - ElDiario.es" title="ElDiario.es - ElDiario.es" xmlUrl="https://www.eldiario.es/rss/" htmlUrl="https://www.eldiario.es/"/>
       <outline type="rss" text="España" title="España" xmlUrl="https://rss.elconfidencial.com/espana/" htmlUrl="https://rss.elconfidencial.com/espana/"/>
-      <outline type="rss" text="Euro Weekly News Spain" title="Euro Weekly News Spain" xmlUrl="https://euroweeklynews.com/feed/" htmlUrl="https://euroweeklynews.com"/>
+      <outline type="rss" text="Euro Weekly News Spain" title="Euro Weekly News Spain" xmlUrl="https://euroweeklynews.com/feed/" htmlUrl="https://euroweeklynews.com/"/>
       <outline type="rss" text="huffingtonpost.es" title="huffingtonpost.es" xmlUrl="https://www.huffingtonpost.es/feeds/index.xml" htmlUrl="https://www.huffingtonpost.es/"/>
       <outline type="rss" text="Portada // expansion" title="Portada // expansion" xmlUrl="https://e00-expansion.uecdn.es/rss/portada.xml" htmlUrl="http://www.expansion.com"/>
       <outline type="rss" text="The Local" title="The Local" xmlUrl="https://feeds.thelocal.com/rss/es" htmlUrl="https://feeds.thelocal.com/"/>
@@ -113,7 +113,6 @@
       <outline type="rss" text="ઈન્ડિયા | દિવ્ય ભાસ્કર" title="ઈન્ડિયા | દિવ્ય ભાસ્કર" xmlUrl="https://www.divyabhaskar.co.in/rss-feed/1037/" htmlUrl="https://www.divyabhaskar.co.in/national/"/>
       <outline type="rss" text="تابناک | TABNAK" title="تابناک | TABNAK" xmlUrl="https://tabnak.ir/fa/rss/allnews" htmlUrl="https://tabnak.ir/"/>
       <outline type="rss" text="خبرگزاری ایسنا | صفحه اصلی |  ISNA News Agency" title="خبرگزاری ایسنا | صفحه اصلی |  ISNA News Agency" xmlUrl="https://www.isna.ir/rss" htmlUrl="https://www.isna.ir/rss"/>
-      <outline type="rss" text="خبرگزاری باشگاه خبرنگاران | آخرین اخبار ایران و جهان | YJC" title="خبرگزاری باشگاه خبرنگاران | آخرین اخبار ایران و جهان | YJC" xmlUrl="https://www.yjc.ir/fa/rss/allnews" htmlUrl="https://www.yjc.ir"/>
       <outline type="rss" text="خبرگزاری خبرآنلاین - آخرین اخبار ایران و جهان | Khabaronline" title="خبرگزاری خبرآنلاین - آخرین اخبار ایران و جهان | Khabaronline" xmlUrl="https://www.khabaronline.ir/rss" htmlUrl="https://www.khabaronline.ir/rss"/>
       <outline type="rss" text="خبرگزاری مهر | اخبار ایران و جهان | Mehr News Agency" title="خبرگزاری مهر | اخبار ایران و جهان | Mehr News Agency" xmlUrl="https://www.mehrnews.com/rss" htmlUrl="https://www.mehrnews.com/rss"/>
       <outline type="rss" text="عصر ايران" title="عصر ايران" xmlUrl="https://www.asriran.com/fa/rss/allnews" htmlUrl="https://www.asriran.com"/>

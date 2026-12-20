@@ -37,19 +37,19 @@
 ## הקטלוג
 
 <!-- catalog:start -->
-**693 פידים מאומתים ב-18 מתוך 21 קטגוריות** (עודכן 2026-12-13; 232 פידים מהמקור נפסלו בבדיקה - הפירוט ב-[`FEEDS-STATUS.md`](FEEDS-STATUS.md)).
+**692 פידים מאומתים ב-18 מתוך 21 קטגוריות** (עודכן 2026-12-20; 233 פידים מהמקור נפסלו בבדיקה - הפירוט ב-[`FEEDS-STATUS.md`](FEEDS-STATUS.md)).
 
 | קטגוריה | פידים | קטגוריות במקור |
 |---|---|---|
-| חדשות ואקטואליה (News & Current Affairs) | 195 | News, כל קובצי המדינות, רשימה ידנית (curated.json) |
+| חדשות ואקטואליה (News & Current Affairs) | 194 | News, כל קובצי המדינות, רשימה ידנית (curated.json) |
 | טכנולוגיה וגאדג'טים (Technology & Gadgets) | 100 | Tech, Android, Apple, Programming, Android Development, iOS Development, Web Development, UI - UX, Cyber security, רשימה ידנית (curated.json) |
 | כלכלה ועסקים (Economy & Business) | 52 | Business & Economy, Startups, Personal finance, Cryptocurrency, רשימה ידנית (curated.json) |
-| ספורט (Sports) | 35 | Sports, Football, Cricket, Tennis, רשימה ידנית (curated.json) |
+| ספורט (Sports) | 36 | Sports, Football, Cricket, Tennis, רשימה ידנית (curated.json) |
 | תרבות ופנאי (Culture & Entertainment) | 24 | Movies, Television, Books, History, Photography, רשימה ידנית (curated.json) |
 | בריאות ורפואה (Health & Medicine) | 2 | רשימה ידנית (curated.json) |
 | מדע וסביבה (Science & Environment) | 48 | Science, Space, Environment, Nature, Animal & Wildlife, רשימה ידנית (curated.json) |
 | מוזיקה (Music) | 4 | Music, רשימה ידנית (curated.json) |
-| גיימינג (Gaming) | 28 | Gaming, Chess, רשימה ידנית (curated.json) |
+| גיימינג (Gaming) | 27 | Gaming, Chess, רשימה ידנית (curated.json) |
 | אוכל וקולינריה (Food & Cooking) | 14 | Food, רשימה ידנית (curated.json) |
 | תיירות ופנאי (Travel & Leisure) | 10 | Travel, רשימה ידנית (curated.json) |
 | רכב ותחבורה (Cars & Transportation) | 14 | Cars, רשימה ידנית (curated.json) |
@@ -115,13 +115,13 @@
 | [The Rio Times](https://www.riotimesonline.com/feed/) | riotimesonline.com | en | Country: Brazil |
 | [UOL](http://rss.home.uol.com.br/index.xml) | uol.com.br | pt | Country: Brazil |
 | [CBC \| Top Stories News](https://www.cbc.ca/cmlink/rss-topstories) | cbc.ca | en | Country: Canada |
+| [Financial Post](https://business.financialpost.com/feed/) | financialpost.com | en | Country: Canada |
 | [globalnews.ca](https://globalnews.ca/feed/) | globalnews.ca | en | Country: Canada |
 | [LaPresse.ca - Actualités](https://www.lapresse.ca/actualites/rss) | lapresse.ca | fr | Country: Canada |
-| [National Post](https://nationalpost.com/feed) | nationalpost.com | en | Country: Canada |
+| [National Post](https://nationalpost.com/feed/) | nationalpost.com | en | Country: Canada |
 | [Ottawa Citizen](https://ottawacitizen.com/feed) | ottawacitizen.com | en | Country: Canada |
-| [The Province](https://theprovince.com/feed) | theprovince.com | en | Country: Canada |
+| [The Province](https://theprovince.com/feed/) | theprovince.com | en | Country: Canada |
 | [Toronto Sun - RSS Feed](https://torontosun.com/category/news/feed) | torontosun.com | en | Country: Canada |
-| [Aktuell - FAZ.NET](https://www.faz.net/rss/aktuell/) | faz.net | de | Country: Germany |
 | [Deutsche Welle](https://rss.dw.com/rdf/rss-en-all) | dw.com | de | Country: Germany |
 | [tagesschau.de - Die Nachrichten der ARD](http://www.tagesschau.de/xml/rss2) | tagesschau.de | de | Country: Germany |
 | [ZEIT ONLINE \| Nachrichten, Hintergründe und Debatten](http://newsfeed.zeit.de/index) | zeit.de | de | Country: Germany |
@@ -173,7 +173,6 @@
 | [ઈન્ડિયા \| દિવ્ય ભાસ્કર](https://www.divyabhaskar.co.in/rss-feed/1037/) | divyabhaskar.co.in | gu | Country: India |
 | [تابناک \| TABNAK](https://tabnak.ir/fa/rss/allnews) | tabnak.ir | fa | Country: Iran |
 | [خبرگزاری ایسنا \| صفحه اصلی \|  ISNA News Agency](https://www.isna.ir/rss) | isna.ir | fa | Country: Iran |
-| [خبرگزاری باشگاه خبرنگاران \| آخرین اخبار ایران و جهان \| YJC](https://www.yjc.ir/fa/rss/allnews) | yjc.ir | fa | Country: Iran |
 | [خبرگزاری خبرآنلاین - آخرین اخبار ایران و جهان \| Khabaronline](https://www.khabaronline.ir/rss) | khabaronline.ir | fa | Country: Iran |
 | [خبرگزاری مهر \| اخبار ایران و جهان \| Mehr News Agency](https://www.mehrnews.com/rss) | mehrnews.com | fa | Country: Iran |
 | [عصر ايران](https://www.asriran.com/fa/rss/allnews) | asriran.com | fa | Country: Iran |
@@ -379,7 +378,6 @@
 | [Bitcoin News](https://news.bitcoin.com/feed/) | news.bitcoin.com | en | Cryptocurrency |
 | [Bloomberg Originals](https://www.youtube.com/feeds/videos.xml?user=Bloomberg) | youtube.com | en | Business & Economy |
 | [Breaking News on Seeking Alpha](https://seekingalpha.com/market_currents.xml) | seekingalpha.com | en | Business & Economy |
-| [Budgets Are Sexy](https://feeds2.feedburner.com/budgetsaresexy) | budgetsaresexy.com | en | Personal finance |
 | [Business Insider](https://www.youtube.com/feeds/videos.xml?user=businessinsider) | youtube.com | en | Business & Economy |
 | [Cointelegraph.com News](https://cointelegraph.com/rss) | cointelegraph.com | en | Cryptocurrency |
 | [Cryptocurrency News & Discussion](https://www.reddit.com/r/CryptoCurrency/.rss) | reddit.com | en | Cryptocurrency |
@@ -415,6 +413,7 @@
 | [Product Hunt — The best new products, every day](https://www.producthunt.com/feed) | producthunt.com | en | Startups |
 | [SavingAdvice.com Blog](https://www.savingadvice.com/feed/) | savingadvice.com | en | Personal finance |
 | [Small Business Trends](https://feeds2.feedburner.com/SmallBusinessTrends) | smallbiztrends.com | en | Startups |
+| [Smart Passive Income](http://feeds.feedburner.com/smartpassiveincome) | smartpassiveincome.com | en | Startups |
 | [Steve Blank](https://steveblank.com/feed/) | steveblank.com | en | Startups |
 | [The College Investor](https://thecollegeinvestor.com/feed/) | thecollegeinvestor.com | en | Personal finance |
 | [The Intercom Blog](https://www.intercom.com/blog/feed) | intercom.com | en | Startups |
@@ -451,6 +450,7 @@
 | [Kooora](https://feeds.footballco.com/kooora/feed/6p5bsxot7te8yick) | kooora.com | ar | Curated |
 | [NDTV News Search Records Found 1000](http://feeds.feedburner.com/ndtvsports-cricket) | ndtv.com | en | Cricket |
 | [NYT > Sports > Soccer](https://rss.nytimes.com/services/xml/rss/nyt/Soccer.xml) | nytimes.com | en | Football |
+| [NYT > Sports > Tennis](https://rss.nytimes.com/services/xml/rss/nyt/Tennis.xml) | nytimes.com | en | Tennis |
 | [Pakistan Cricket](https://www.youtube.com/feeds/videos.xml?channel_id=UCiWrjBhlICf_L_RK5y6Vrxw) | youtube.com | en | Cricket |
 | [Perfect Tennis](https://www.perfect-tennis.com/feed/) | perfect-tennis.com | en | Tennis |
 | [Reddit Sports](https://www.reddit.com/r/sports.rss) | reddit.com | en | Sports |
@@ -586,7 +586,6 @@
 | [Kotaku](https://kotaku.com/rss) | kotaku.com | en | Gaming |
 | [Lichess's Blog](https://lichess.org/blog.atom) | lichess.org | en | Chess |
 | [Makeup and Beauty Blog \| Makeup Reviews, Swatches and How-To Makeup](https://makeupandbeautyblog.com/feed/) | makeupandbeautyblog.com | en | Gaming |
-| [PlayStation.Blog](http://feeds.feedburner.com/psblog) | blog.playstation.com | en | Gaming |
 | [Polygon.com](https://www.polygon.com/rss/index.xml) | polygon.com | en | Gaming |
 | [r/Chess](https://www.reddit.com/r/chess/.rss) | reddit.com | en | Chess |
 | [r/gaming](https://www.reddit.com/r/gaming.rss) | reddit.com | en | Gaming |
@@ -735,7 +734,6 @@
 | [Developer Tea](https://feeds.simplecast.com/dLRotFGk) | developertea.com | en | Programming |
 | [Discovery](https://podcasts.files.bbci.co.uk/p002w557.rss) | bbc.co.uk | en | Science |
 | [EconTalk](https://feeds.simplecast.com/wgl4xEgL) | simplecast.econtalk.org | en | Business & Economy |
-| [Epicenter - Learn about Crypto, Blockchain, Ethereum, Bitcoin and Distributed Technologies](https://feeds.simplecast.com/lKmQDG9R) | epicenter.tv | en | Cryptocurrency |
 | [FLOSS Weekly (Audio)](https://feeds.twit.tv/floss.xml) | twit.tv | en | Programming |
 | [Fragmented - AI Developer Podcast](https://feeds.simplecast.com/LpAGSLnY) | fragmentedpodcast.com | en | Android Development |
 | [Gastropod](https://www.omnycontent.com/d/playlist/aaea4e69-af51-495e-afc9-a9760146922b/2a195077-f014-41d2-8313-ab190186b4c2/277bcd5c-0a05-4c14-8ba6-ab190186b4d5/podcast.rss) | gastropod.com | en | Science |
@@ -754,6 +752,7 @@
 | [Nerd's Eye View \| Kitces.com](http://feeds.feedblitz.com/kitcesnerdseyeview&x=1) | kitces.com | en | Personal finance |
 | [Perpetual Chess Podcast](https://feeds.megaphone.fm/BLU4811105299) | perpetualchesspod.com | en | Chess |
 | [Planet Money](https://feeds.npr.org/510289/podcast.xml) | npr.org | en | Business & Economy |
+| [PlayStation.Blog](http://feeds.feedburner.com/psblog) | blog.playstation.com | en | Gaming |
 | [Podcast Archives - Software Engineering Daily](https://softwareengineeringdaily.com/category/podcast/feed) | softwareengineeringdaily.com | en | Programming |
 | [Probably Science](https://probablyscience.libsyn.com/rss) | probablyscience.com | en | Science |
 | [Programming Throwdown](http://feeds.feedburner.com/ProgrammingThrowdown) | programmingthrowdown.com | en | Programming |

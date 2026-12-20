@@ -3,8 +3,8 @@
   "name": "israeli-rss-feeds/world",
   "description": "International RSS catalog converted from plenaryapp/awesome-rss-feeds (CC0) plus a curated list (world/curated.json), every feed verified live",
   "source": "https://github.com/plenaryapp/awesome-rss-feeds",
-  "generated_at": "2026-12-13",
-  "feed_count": 693,
+  "generated_at": "2026-12-20",
+  "feed_count": 692,
   "categories": [
     {
       "id": "news",
@@ -27,7 +27,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdb8df1a7e8",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Al-Araby Al-Jadeed",
@@ -59,7 +59,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.alittihad.info/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Al-Quds Al-Arabi",
@@ -76,7 +76,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.alquds.co.uk/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Asharq Al-Awsat",
@@ -93,7 +93,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://aawsat.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BBC Arabic",
@@ -110,7 +110,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://feeds.bbci.co.uk/arabic/rss.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BBC News",
@@ -127,7 +127,7 @@
           },
           "upstream_category": "News",
           "source_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BBC Russian",
@@ -144,7 +144,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://feeds.bbci.co.uk/russian/rss.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "DW Arabic",
@@ -161,7 +161,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://rss.dw.com/rdf/rss-ar-all",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "DW Russian",
@@ -178,7 +178,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://rss.dw.com/rdf/rss-ru-all",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Euronews Russian",
@@ -195,7 +195,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://ru.euronews.com/rss?format=mrss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "France 24 Arabic",
@@ -212,7 +212,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.france24.com/ar/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Hespress",
@@ -229,7 +229,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.hespress.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Independent Arabia",
@@ -246,7 +246,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.independentarabia.com/rss.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Interfax",
@@ -263,7 +263,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.interfax.ru/rss.asp",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "International: Top News And Analysis",
@@ -280,7 +280,7 @@
           },
           "upstream_category": "News",
           "source_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Meduza",
@@ -297,7 +297,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://meduza.io/rss/all",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NDTV News Search Records Found 1000",
@@ -314,7 +314,7 @@
           },
           "upstream_category": "News",
           "source_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Newsru.co.il (Russian-language Israel news)",
@@ -331,7 +331,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.newsru.co.il/il/www/news/all",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Novaya Gazeta Europe",
@@ -348,7 +348,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://novayagazeta.eu/feed/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NYT > World News",
@@ -365,7 +365,7 @@
           },
           "upstream_category": "News",
           "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "RBC",
@@ -382,7 +382,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://rssexport.rbc.ru/rbcnews/news/30/full.rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Sky News Arabia",
@@ -399,7 +399,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.skynewsarabia.com/web/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Top stories - Google News",
@@ -416,7 +416,7 @@
           },
           "upstream_category": "News",
           "source_url": "https://news.google.com/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Vedomosti",
@@ -433,7 +433,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.vedomosti.ru/rss/news",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Watan",
@@ -450,7 +450,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.watanserb.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "World",
@@ -465,7 +465,7 @@
           },
           "upstream_category": "News",
           "source_url": "http://feeds.washingtonpost.com/rss/world",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "World News",
@@ -499,7 +499,7 @@
           },
           "upstream_category": "News",
           "source_url": "https://www.theguardian.com/world/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
@@ -516,7 +516,7 @@
           },
           "upstream_category": "News",
           "source_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "ABC News",
@@ -552,7 +552,7 @@
           "upstream_category": "Country: Australia",
           "source_url": "https://www.brisbanetimes.com.au/rss/feed.xml",
           "country": "AU",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Business News - Latest Headlines",
@@ -570,7 +570,7 @@
           "upstream_category": "Country: Australia",
           "source_url": "https://www.businessnews.com.au/rssfeed/latest.rss",
           "country": "AU",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Crikey",
@@ -588,7 +588,7 @@
           "upstream_category": "Country: Australia",
           "source_url": "https://feeds.feedburner.com/com/rCTl",
           "country": "AU",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Independent Australia",
@@ -606,7 +606,7 @@
           "upstream_category": "Country: Australia",
           "source_url": "http://feeds.feedburner.com/IndependentAustralia",
           "country": "AU",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "PerthNow",
@@ -624,7 +624,7 @@
           "upstream_category": "Country: Australia",
           "source_url": "https://www.perthnow.com.au/news/feed",
           "country": "AU",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Sydney Morning Herald - Latest News",
@@ -642,7 +642,7 @@
           "upstream_category": "Country: Australia",
           "source_url": "https://www.smh.com.au/rss/feed.xml",
           "country": "AU",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Age - Latest News",
@@ -660,7 +660,7 @@
           "upstream_category": "Country: Australia",
           "source_url": "https://www.theage.com.au/rss/feed.xml",
           "country": "AU",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Canberra Times - Local News",
@@ -678,7 +678,7 @@
           "upstream_category": "Country: Australia",
           "source_url": "https://www.canberratimes.com.au/rss.xml",
           "country": "AU",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BD24Live.com",
@@ -696,7 +696,7 @@
           "upstream_category": "Country: Bangladesh",
           "source_url": "https://www.bd24live.com/feed",
           "country": "BD",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "jagonews24.com | rss Feed",
@@ -712,7 +712,7 @@
           "upstream_category": "Country: Bangladesh",
           "source_url": "https://www.jagonews24.com/rss/rss.xml",
           "country": "BD",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "প্রথম আলো",
@@ -730,7 +730,7 @@
           "upstream_category": "Country: Bangladesh",
           "source_url": "https://www.prothomalo.com/feed/",
           "country": "BD",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Brasil Wire",
@@ -764,7 +764,7 @@
           "upstream_category": "Country: Brazil",
           "source_url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
           "country": "BR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Jornal de Brasília",
@@ -782,7 +782,7 @@
           "upstream_category": "Country: Brazil",
           "source_url": "https://jornaldebrasilia.com.br/feed/",
           "country": "BR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Rio Times",
@@ -800,7 +800,7 @@
           "upstream_category": "Country: Brazil",
           "source_url": "https://riotimesonline.com/feed/",
           "country": "BR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "UOL",
@@ -818,7 +818,7 @@
           "upstream_category": "Country: Brazil",
           "source_url": "http://rss.home.uol.com.br/index.xml",
           "country": "BR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "CBC | Top Stories News",
@@ -836,7 +836,23 @@
           "upstream_category": "Country: Canada",
           "source_url": "https://www.cbc.ca/cmlink/rss-topstories",
           "country": "CA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
+        },
+        {
+          "title": "Financial Post",
+          "url": "https://business.financialpost.com/feed/",
+          "site": "financialpost.com",
+          "homepage": "https://financialpost.com/",
+          "language": "en",
+          "popularity": {
+            "feedly_subscribers": null,
+            "tranco_rank": null,
+            "source": []
+          },
+          "upstream_category": "Country: Canada",
+          "source_url": "https://business.financialpost.com/feed/",
+          "country": "CA",
+          "last_item": "2026-12-19"
         },
         {
           "title": "globalnews.ca",
@@ -854,7 +870,7 @@
           "upstream_category": "Country: Canada",
           "source_url": "https://globalnews.ca/feed/",
           "country": "CA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "LaPresse.ca - Actualités",
@@ -872,13 +888,13 @@
           "upstream_category": "Country: Canada",
           "source_url": "https://www.lapresse.ca/actualites/rss",
           "country": "CA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "National Post",
-          "url": "https://nationalpost.com/feed",
+          "url": "https://nationalpost.com/feed/",
           "site": "nationalpost.com",
-          "homepage": "https://nationalpost.com",
+          "homepage": "https://nationalpost.com/",
           "language": "en",
           "popularity": {
             "feedly_subscribers": null,
@@ -890,7 +906,7 @@
           "upstream_category": "Country: Canada",
           "source_url": "https://nationalpost.com/feed/",
           "country": "CA",
-          "last_item": "2026-10-25"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Ottawa Citizen",
@@ -912,9 +928,9 @@
         },
         {
           "title": "The Province",
-          "url": "https://theprovince.com/feed",
+          "url": "https://theprovince.com/feed/",
           "site": "theprovince.com",
-          "homepage": "https://theprovince.com",
+          "homepage": "https://theprovince.com/",
           "language": "en",
           "popularity": {
             "feedly_subscribers": null,
@@ -926,7 +942,7 @@
           "upstream_category": "Country: Canada",
           "source_url": "https://theprovince.com/feed/",
           "country": "CA",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Toronto Sun - RSS Feed",
@@ -947,22 +963,6 @@
           "last_item": "2026-12-13"
         },
         {
-          "title": "Aktuell - FAZ.NET",
-          "url": "https://www.faz.net/rss/aktuell/",
-          "site": "faz.net",
-          "homepage": "https://www.faz.net/aktuell/",
-          "language": "de",
-          "popularity": {
-            "feedly_subscribers": null,
-            "tranco_rank": null,
-            "source": []
-          },
-          "upstream_category": "Country: Germany",
-          "source_url": "https://www.faz.net/rss/aktuell/",
-          "country": "DE",
-          "last_item": "2026-12-06"
-        },
-        {
           "title": "Deutsche Welle",
           "url": "https://rss.dw.com/rdf/rss-en-all",
           "site": "dw.com",
@@ -978,7 +978,7 @@
           "upstream_category": "Country: Germany",
           "source_url": "https://rss.dw.com/rdf/rss-en-all",
           "country": "DE",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "tagesschau.de - Die Nachrichten der ARD",
@@ -996,7 +996,7 @@
           "upstream_category": "Country: Germany",
           "source_url": "http://www.tagesschau.de/xml/rss2",
           "country": "DE",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "ZEIT ONLINE | Nachrichten, Hintergründe und Debatten",
@@ -1014,7 +1014,7 @@
           "upstream_category": "Country: Germany",
           "source_url": "http://newsfeed.zeit.de/index",
           "country": "DE",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "EL PAÍS: el periódico global",
@@ -1032,7 +1032,7 @@
           "upstream_category": "Country: Spain",
           "source_url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
           "country": "ES",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "ElDiario.es - ElDiario.es",
@@ -1050,7 +1050,7 @@
           "upstream_category": "Country: Spain",
           "source_url": "https://www.eldiario.es/rss/",
           "country": "ES",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "España",
@@ -1068,13 +1068,13 @@
           "upstream_category": "Country: Spain",
           "source_url": "https://rss.elconfidencial.com/espana/",
           "country": "ES",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Euro Weekly News Spain",
           "url": "https://euroweeklynews.com/feed/",
           "site": "euroweeklynews.com",
-          "homepage": "https://euroweeklynews.com",
+          "homepage": "https://euroweeklynews.com/",
           "language": "en",
           "popularity": {
             "feedly_subscribers": null,
@@ -1086,7 +1086,7 @@
           "upstream_category": "Country: Spain",
           "source_url": "https://www.euroweeklynews.com/feed/",
           "country": "ES",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "huffingtonpost.es",
@@ -1104,7 +1104,7 @@
           "upstream_category": "Country: Spain",
           "source_url": "https://www.huffingtonpost.es/feeds/index.xml",
           "country": "ES",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Portada // expansion",
@@ -1140,7 +1140,7 @@
           "upstream_category": "Country: Spain",
           "source_url": "https://feeds.thelocal.com/rss/es",
           "country": "ES",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "france24.com",
@@ -1158,7 +1158,7 @@
           "upstream_category": "Country: France",
           "source_url": "https://www.france24.com/en/rss",
           "country": "FR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Franceinfo - Les Titres",
@@ -1176,7 +1176,7 @@
           "upstream_category": "Country: France",
           "source_url": "https://www.francetvinfo.fr/titres.rss",
           "country": "FR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "L'essentiel",
@@ -1192,7 +1192,7 @@
           "upstream_category": "Country: France",
           "source_url": "https://www.sudouest.fr/essentiel/rss.xml",
           "country": "FR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "L'Obs - A la une",
@@ -1210,7 +1210,7 @@
           "upstream_category": "Country: France",
           "source_url": "https://www.nouvelobs.com/a-la-une/rss.xml",
           "country": "FR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
@@ -1228,7 +1228,7 @@
           "upstream_category": "Country: France",
           "source_url": "https://www.ladepeche.fr/rss.xml",
           "country": "FR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Le Huffington Post",
@@ -1246,7 +1246,7 @@
           "upstream_category": "Country: France",
           "source_url": "https://www.huffingtonpost.fr/feeds/index.xml",
           "country": "FR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Le Monde.fr - Actualités et Infos en France et dans le monde",
@@ -1264,7 +1264,7 @@
           "upstream_category": "Country: France",
           "source_url": "https://www.lemonde.fr/rss/une.xml",
           "country": "FR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Mediapart",
@@ -1282,7 +1282,7 @@
           "upstream_category": "Country: France",
           "source_url": "https://www.mediapart.fr/articles/feed",
           "country": "FR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Ouest-France - Actualité",
@@ -1300,7 +1300,7 @@
           "upstream_category": "Country: France",
           "source_url": "https://www.ouest-france.fr/rss-en-continu.xml",
           "country": "FR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Paris Star",
@@ -1334,7 +1334,7 @@
           "upstream_category": "Country: United Kingdom",
           "source_url": "http://feeds.bbci.co.uk/news/rss.xml",
           "country": "GB",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Home | Mail Online",
@@ -1352,7 +1352,7 @@
           "upstream_category": "Country: United Kingdom",
           "source_url": "https://www.dailymail.co.uk/home/index.rss",
           "country": "GB",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Independent",
@@ -1370,7 +1370,7 @@
           "upstream_category": "Country: United Kingdom",
           "source_url": "http://www.independent.co.uk/news/uk/rss",
           "country": "GB",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Hong Kong Free Press HKFP",
@@ -1388,7 +1388,7 @@
           "upstream_category": "Country: Hong Kong SAR China",
           "source_url": "https://www.hongkongfp.com/feed/",
           "country": "HK",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "hongkongnews.net latest rss headlines",
@@ -1404,7 +1404,7 @@
           "upstream_category": "Country: Hong Kong SAR China",
           "source_url": "http://feeds.hongkongnews.net/rss/b82693edf38ebff8",
           "country": "HK",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Republika Online RSS Feed",
@@ -1422,7 +1422,7 @@
           "upstream_category": "Country: Indonesia",
           "source_url": "https://www.republika.co.id/rss/",
           "country": "ID",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Irish Mirror - Home",
@@ -1440,7 +1440,7 @@
           "upstream_category": "Country: Ireland",
           "source_url": "https://www.irishmirror.ie/?service=rss",
           "country": "IE",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "IrishCentral.com - Top Stories",
@@ -1458,7 +1458,7 @@
           "upstream_category": "Country: Ireland",
           "source_url": "https://feeds.feedburner.com/IrishCentral",
           "country": "IE",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "IrishExaminer.com",
@@ -1476,7 +1476,7 @@
           "upstream_category": "Country: Ireland",
           "source_url": "https://feeds.feedburner.com/ietopstories",
           "country": "IE",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The42",
@@ -1494,7 +1494,7 @@
           "upstream_category": "Country: Ireland",
           "source_url": "https://www.the42.ie/feed/",
           "country": "IE",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "TheJournal.ie",
@@ -1512,7 +1512,7 @@
           "upstream_category": "Country: Ireland",
           "source_url": "https://www.thejournal.ie/feed/",
           "country": "IE",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BBC News - India",
@@ -1530,7 +1530,7 @@
           "upstream_category": "Country: India",
           "source_url": "http://feeds.bbci.co.uk/news/world/asia/india/rss.xml",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Business Line - Home",
@@ -1548,7 +1548,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://www.thehindubusinessline.com/feeder/default.rss",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Deccan Chronicle - Latest India news | Breaking news | Hyderabad News | World news | Business news | Politics | Technology news",
@@ -1566,7 +1566,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://www.deccanchronicle.com/rss_feed/",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Free Press Journal",
@@ -1584,7 +1584,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://www.freepressjournal.in/stories.rss",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Home Page",
@@ -1602,7 +1602,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://www.business-standard.com/rss/home_page_top_stories.rss",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "India News",
@@ -1620,7 +1620,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://www.dnaindia.com/feeds/india.xml",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "India Today | Latest Stories",
@@ -1638,7 +1638,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://www.indiatoday.in/rss/home",
           "country": "IN",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "India | The Guardian",
@@ -1656,7 +1656,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://www.theguardian.com/world/india/rss",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Latest And Breaking Hindi News Headlines, News In Hindi | अमर उजाला हिंदी न्यूज़ | - Amar Ujala",
@@ -1674,7 +1674,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://www.amarujala.com/rss/breaking-news.xml",
           "country": "IN",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NDTV News -   Topstories",
@@ -1692,7 +1692,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://feeds.feedburner.com/ndtvnews-top-stories",
           "country": "IN",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "OpIndia",
@@ -1710,7 +1710,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://feeds.feedburner.com/opindia",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Scroll.in",
@@ -1746,7 +1746,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://prod-qt-images.s3.amazonaws.com/production/swarajya/feed.xml",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "TechGenyz",
@@ -1764,7 +1764,7 @@
           "upstream_category": "Country: India",
           "source_url": "http://feeds.feedburner.com/techgenyz",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "The Hindu - Home",
@@ -1782,7 +1782,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://www.thehindu.com/feeder/default.rss",
           "country": "IN",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Times of India",
@@ -1800,7 +1800,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
           "country": "IN",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "देश | दैनिक भास्कर",
@@ -1818,7 +1818,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://www.bhaskar.com/rss-feed/1061/",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "ઈન્ડિયા | દિવ્ય ભાસ્કર",
@@ -1836,7 +1836,7 @@
           "upstream_category": "Country: India",
           "source_url": "https://www.divyabhaskar.co.in/rss-feed/1037/",
           "country": "IN",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "تابناک | TABNAK",
@@ -1854,7 +1854,7 @@
           "upstream_category": "Country: Iran",
           "source_url": "https://www.tabnak.ir/fa/rss/allnews",
           "country": "IR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "خبرگزاری ایسنا | صفحه اصلی |  ISNA News Agency",
@@ -1872,25 +1872,7 @@
           "upstream_category": "Country: Iran",
           "source_url": "https://www.isna.ir/rss",
           "country": "IR",
-          "last_item": "2026-12-13"
-        },
-        {
-          "title": "خبرگزاری باشگاه خبرنگاران | آخرین اخبار ایران و جهان | YJC",
-          "url": "https://www.yjc.ir/fa/rss/allnews",
-          "site": "yjc.ir",
-          "homepage": "https://www.yjc.ir",
-          "language": "fa",
-          "popularity": {
-            "feedly_subscribers": null,
-            "tranco_rank": 26702,
-            "source": [
-              "tranco"
-            ]
-          },
-          "upstream_category": "Country: Iran",
-          "source_url": "https://www.yjc.ir/fa/rss/allnews",
-          "country": "IR",
-          "last_item": "2026-12-06"
+          "last_item": "2026-12-20"
         },
         {
           "title": "خبرگزاری خبرآنلاین - آخرین اخبار ایران و جهان | Khabaronline",
@@ -1908,7 +1890,7 @@
           "upstream_category": "Country: Iran",
           "source_url": "https://www.khabaronline.ir/rss",
           "country": "IR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "خبرگزاری مهر | اخبار ایران و جهان | Mehr News Agency",
@@ -1926,7 +1908,7 @@
           "upstream_category": "Country: Iran",
           "source_url": "https://www.mehrnews.com/rss",
           "country": "IR",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "عصر ايران",
@@ -1962,7 +1944,7 @@
           "upstream_category": "Country: Italy",
           "source_url": "http://rss.adnkronos.com/RSS_PrimaPagina.xml",
           "country": "IT",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Il Mattino Web",
@@ -1980,7 +1962,7 @@
           "upstream_category": "Country: Italy",
           "source_url": "https://www.ilmattino.it/?sez=XML&args&p=search&args[box]=Home&limit=20&layout=rss",
           "country": "IT",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Internazionale",
@@ -1998,7 +1980,7 @@
           "upstream_category": "Country: Italy",
           "source_url": "https://www.internazionale.it/sitemaps/rss.xml",
           "country": "IT",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Italy | The Guardian",
@@ -2016,7 +1998,7 @@
           "upstream_category": "Country: Italy",
           "source_url": "https://www.theguardian.com/world/italy/rss",
           "country": "IT",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Milan News",
@@ -2034,7 +2016,7 @@
           "upstream_category": "Country: Italy",
           "source_url": "https://www.milannews.it/rss/",
           "country": "IT",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Panorama",
@@ -2052,7 +2034,7 @@
           "upstream_category": "Country: Italy",
           "source_url": "https://www.panorama.it/feeds/feed.rss",
           "country": "IT",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Repubblica.it > Homepage",
@@ -2070,7 +2052,7 @@
           "upstream_category": "Country: Italy",
           "source_url": "https://www.repubblica.it/rss/homepage/rss2.0.xml",
           "country": "IT",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "RSS di   - ANSA.it",
@@ -2088,7 +2070,7 @@
           "upstream_category": "Country: Italy",
           "source_url": "https://www.ansa.it/sito/ansait_rss.xml",
           "country": "IT",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Local",
@@ -2106,7 +2088,7 @@
           "upstream_category": "Country: Italy",
           "source_url": "https://feeds.thelocal.com/rss/it",
           "country": "IT",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BRIDGE（ブリッジ）テクノロジー＆スタートアップ情報",
@@ -2124,7 +2106,7 @@
           "upstream_category": "Country: Japan",
           "source_url": "http://feeds.feedburner.com/SdJapan",
           "country": "JP",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Japan Today",
@@ -2178,7 +2160,7 @@
           "upstream_category": "Country: Japan",
           "source_url": "https://www.nytimes.com/svc/collections/v1/publish/http://www.nytimes.com/topic/destination/japan/rss.xml",
           "country": "JP",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "朝日新聞デジタル",
@@ -2196,7 +2178,7 @@
           "upstream_category": "Country: Japan",
           "source_url": "http://rss.asahi.com/rss/asahi/newsheadlines.rdf",
           "country": "JP",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "DVB Multimedia Group",
@@ -2212,7 +2194,7 @@
           "upstream_category": "Country: Myanmar (Burma)",
           "source_url": "http://www.dvb.no/feed",
           "country": "MM",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "24 Horas",
@@ -2230,7 +2212,7 @@
           "upstream_category": "Country: Mexico",
           "source_url": "https://www.24-horas.mx/feed/",
           "country": "MX",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "8 Columnas",
@@ -2246,7 +2228,7 @@
           "upstream_category": "Country: Mexico",
           "source_url": "https://8columnas.com.mx/feed/",
           "country": "MX",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "DEBATE",
@@ -2264,7 +2246,7 @@
           "upstream_category": "Country: Mexico",
           "source_url": "https://www.debate.com.mx/rss/feed.xml",
           "country": "MX",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "El Financiero",
@@ -2282,7 +2264,7 @@
           "upstream_category": "Country: Mexico",
           "source_url": "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml",
           "country": "MX",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "El Informador :: Noticias de Jalisco, México, Deportes & Entretenimiento",
@@ -2300,7 +2282,7 @@
           "upstream_category": "Country: Mexico",
           "source_url": "https://www.informador.mx/rss/ultimas-noticias.xml",
           "country": "MX",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "ElNorte",
@@ -2318,7 +2300,7 @@
           "upstream_category": "Country: Mexico",
           "source_url": "https://www.elnorte.com/rss/portada.xml",
           "country": "MX",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Lo último en Vanguardia MX",
@@ -2336,7 +2318,7 @@
           "upstream_category": "Country: Mexico",
           "source_url": "https://vanguardia.com.mx/rss.xml",
           "country": "MX",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Mexico News Daily",
@@ -2354,7 +2336,7 @@
           "upstream_category": "Country: Mexico",
           "source_url": "https://mexiconewsdaily.com/feed/",
           "country": "MX",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Mexico | The Guardian",
@@ -2372,7 +2354,7 @@
           "upstream_category": "Country: Mexico",
           "source_url": "https://www.theguardian.com/world/mexico/rss",
           "country": "MX",
-          "last_item": "2026-11-24"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Portada, El Siglo de Torreón",
@@ -2390,7 +2372,7 @@
           "upstream_category": "Country: Mexico",
           "source_url": "https://www.elsiglodetorreon.com.mx/index.xml",
           "country": "MX",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Reforma",
@@ -2408,7 +2390,7 @@
           "upstream_category": "Country: Mexico",
           "source_url": "https://www.reforma.com/rss/portada.xml",
           "country": "MX",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Daily Post Nigeria",
@@ -2426,7 +2408,7 @@
           "upstream_category": "Country: Nigeria",
           "source_url": "https://dailypost.ng/feed",
           "country": "NG",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Information Nigeria",
@@ -2444,7 +2426,7 @@
           "upstream_category": "Country: Nigeria",
           "source_url": "https://www.informationng.com/feed",
           "country": "NG",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Legit.ng",
@@ -2462,7 +2444,7 @@
           "upstream_category": "Country: Nigeria",
           "source_url": "https://www.legit.ng/rss/all.rss",
           "country": "NG",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Nigeria News Links | Today's Updates - Nigerian Bulletin",
@@ -2496,7 +2478,7 @@
           "upstream_category": "Country: Nigeria",
           "source_url": "http://feeds.feedburner.com/Nigerianeye",
           "country": "NG",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Premium Times Nigeria",
@@ -2514,7 +2496,7 @@
           "upstream_category": "Country: Nigeria",
           "source_url": "https://www.premiumtimesng.com/feed",
           "country": "NG",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Tribune Online",
@@ -2532,7 +2514,7 @@
           "upstream_category": "Country: Nigeria",
           "source_url": "http://tribuneonlineng.com/feed/",
           "country": "NG",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BusinessWorld",
@@ -2550,7 +2532,7 @@
           "upstream_category": "Country: Philippines",
           "source_url": "https://www.bworldonline.com/feed/",
           "country": "PH",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Current PH",
@@ -2566,7 +2548,7 @@
           "upstream_category": "Country: Philippines",
           "source_url": "https://currentph.com/feed/",
           "country": "PH",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "GMA News Online / News",
@@ -2584,7 +2566,7 @@
           "upstream_category": "Country: Philippines",
           "source_url": "https://data.gmanews.tv/gno/rss/news/feed.xml",
           "country": "PH",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "INQUIRER.net",
@@ -2602,7 +2584,7 @@
           "upstream_category": "Country: Philippines",
           "source_url": "https://www.inquirer.net/fullfeed",
           "country": "PH",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Interaksyon",
@@ -2620,7 +2602,7 @@
           "upstream_category": "Country: Philippines",
           "source_url": "https://www.interaksyon.com/feed/",
           "country": "PH",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "PhilNews.XYZ",
@@ -2654,7 +2636,7 @@
           "upstream_category": "Country: Philippines",
           "source_url": "https://www.philstar.com/rss/headlines",
           "country": "PH",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "TechPinas : Philippines' Technology News, Tips and Reviews Blog",
@@ -2672,7 +2654,7 @@
           "upstream_category": "Country: Philippines",
           "source_url": "http://feeds.feedburner.com/Techpinas",
           "country": "PH",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Top Gear: The Philippine authority on cars and the automotive industry",
@@ -2690,7 +2672,7 @@
           "upstream_category": "Country: Philippines",
           "source_url": "https://www.topgear.com.ph/feed/rss1",
           "country": "PH",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "UNBOX PH",
@@ -2708,7 +2690,7 @@
           "upstream_category": "Country: Philippines",
           "source_url": "https://www.unbox.ph/feed/",
           "country": "PH",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "News Blog",
@@ -2724,7 +2706,7 @@
           "upstream_category": "Country: Pakistan",
           "source_url": "https://newsnblogs.com/feed/",
           "country": "PK",
-          "last_item": "2026-12-04"
+          "last_item": "2026-12-07"
         },
         {
           "title": "The Express Tribune",
@@ -2742,7 +2724,7 @@
           "upstream_category": "Country: Pakistan",
           "source_url": "https://tribune.com.pk/feed/home",
           "country": "PK",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Nation - Top Stories",
@@ -2760,7 +2742,7 @@
           "upstream_category": "Country: Pakistan",
           "source_url": "https://nation.com.pk/rss/top-stories",
           "country": "PK",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "UrduPoint.com All Urdu News",
@@ -2778,7 +2760,7 @@
           "upstream_category": "Country: Pakistan",
           "source_url": "https://www.urdupoint.com/rss/urdupoint.rss",
           "country": "PK",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-19"
         },
         {
           "title": "ایکسپریس اردو",
@@ -2796,7 +2778,7 @@
           "upstream_category": "Country: Pakistan",
           "source_url": "https://www.express.pk/feed/",
           "country": "PK",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "قومی خبریں",
@@ -2814,7 +2796,7 @@
           "upstream_category": "Country: Pakistan",
           "source_url": "https://jang.com.pk/rss/1/1",
           "country": "PK",
-          "last_item": "2026-12-14"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Dziennik.pl Dziennik - dziennik.pl",
@@ -2832,7 +2814,7 @@
           "upstream_category": "Country: Poland",
           "source_url": "http://rss.dziennik.pl/Dziennik-PL/",
           "country": "PL",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "GazetaPrawna.pl - biznes, podatki, prawo, finanse, wiadomości, praca",
@@ -2850,7 +2832,7 @@
           "upstream_category": "Country: Poland",
           "source_url": "http://rss.gazetaprawna.pl/GazetaPrawna",
           "country": "PL",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "https://www.rp.pl",
@@ -2868,7 +2850,7 @@
           "upstream_category": "Country: Poland",
           "source_url": "https://www.rp.pl/rss/1019",
           "country": "PL",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Newsweek Polska",
@@ -2886,7 +2868,7 @@
           "upstream_category": "Country: Poland",
           "source_url": "https://www.newsweek.pl/rss.xml",
           "country": "PL",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "RMF24.pl",
@@ -2904,7 +2886,7 @@
           "upstream_category": "Country: Poland",
           "source_url": "https://www.rmf24.pl/feed",
           "country": "PL",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "www.wirtualnemedia.pl",
@@ -2922,7 +2904,7 @@
           "upstream_category": "Country: Poland",
           "source_url": "https://www.wirtualnemedia.pl/rss/wirtualnemedia_rss.xml",
           "country": "PL",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Lenta.ru : Новости",
@@ -2940,7 +2922,7 @@
           "upstream_category": "Country: Russia",
           "source_url": "https://lenta.ru/rss",
           "country": "RU",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "PravdaReport",
@@ -2958,7 +2940,7 @@
           "upstream_category": "Country: Russia",
           "source_url": "https://www.pravdareport.com/export.xml",
           "country": "RU",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "RT - Daily news",
@@ -2976,7 +2958,7 @@
           "upstream_category": "Country: Russia",
           "source_url": "https://www.rt.com/rss/",
           "country": "RU",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "TASS",
@@ -2994,7 +2976,7 @@
           "upstream_category": "Country: Russia",
           "source_url": "http://tass.com/rss/v2.xml",
           "country": "RU",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Moscow Times - Independent News From Russia",
@@ -3012,7 +2994,7 @@
           "upstream_category": "Country: Russia",
           "source_url": "https://www.themoscowtimes.com/rss/news",
           "country": "RU",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Все материалы - Московский Комсомолец",
@@ -3030,7 +3012,7 @@
           "upstream_category": "Country: Russia",
           "source_url": "https://www.mk.ru/rss/index.xml",
           "country": "RU",
-          "last_item": "2026-12-06"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Газета \"Коммерсантъ\". Главное",
@@ -3048,7 +3030,7 @@
           "upstream_category": "Country: Russia",
           "source_url": "https://www.kommersant.ru/RSS/main.xml",
           "country": "RU",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Газета.Ru - Первая полоса",
@@ -3066,7 +3048,7 @@
           "upstream_category": "Country: Russia",
           "source_url": "https://www.gazeta.ru/export/rss/first.xml",
           "country": "RU",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Российская Газета",
@@ -3084,7 +3066,7 @@
           "upstream_category": "Country: Russia",
           "source_url": "https://rg.ru/xml/index.xml",
           "country": "RU",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Gazeta.ua",
@@ -3102,7 +3084,7 @@
           "upstream_category": "Country: Ukraine",
           "source_url": "https://gazeta.ua/rss",
           "country": "UA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Гордон - Самые популярные материалы",
@@ -3120,7 +3102,7 @@
           "upstream_category": "Country: Ukraine",
           "source_url": "https://gordonua.com/xml/rss_category/top.html",
           "country": "UA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Еспресо - український погляд на світ!",
@@ -3156,7 +3138,7 @@
           "upstream_category": "Country: Ukraine",
           "source_url": "https://rss.unian.net/site/news_rus.rss",
           "country": "UA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "НВ",
@@ -3174,7 +3156,7 @@
           "upstream_category": "Country: Ukraine",
           "source_url": "https://nv.ua/rss/all.xml",
           "country": "UA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Новини на tsn.ua",
@@ -3192,7 +3174,7 @@
           "upstream_category": "Country: Ukraine",
           "source_url": "https://tsn.ua/rss/full.rss",
           "country": "UA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Последние новости на сайте korrespondent.net",
@@ -3210,7 +3192,7 @@
           "upstream_category": "Country: Ukraine",
           "source_url": "http://k.img.com.ua/rss/ru/all_news2.0.xml",
           "country": "UA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Українська правда",
@@ -3228,7 +3210,7 @@
           "upstream_category": "Country: Ukraine",
           "source_url": "https://www.pravda.com.ua/rss/",
           "country": "UA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Цензор.НЕТ - Новости",
@@ -3246,7 +3228,7 @@
           "upstream_category": "Country: Ukraine",
           "source_url": "https://censor.net.ua/includes/news_ru.xml",
           "country": "UA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "FOX News",
@@ -3264,7 +3246,7 @@
           "upstream_category": "Country: United States",
           "source_url": "http://feeds.foxnews.com/foxnews/latest",
           "country": "US",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NYT > Top Stories",
@@ -3282,7 +3264,7 @@
           "upstream_category": "Country: United States",
           "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
           "country": "US",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Playbook",
@@ -3300,7 +3282,7 @@
           "upstream_category": "Country: United States",
           "source_url": "https://rss.politico.com/playbook.xml",
           "country": "US",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "World & Nation",
@@ -3318,7 +3300,7 @@
           "upstream_category": "Country: United States",
           "source_url": "https://www.latimes.com/world-nation/rss2.0.xml",
           "country": "US",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "World News - Breaking News, Top Stories",
@@ -3336,7 +3318,7 @@
           "upstream_category": "Country: United States",
           "source_url": "https://www.huffpost.com/section/world-news/feed",
           "country": "US",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Axios",
@@ -3354,7 +3336,7 @@
           "upstream_category": "Country: South Africa",
           "source_url": "https://api.axios.com/feed/",
           "country": "ZA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Daily Maverick",
@@ -3372,7 +3354,7 @@
           "upstream_category": "Country: South Africa",
           "source_url": "https://www.dailymaverick.co.za/dmrss/",
           "country": "ZA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "IOL section feed for News",
@@ -3388,7 +3370,7 @@
           "upstream_category": "Country: South Africa",
           "source_url": "http://rss.iol.io/iol/news",
           "country": "ZA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Moneyweb",
@@ -3406,7 +3388,7 @@
           "upstream_category": "Country: South Africa",
           "source_url": "https://www.moneyweb.co.za/feed/",
           "country": "ZA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "TechCentral",
@@ -3424,7 +3406,7 @@
           "upstream_category": "Country: South Africa",
           "source_url": "https://techcentral.co.za/feed",
           "country": "ZA",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "The Citizen",
@@ -3442,7 +3424,7 @@
           "upstream_category": "Country: South Africa",
           "source_url": "https://citizen.co.za/feed/",
           "country": "ZA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The South African",
@@ -3460,7 +3442,7 @@
           "upstream_category": "Country: South Africa",
           "source_url": "https://www.thesouthafrican.com/feed/",
           "country": "ZA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         }
       ]
     },
@@ -3485,7 +3467,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://3dnews.ru/news/rss/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "9to5Mac",
@@ -3502,7 +3484,7 @@
           },
           "upstream_category": "Apple",
           "source_url": "https://9to5mac.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Aitnews",
@@ -3519,7 +3501,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://aitnews.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Alberto De Bortoli",
@@ -3585,7 +3567,7 @@
           },
           "upstream_category": "Android",
           "source_url": "https://www.androidauthority.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Android Authority",
@@ -3602,7 +3584,7 @@
           },
           "upstream_category": "Android",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=AndroidAuthority",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Android Developers",
@@ -3619,7 +3601,7 @@
           },
           "upstream_category": "Android Development",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=androiddevelopers",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Android Developers Blog",
@@ -3653,7 +3635,7 @@
           },
           "upstream_category": "Apple",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=Apple",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Apple Newsroom",
@@ -3670,7 +3652,7 @@
           },
           "upstream_category": "Apple",
           "source_url": "https://www.apple.com/newsroom/rss-feed.rss",
-          "last_item": "2026-12-08"
+          "last_item": "2026-12-17"
         },
         {
           "title": "AppleInsider News",
@@ -3687,7 +3669,7 @@
           },
           "upstream_category": "Apple",
           "source_url": "https://appleinsider.com/rss/news/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "ArabHardware",
@@ -3704,7 +3686,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://arabhardware.net/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Ars Technica - All content",
@@ -3721,7 +3703,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "http://feeds.arstechnica.com/arstechnica/index",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Articles on Smashing Magazine — For Web Designers And Developers",
@@ -3738,7 +3720,7 @@
           },
           "upstream_category": "UI - UX",
           "source_url": "https://www.smashingmagazine.com/feed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Blackhat Library: Hacking techniques and research",
@@ -3787,7 +3769,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://www.cnet.com/rss/news/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "CNET",
@@ -3804,7 +3786,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=CNETTV",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "CNews",
@@ -3821,7 +3803,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.cnews.ru/inc/rss/news.xml",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Coding Horror",
@@ -3855,7 +3837,7 @@
           },
           "upstream_category": "Android Development",
           "source_url": "https://blog.jetbrains.com/blog/feed",
-          "last_item": "2026-12-01"
+          "last_item": "2026-12-15"
         },
         {
           "title": "Crunch Hype",
@@ -3887,7 +3869,7 @@
           },
           "upstream_category": "Web Development",
           "source_url": "https://css-tricks.com/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-16"
         },
         {
           "title": "Cult of Mac",
@@ -3904,7 +3886,7 @@
           },
           "upstream_category": "Apple",
           "source_url": "https://www.cultofmac.com/feed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-19"
         },
         {
           "title": "cybersecurity",
@@ -3938,7 +3920,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "https://techcrunch.com/tag/cybersecurity/feed/",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Dan Lew Codes",
@@ -3970,7 +3952,7 @@
           },
           "upstream_category": "Apple",
           "source_url": "https://daringfireball.net/feeds/main",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Darknet – Hacking Tools, Hacker News & Cyber Security",
@@ -3985,7 +3967,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "http://feeds.feedburner.com/darknethackers",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-17"
         },
         {
           "title": "David Walsh Blog",
@@ -4017,7 +3999,7 @@
           },
           "upstream_category": "Android",
           "source_url": "https://www.droid-life.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Engadget - Technology News & Expert Reviews",
@@ -4034,7 +4016,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://www.engadget.com/rss.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Engineering at Meta",
@@ -4051,7 +4033,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://engineering.fb.com/feed/",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Engineering at Slack",
@@ -4100,7 +4082,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://about.gitlab.com/atom.xml",
-          "last_item": "2026-12-04"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Gizmodo",
@@ -4117,7 +4099,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://gizmodo.com/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "GSMArena.com - Latest articles",
@@ -4134,7 +4116,7 @@
           },
           "upstream_category": "Android",
           "source_url": "https://www.gsmarena.com/rss-news-reviews.php3",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Habr",
@@ -4151,7 +4133,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://habr.com/ru/rss/all/all/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Hacker News",
@@ -4168,7 +4150,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://news.ycombinator.com/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "iMore - The #1 iPhone, iPad, and iPod touch blog",
@@ -4183,7 +4165,7 @@
           },
           "upstream_category": "Apple",
           "source_url": "http://feeds.feedburner.com/TheiPhoneBlog",
-          "last_item": "2026-12-04"
+          "last_item": "2026-12-18"
         },
         {
           "title": "inessential.com",
@@ -4217,7 +4199,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://feed.infoq.com",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "iXBT",
@@ -4234,7 +4216,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.ixbt.com/export/news.rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "JUST™ Creative",
@@ -4251,7 +4233,7 @@
           },
           "upstream_category": "UI - UX",
           "source_url": "https://feeds.feedburner.com/JustCreativeDesignBlog",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Krebs on Security",
@@ -4268,7 +4250,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "http://krebsonsecurity.com/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-16"
         },
         {
           "title": "Latest from Android Central",
@@ -4285,7 +4267,7 @@
           },
           "upstream_category": "Android",
           "source_url": "http://feeds.androidcentral.com/androidcentral",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Latest news",
@@ -4302,7 +4284,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "https://www.zdnet.com/topic/security/rss.xml",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Latest News - Apple Developer",
@@ -4319,7 +4301,7 @@
           },
           "upstream_category": "iOS Development",
           "source_url": "https://developer.apple.com/news/rss/news.rss",
-          "last_item": "2026-12-08"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Lifehacker",
@@ -4336,7 +4318,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://lifehacker.com/rss",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Linus Tech Tips",
@@ -4353,7 +4335,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=LinusTechTips",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "MacRumors",
@@ -4370,7 +4352,7 @@
           },
           "upstream_category": "Apple",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=macrumors",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-19"
         },
         {
           "title": "MacStories",
@@ -4387,7 +4369,7 @@
           },
           "upstream_category": "Apple",
           "source_url": "https://www.macstories.net/feed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Macworld",
@@ -4404,7 +4386,7 @@
           },
           "upstream_category": "Apple",
           "source_url": "https://www.macworld.com/index.rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Marco.org",
@@ -4438,7 +4420,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=marquesbrownlee",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Martin Fowler",
@@ -4455,7 +4437,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://martinfowler.com/feed.atom",
-          "last_item": "2026-12-05"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Mashable",
@@ -4472,7 +4454,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "http://feeds.mashable.com/Mashable",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NN/g latest articles and announcements",
@@ -4489,7 +4471,7 @@
           },
           "upstream_category": "UI - UX",
           "source_url": "https://www.nngroup.com/feed/rss/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "NYT > Technology",
@@ -4506,7 +4488,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "OS X Daily",
@@ -4523,7 +4505,7 @@
           },
           "upstream_category": "Apple",
           "source_url": "http://feeds.feedburner.com/osxdaily",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "overreacted — A blog by Dan Abramov",
@@ -4555,7 +4537,7 @@
           },
           "upstream_category": "Android",
           "source_url": "http://feeds2.feedburner.com/AndroidPhoneFans",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "ProAndroidDev - Medium",
@@ -4572,7 +4554,7 @@
           },
           "upstream_category": "Android Development",
           "source_url": "https://proandroiddev.com/feed",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-19"
         },
         {
           "title": "programming",
@@ -4655,7 +4637,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://readwrite.com/feed/",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Schneier on Security",
@@ -4672,7 +4654,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "http://www.schneier.com/blog/index.rdf",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Scripting News",
@@ -4689,7 +4671,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "http://scripting.com/rss.xml",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Security Affairs",
@@ -4706,7 +4688,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "http://securityaffairs.co/wordpress/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Slashdot",
@@ -4723,7 +4705,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Stack Abuse",
@@ -4755,7 +4737,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://stackoverflow.blog/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Stratechery by Ben Thompson",
@@ -4772,7 +4754,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "http://stratechery.com/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Swift by Sundell",
@@ -4823,7 +4805,7 @@
           },
           "upstream_category": "Android",
           "source_url": "http://feeds.feedburner.com/AndroidNewsGoogleAndroidForums",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Tech-wd",
@@ -4840,7 +4822,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.tech-wd.com/wd/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Technical Information Security Content & Discussion",
@@ -4891,7 +4873,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://github.blog/feed/",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-18"
         },
         {
           "title": "The Hacker News",
@@ -4908,7 +4890,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "http://thehackernews.com/feeds/posts/default",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "The JetBrains Blog",
@@ -4925,7 +4907,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://blog.jetbrains.com/feed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "The Keyword",
@@ -4942,7 +4924,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://www.blog.google/rss/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "The Loop",
@@ -4976,7 +4958,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://thenextweb.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "The One And Only Blog Of Joe Fabisevich",
@@ -5008,7 +4990,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://www.theverge.com/rss/index.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "The Verge",
@@ -5025,7 +5007,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=TheVerge",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Unbox Therapy",
@@ -5042,7 +5024,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=unboxtherapy",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-17"
         },
         {
           "title": "User Experience",
@@ -5076,7 +5058,7 @@
           },
           "upstream_category": "UI - UX",
           "source_url": "https://uxdesign.cc/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "UX Movement",
@@ -5108,7 +5090,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "http://www.theregister.co.uk/security/headlines.atom",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-19"
         },
         {
           "title": "www.theregister.com - Articles",
@@ -5125,7 +5107,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://www.theregister.com/headlines.rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Zac Sweers",
@@ -5165,7 +5147,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://alborsaanews.com/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Al Jazeera Arabic Economy",
@@ -5182,7 +5164,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.aljazeera.net/aljazeerarss/economy",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "All News",
@@ -5199,7 +5181,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://www.investing.com/rss/news.rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Bitcoin - The Currency of the Internet",
@@ -5233,7 +5215,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://news.bitcoin.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Bloomberg Originals",
@@ -5250,7 +5232,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=Bloomberg",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Breaking News on Seeking Alpha",
@@ -5267,24 +5249,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://seekingalpha.com/market_currents.xml",
-          "last_item": "2026-12-13"
-        },
-        {
-          "title": "Budgets Are Sexy",
-          "url": "https://feeds2.feedburner.com/budgetsaresexy",
-          "site": "budgetsaresexy.com",
-          "homepage": "https://budgetsaresexy.com/",
-          "language": "en",
-          "popularity": {
-            "feedly_subscribers": null,
-            "tranco_rank": 2308,
-            "source": [
-              "tranco"
-            ]
-          },
-          "upstream_category": "Personal finance",
-          "source_url": "https://feeds2.feedburner.com/budgetsaresexy",
-          "last_item": "2026-09-14"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Business Insider",
@@ -5301,7 +5266,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=businessinsider",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Cointelegraph.com News",
@@ -5318,7 +5283,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://cointelegraph.com/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Cryptocurrency News & Discussion",
@@ -5352,7 +5317,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://techcrunch.com/tag/cryptocurrency/feed",
-          "last_item": "2026-11-18"
+          "last_item": "2026-12-16"
         },
         {
           "title": "CryptoCurrency – Finance Magnates | Financial and business news",
@@ -5369,7 +5334,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://www.financemagnates.com/cryptocurrency/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-19"
         },
         {
           "title": "CryptoNinjas",
@@ -5386,7 +5351,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://www.cryptoninjas.net/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "CryptoPotato",
@@ -5403,7 +5368,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://cryptopotato.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "DailyCoin",
@@ -5420,7 +5385,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://dailycoin.com/feed/",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Economic Times",
@@ -5437,7 +5402,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Entrepreneur – Latest",
@@ -5454,7 +5419,7 @@
           },
           "upstream_category": "Startups",
           "source_url": "http://feeds.feedburner.com/entrepreneur/latest",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Ethereum",
@@ -5505,7 +5470,7 @@
           },
           "upstream_category": "Startups",
           "source_url": "https://feld.com/feed",
-          "last_item": "2026-12-05"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Financial Samurai",
@@ -5522,7 +5487,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://www.financialsamurai.com/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Forbes - Business",
@@ -5539,7 +5504,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://www.forbes.com/business/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Fortune | FORTUNE",
@@ -5556,7 +5521,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://fortune.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "GaryVee",
@@ -5573,7 +5538,7 @@
           },
           "upstream_category": "Startups",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=GaryVaynerchuk",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Hacker News: Front Page",
@@ -5590,7 +5555,7 @@
           },
           "upstream_category": "Startups",
           "source_url": "https://hnrss.org/frontpage",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Inc.com",
@@ -5607,7 +5572,7 @@
           },
           "upstream_category": "Startups",
           "source_url": "https://www.inc.com/rss/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "INCRYPTED",
@@ -5624,7 +5589,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://incrypted.net/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Kommersant",
@@ -5641,7 +5606,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.kommersant.ru/RSS/news.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Kraken Blog",
@@ -5658,7 +5623,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://blog.kraken.com/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Making Sense Of Cents",
@@ -5675,7 +5640,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://www.makingsenseofcents.com/feed",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-16"
         },
         {
           "title": "Marie Forleo",
@@ -5709,7 +5674,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://www.moneycrashers.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Money Saving Mom®",
@@ -5726,7 +5691,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://moneysavingmom.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Money Under 30",
@@ -5743,7 +5708,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://www.moneyunder30.com/feed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "MoneyNing",
@@ -5777,7 +5742,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://www.nerdwallet.com/blog/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "News - Cryptonews",
@@ -5794,7 +5759,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://cryptonews.com/news/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NewsBTC",
@@ -5811,7 +5776,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://www.newsbtc.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Personal Finance",
@@ -5845,7 +5810,7 @@
           },
           "upstream_category": "Startups",
           "source_url": "https://www.producthunt.com/feed",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "SavingAdvice.com Blog",
@@ -5862,7 +5827,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://www.savingadvice.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Small Business Trends",
@@ -5879,7 +5844,22 @@
           },
           "upstream_category": "Startups",
           "source_url": "https://feeds2.feedburner.com/SmallBusinessTrends",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
+        },
+        {
+          "title": "Smart Passive Income",
+          "url": "http://feeds.feedburner.com/smartpassiveincome",
+          "site": "smartpassiveincome.com",
+          "homepage": "https://www.smartpassiveincome.com/",
+          "language": "en",
+          "popularity": {
+            "feedly_subscribers": null,
+            "tranco_rank": null,
+            "source": []
+          },
+          "upstream_category": "Startups",
+          "source_url": "http://feeds.feedburner.com/smartpassiveincome",
+          "last_item": "2026-09-30"
         },
         {
           "title": "Steve Blank",
@@ -5896,7 +5876,7 @@
           },
           "upstream_category": "Startups",
           "source_url": "https://steveblank.com/feed/",
-          "last_item": "2026-11-15"
+          "last_item": "2026-12-14"
         },
         {
           "title": "The College Investor",
@@ -5913,7 +5893,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://thecollegeinvestor.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Intercom Blog",
@@ -5964,7 +5944,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "VentureBeat",
@@ -5981,7 +5961,7 @@
           },
           "upstream_category": "Startups",
           "source_url": "https://feeds.feedburner.com/venturebeat/SZYF",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Well Kept Wallet",
@@ -5998,7 +5978,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://wellkeptwallet.com/feed/",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-15"
         },
         {
           "title": "Wise Bread",
@@ -6015,7 +5995,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "http://feeds.killeraces.com/wisebread",
-          "last_item": "2026-11-25"
+          "last_item": "2026-12-16"
         },
         {
           "title": "ZebPay",
@@ -6057,7 +6037,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.aljazeera.net/aljazeerarss/sport",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Arriyadiyah",
@@ -6074,7 +6054,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.arriyadiyah.com/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BBC Arabic Sports",
@@ -6091,7 +6071,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://feeds.bbci.co.uk/arabic/sports/rss.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BBC Sport",
@@ -6108,7 +6088,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "http://feeds.bbci.co.uk/sport/cricket/rss.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BBC Sport",
@@ -6125,7 +6105,7 @@
           },
           "upstream_category": "Football",
           "source_url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BBC Sport",
@@ -6142,7 +6122,7 @@
           },
           "upstream_category": "Sports",
           "source_url": "http://feeds.bbci.co.uk/sport/rss.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BBC Sport",
@@ -6159,7 +6139,7 @@
           },
           "upstream_category": "Tennis",
           "source_url": "http://feeds.bbci.co.uk/sport/tennis/rss.xml",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-16"
         },
         {
           "title": "Cricbuzz",
@@ -6176,7 +6156,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSRQXk5yErn4e14vN76upOw",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Cricket",
@@ -6210,7 +6190,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "http://www.espncricinfo.com/rss/content/story/feeds/0.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Cricket News Today, Latest Cricket Updates, Cricket Live Score, Upcoming Matches | Times of India",
@@ -6227,7 +6207,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://timesofindia.indiatimes.com/rssfeeds/54829575.cms",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Cricket News: Stories, Features, Interviews, Opinion, Reports | Wisden",
@@ -6244,7 +6224,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://www.wisden.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Cricket | The Guardian",
@@ -6261,7 +6241,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://www.theguardian.com/sport/cricket/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "cricket.com.au",
@@ -6278,7 +6258,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=cricketaustraliatv",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "EFL Championship",
@@ -6312,7 +6292,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=ecbcricket",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Football - The People's Sport",
@@ -6346,7 +6326,7 @@
           },
           "upstream_category": "Football",
           "source_url": "https://www.thehindu.com/sport/football/feeder/default.rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Football | The Guardian",
@@ -6363,7 +6343,7 @@
           },
           "upstream_category": "Football",
           "source_url": "https://www.theguardian.com/football/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Kooora",
@@ -6380,7 +6360,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://feeds.footballco.com/kooora/feed/6p5bsxot7te8yick",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NDTV News Search Records Found 1000",
@@ -6397,7 +6377,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "http://feeds.feedburner.com/ndtvsports-cricket",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NYT > Sports > Soccer",
@@ -6417,6 +6397,21 @@
           "last_item": "2026-10-26"
         },
         {
+          "title": "NYT > Sports > Tennis",
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/Tennis.xml",
+          "site": "nytimes.com",
+          "homepage": "https://www.nytimes.com/section/sports/tennis",
+          "language": "en",
+          "popularity": {
+            "feedly_subscribers": null,
+            "tranco_rank": null,
+            "source": []
+          },
+          "upstream_category": "Tennis",
+          "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Tennis.xml",
+          "last_item": "2026-12-15"
+        },
+        {
           "title": "Pakistan Cricket",
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiWrjBhlICf_L_RK5y6Vrxw",
           "site": "youtube.com",
@@ -6431,7 +6426,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiWrjBhlICf_L_RK5y6Vrxw",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Perfect Tennis",
@@ -6482,7 +6477,7 @@
           },
           "upstream_category": "Football",
           "source_url": "https://www.soccernews.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Sport | The Guardian",
@@ -6499,7 +6494,7 @@
           },
           "upstream_category": "Sports",
           "source_url": "https://www.theguardian.com/uk/sport/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Sports News - Latest Sports and Football News | Sky News",
@@ -6516,7 +6511,7 @@
           },
           "upstream_category": "Sports",
           "source_url": "http://feeds.skynews.com/feeds/rss/sports.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Sports News: Cricket Live Scorecard, Latest Cricket News, Football, NBA, NFL, WWE, NHL, MLB News & More",
@@ -6533,7 +6528,7 @@
           },
           "upstream_category": "Sports",
           "source_url": "https://timesofindia.indiatimes.com/rssfeeds/4719148.cms",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Sports.ru",
@@ -6550,7 +6545,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.sports.ru/rss/all_news.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "sports.yahoo.com",
@@ -6567,7 +6562,7 @@
           },
           "upstream_category": "Sports",
           "source_url": "https://sports.yahoo.com/rss/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Sri Lanka Cricket",
@@ -6584,7 +6579,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=TheOfficialSLC",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Tennis News & Discussion",
@@ -6618,7 +6613,7 @@
           },
           "upstream_category": "Tennis",
           "source_url": "https://www.thehindu.com/sport/tennis/feeder/default.rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Tennis | The Guardian",
@@ -6635,7 +6630,7 @@
           },
           "upstream_category": "Tennis",
           "source_url": "https://www.theguardian.com/sport/tennis/rss",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-17"
         }
       ]
     },
@@ -6660,7 +6655,7 @@
           },
           "upstream_category": "Movies",
           "source_url": "https://feeds2.feedburner.com/slashfilm",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "500px",
@@ -6677,7 +6672,7 @@
           },
           "upstream_category": "Photography",
           "source_url": "https://iso.500px.com/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "A year of reading the world",
@@ -6709,7 +6704,7 @@
           },
           "upstream_category": "Movies",
           "source_url": "https://www.aintitcool.com/node/feed/",
-          "last_item": "2026-12-05"
+          "last_item": "2026-12-13"
         },
         {
           "title": "Al Jazeera Arabic Culture",
@@ -6726,7 +6721,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.aljazeera.net/aljazeerarss/culture",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Al-Araby Culture",
@@ -6760,7 +6755,7 @@
           },
           "upstream_category": "Books",
           "source_url": "https://bookriot.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "ComingSoon.net – Movie Trailers, TV & Streaming News, and More",
@@ -6777,7 +6772,7 @@
           },
           "upstream_category": "Movies",
           "source_url": "https://www.comingsoon.net/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Deadline",
@@ -6794,7 +6789,7 @@
           },
           "upstream_category": "Movies",
           "source_url": "https://deadline.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Digital Photography School",
@@ -6811,7 +6806,7 @@
           },
           "upstream_category": "Photography",
           "source_url": "https://feeds.feedburner.com/DigitalPhotographySchool",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-17"
         },
         {
           "title": "FirstShowing.net",
@@ -6828,7 +6823,7 @@
           },
           "upstream_category": "Movies",
           "source_url": "https://www.firstshowing.net/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "History in 28-minutes",
@@ -6845,7 +6840,7 @@
           },
           "upstream_category": "History",
           "source_url": "https://www.historyisnowmagazine.com/blog?format=RSS",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "IndieWire",
@@ -6862,7 +6857,7 @@
           },
           "upstream_category": "Movies",
           "source_url": "https://www.indiewire.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Light Stalking",
@@ -6913,7 +6908,7 @@
           },
           "upstream_category": "Movies",
           "source_url": "https://www.bleedingcool.com/movies/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "NewInBooks",
@@ -6928,7 +6923,7 @@
           },
           "upstream_category": "Books",
           "source_url": "https://www.newinbooks.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "PetaPixel",
@@ -6945,7 +6940,7 @@
           },
           "upstream_category": "Photography",
           "source_url": "https://petapixel.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Raseef22",
@@ -6962,7 +6957,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://raseef22.net/feed",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "So many books, so little time",
@@ -6994,7 +6989,7 @@
           },
           "upstream_category": "Television",
           "source_url": "https://www.bleedingcool.com/tv/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
@@ -7011,7 +7006,7 @@
           },
           "upstream_category": "Television",
           "source_url": "https://tvline.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Variety",
@@ -7028,7 +7023,7 @@
           },
           "upstream_category": "Movies",
           "source_url": "https://variety.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "📺Television News and Discussion",
@@ -7070,7 +7065,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.aljazeera.net/aljazeerarss/health",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Altibbi",
@@ -7087,7 +7082,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://altibbi.com/rss/editorial",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         }
       ]
     },
@@ -7144,7 +7139,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.aljazeera.net/aljazeerarss/science",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BBC Earth",
@@ -7161,7 +7156,7 @@
           },
           "upstream_category": "Nature",
           "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwmZiChSryoWQCZMIQezgTg",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-19"
         },
         {
           "title": "BBC News",
@@ -7178,7 +7173,7 @@
           },
           "upstream_category": "Science",
           "source_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BLOG POSTS – Mark Avery",
@@ -7210,7 +7205,7 @@
           },
           "upstream_category": "Nature",
           "source_url": "https://www.pbs.org/wnet/nature/blog/feed/",
-          "last_item": "2026-12-08"
+          "last_item": "2026-12-16"
         },
         {
           "title": "Conservation International",
@@ -7227,7 +7222,7 @@
           },
           "upstream_category": "Environment",
           "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCam5sCp6mzGBcn8ZBB2RBJg",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "DW Arabic Science",
@@ -7244,7 +7239,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://rss.dw.com/rdf/rss-ar-sci",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "EarthPorn: Amazing images of light and landscape",
@@ -7278,7 +7273,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://elementy.ru/rss/news",
-          "last_item": "2026-12-07"
+          "last_item": "2026-12-14"
         },
         {
           "title": "Environment",
@@ -7312,7 +7307,7 @@
           },
           "upstream_category": "Environment",
           "source_url": "https://theconversation.com/au/environment/articles.atom",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Environment News, Earth News, Global Warming, Wild Life, Carbon Trading, Climate Business, Climate Change & Pollution News",
@@ -7346,7 +7341,7 @@
           },
           "upstream_category": "Environment",
           "source_url": "https://www.theguardian.com/us/environment/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Explore Oceans",
@@ -7378,7 +7373,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://flowingdata.com/feed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Good Good Good",
@@ -7395,7 +7390,7 @@
           },
           "upstream_category": "Environment",
           "source_url": "https://www.goodgoodgood.co/articles/rss.xml",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Latest from Space.com",
@@ -7410,7 +7405,7 @@
           },
           "upstream_category": "Space",
           "source_url": "https://www.space.com/feeds/all",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Latest Science News -- ScienceDaily",
@@ -7427,7 +7422,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://www.sciencedaily.com/rss/all.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Love Nature",
@@ -7444,7 +7439,7 @@
           },
           "upstream_category": "Animal & Wildlife",
           "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRZPkuHwaoKwTP3CYPdVldg",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "N+1",
@@ -7461,7 +7456,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://nplus1.ru/rss",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "NASA",
@@ -7478,7 +7473,7 @@
           },
           "upstream_category": "Space",
           "source_url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "National Geographic",
@@ -7495,7 +7490,7 @@
           },
           "upstream_category": "Nature",
           "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpVm7bg6pXKo1Pr6k5kxG9A",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Nature",
@@ -7512,7 +7507,7 @@
           },
           "upstream_category": "Nature",
           "source_url": "http://feeds.nature.com/nature/rss/current?x=1",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Nature",
@@ -7546,7 +7541,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://www.nature.com/nature.rss",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Nature Gifs",
@@ -7580,7 +7575,7 @@
           },
           "upstream_category": "Nature",
           "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcBp_9YPyma4c3HTadmRJ3Q",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "nature video",
@@ -7597,7 +7592,7 @@
           },
           "upstream_category": "Nature",
           "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c8mE90qCtu11z47U0KErg",
-          "last_item": "2026-12-08"
+          "last_item": "2026-12-18"
         },
         {
           "title": "New Scientist - Space",
@@ -7614,7 +7609,7 @@
           },
           "upstream_category": "Space",
           "source_url": "https://www.newscientist.com/subject/space/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-17"
         },
         {
           "title": "NPR Topics: Environment",
@@ -7631,7 +7626,7 @@
           },
           "upstream_category": "Environment",
           "source_url": "https://feeds.npr.org/1025/rss.xml",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-18"
         },
         {
           "title": "NYT > Climate and Environment",
@@ -7648,7 +7643,7 @@
           },
           "upstream_category": "Environment",
           "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NYT > Science",
@@ -7665,7 +7660,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Phys.org - latest science and technology news stories",
@@ -7682,7 +7677,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://phys.org/rss-feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Popular Science",
@@ -7699,7 +7694,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://www.popsci.com/arcio/rss/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Prakati India",
@@ -7731,7 +7726,7 @@
           },
           "upstream_category": "Animal & Wildlife",
           "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbq-4OJxnziD3awH-aTezeA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Reddit Science",
@@ -7780,7 +7775,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://www.wired.com/feed/category/science/latest/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Scientific American Content: Global",
@@ -7797,7 +7792,7 @@
           },
           "upstream_category": "Science",
           "source_url": "http://rss.sciam.com/ScientificAmerican-Global",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Space | The Guardian",
@@ -7814,7 +7809,7 @@
           },
           "upstream_category": "Space",
           "source_url": "https://www.theguardian.com/science/space/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "SpaceX",
@@ -7831,7 +7826,7 @@
           },
           "upstream_category": "Space",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=spacexchannel",
-          "last_item": "2026-11-07"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Stories Archives - Nature Canada",
@@ -7848,7 +7843,7 @@
           },
           "upstream_category": "Nature",
           "source_url": "https://naturecanada.ca/category/news/blog/feed/",
-          "last_item": "2026-12-07"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Wildlife Photography: Gear, Photos & Discussion",
@@ -7882,7 +7877,7 @@
           },
           "upstream_category": "Animal & Wildlife",
           "source_url": "https://www.theguardian.com/environment/wildlife/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "🔥 Nature Is Fucking Lit",
@@ -7924,7 +7919,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.aljazeera.net/aljazeerarss/music",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Consequence",
@@ -7941,7 +7936,7 @@
           },
           "upstream_category": "Music",
           "source_url": "http://consequenceofsound.net/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Music Business Worldwide",
@@ -7958,7 +7953,7 @@
           },
           "upstream_category": "Music",
           "source_url": "https://www.musicbusinessworldwide.com/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "RSS: News",
@@ -7975,7 +7970,7 @@
           },
           "upstream_category": "Music",
           "source_url": "http://pitchfork.com/rss/news",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         }
       ]
     },
@@ -8000,7 +7995,7 @@
           },
           "upstream_category": "Chess",
           "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL5YbN5WLFD8dLIegT5QAbA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Better Chess",
@@ -8032,7 +8027,7 @@
           },
           "upstream_category": "Chess",
           "source_url": "https://en.chessbase.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Chess Talk",
@@ -8064,7 +8059,7 @@
           },
           "upstream_category": "Chess",
           "source_url": "https://www.theguardian.com/sport/chess/rss",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Chess.com",
@@ -8081,7 +8076,7 @@
           },
           "upstream_category": "Chess",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=wwwChesscom",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Chess.com News",
@@ -8115,7 +8110,7 @@
           },
           "upstream_category": "Chess",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=chess24media",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Chessable Blog",
@@ -8149,7 +8144,7 @@
           },
           "upstream_category": "Chess",
           "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIsEhwBMPkRHsEgqYAPQHsA",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Eurogamer.net Latest Articles Feed",
@@ -8166,7 +8161,7 @@
           },
           "upstream_category": "Gaming",
           "source_url": "https://www.eurogamer.net/?format=rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "For the budding patzer",
@@ -8200,7 +8195,7 @@
           },
           "upstream_category": "Gaming",
           "source_url": "https://www.gamespot.com/feeds/mashup/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "IGN Articles",
@@ -8217,7 +8212,7 @@
           },
           "upstream_category": "Gaming",
           "source_url": "http://feeds.ign.com/ign/all",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "IGN Middle East (Arabic)",
@@ -8234,7 +8229,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://me.ign.com/ar/feed.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Indie Games Plus",
@@ -8249,7 +8244,7 @@
           },
           "upstream_category": "Gaming",
           "source_url": "https://indiegamesplus.com/feed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Kotaku",
@@ -8266,7 +8261,7 @@
           },
           "upstream_category": "Gaming",
           "source_url": "https://kotaku.com/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Lichess's Blog",
@@ -8283,7 +8278,7 @@
           },
           "upstream_category": "Chess",
           "source_url": "https://lichess.org/blog.atom",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-14"
         },
         {
           "title": "Makeup and Beauty Blog | Makeup Reviews, Swatches and How-To Makeup",
@@ -8301,23 +8296,6 @@
           "last_item": "2026-12-13"
         },
         {
-          "title": "PlayStation.Blog",
-          "url": "http://feeds.feedburner.com/psblog",
-          "site": "blog.playstation.com",
-          "homepage": "https://blog.playstation.com",
-          "language": "en",
-          "popularity": {
-            "feedly_subscribers": null,
-            "tranco_rank": 608,
-            "source": [
-              "tranco"
-            ]
-          },
-          "upstream_category": "Gaming",
-          "source_url": "http://feeds.feedburner.com/psblog",
-          "last_item": "2026-12-12"
-        },
-        {
           "title": "Polygon.com",
           "url": "https://www.polygon.com/rss/index.xml",
           "site": "polygon.com",
@@ -8332,7 +8310,7 @@
           },
           "upstream_category": "Gaming",
           "source_url": "https://www.polygon.com/rss/index.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "r/Chess",
@@ -8383,7 +8361,7 @@
           },
           "upstream_category": "Gaming",
           "source_url": "http://feeds.feedburner.com/RockPaperShotgun",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Steam RSS News Feed",
@@ -8400,7 +8378,7 @@
           },
           "upstream_category": "Gaming",
           "source_url": "https://store.steampowered.com/feeds/news.xml",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-15"
         },
         {
           "title": "The Ancient Gaming Noob",
@@ -8417,7 +8395,7 @@
           },
           "upstream_category": "Gaming",
           "source_url": "http://feeds.feedburner.com/TheAncientGamingNoob",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "The Escapist",
@@ -8434,7 +8412,7 @@
           },
           "upstream_category": "Gaming",
           "source_url": "https://www.escapistmagazine.com/v2/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Week in Chess",
@@ -8451,7 +8429,7 @@
           },
           "upstream_category": "Chess",
           "source_url": "https://theweekinchess.com/twic-rss-feed",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-16"
         }
       ]
     },
@@ -8476,7 +8454,7 @@
           },
           "upstream_category": "Food",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=bgfilms",
-          "last_item": "2026-12-05"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Bon Appétit",
@@ -8493,7 +8471,7 @@
           },
           "upstream_category": "Food",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=BonAppetitDotCom",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Budget Bytes",
@@ -8510,7 +8488,7 @@
           },
           "upstream_category": "Food",
           "source_url": "http://budgetbytes.blogspot.com/feeds/posts/default",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Chocolate & Zucchini",
@@ -8542,7 +8520,7 @@
           },
           "upstream_category": "Food",
           "source_url": "https://www.davidlebovitz.com/feed/",
-          "last_item": "2026-11-28"
+          "last_item": "2026-12-15"
         },
         {
           "title": "How Sweet Eats",
@@ -8559,7 +8537,7 @@
           },
           "upstream_category": "Food",
           "source_url": "https://www.howsweeteats.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Kitchn | Inspiring cooks, nourishing homes",
@@ -8576,7 +8554,7 @@
           },
           "upstream_category": "Food",
           "source_url": "https://www.thekitchn.com/main.rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Laura in the Kitchen",
@@ -8593,7 +8571,7 @@
           },
           "upstream_category": "Food",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=LauraVitalesKitchen",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Love and Lemons",
@@ -8610,7 +8588,7 @@
           },
           "upstream_category": "Food",
           "source_url": "http://www.loveandlemons.com/feed/",
-          "last_item": "2026-12-06"
+          "last_item": "2026-12-16"
         },
         {
           "title": "Love and Olive Oil",
@@ -8642,7 +8620,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.mtbakhcom.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NYT > Food",
@@ -8659,7 +8637,7 @@
           },
           "upstream_category": "Food",
           "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/DiningandWine.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Shutterbean",
@@ -8676,7 +8654,7 @@
           },
           "upstream_category": "Food",
           "source_url": "http://www.shutterbean.com/feed/",
-          "last_item": "2026-12-06"
+          "last_item": "2026-12-18"
         },
         {
           "title": "smitten kitchen",
@@ -8693,7 +8671,7 @@
           },
           "upstream_category": "Food",
           "source_url": "http://feeds.feedburner.com/smittenkitchen",
-          "last_item": "2026-11-19"
+          "last_item": "2026-12-15"
         }
       ]
     },
@@ -8718,7 +8696,7 @@
           },
           "upstream_category": "Travel",
           "source_url": "http://adventure.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Al Jazeera Arabic Travel",
@@ -8735,7 +8713,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.aljazeera.net/aljazeerarss/travel",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Atlas Obscura - Latest Articles and Places",
@@ -8752,7 +8730,7 @@
           },
           "upstream_category": "Travel",
           "source_url": "https://www.atlasobscura.com/feeds/latest",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Everything Everywhere",
@@ -8769,7 +8747,7 @@
           },
           "upstream_category": "Travel",
           "source_url": "http://feeds2.feedburner.com/EverythingEverywhere/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NYT > Travel",
@@ -8786,7 +8764,7 @@
           },
           "upstream_category": "Travel",
           "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "TFIL (Traveling to EVERY COUNTRY in A-Z Order)",
@@ -8835,7 +8813,7 @@
           },
           "upstream_category": "Travel",
           "source_url": "https://www.nomadicmatt.com/travel-blog/feed/",
-          "last_item": "2026-12-01"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Travel Dudes",
@@ -8852,7 +8830,7 @@
           },
           "upstream_category": "Travel",
           "source_url": "https://www.traveldudes.com/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Travel | The Guardian",
@@ -8869,7 +8847,7 @@
           },
           "upstream_category": "Travel",
           "source_url": "https://www.theguardian.com/uk/travel/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         }
       ]
     },
@@ -8894,7 +8872,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.almuraba.net/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "ArabGT",
@@ -8911,7 +8889,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://arabgt.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Assayyarat",
@@ -8928,7 +8906,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.assayyarat.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Auto Al Arab",
@@ -8943,7 +8921,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.autoalarab.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Autocar RSS Feed",
@@ -8960,7 +8938,7 @@
           },
           "upstream_category": "Cars",
           "source_url": "https://www.autocar.co.uk/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BikeEXIF",
@@ -8977,7 +8955,7 @@
           },
           "upstream_category": "Cars",
           "source_url": "https://www.bikeexif.com/feed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-17"
         },
         {
           "title": "BMWBLOG",
@@ -8994,7 +8972,7 @@
           },
           "upstream_category": "Cars",
           "source_url": "https://feeds.feedburner.com/BmwBlog",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Carscoops",
@@ -9011,7 +8989,7 @@
           },
           "upstream_category": "Cars",
           "source_url": "https://www.carscoops.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Dubicars News (Arabic)",
@@ -9028,7 +9006,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.dubicars.com/news/ar/feed",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Formula 1",
@@ -9062,7 +9040,7 @@
           },
           "upstream_category": "Cars",
           "source_url": "https://jalopnik.com/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Latest Content - Car and Driver",
@@ -9079,7 +9057,7 @@
           },
           "upstream_category": "Cars",
           "source_url": "https://www.caranddriver.com/rss/all.xml/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "The best vintage and classic cars for sale online | Bring a Trailer",
@@ -9096,7 +9074,7 @@
           },
           "upstream_category": "Cars",
           "source_url": "https://bringatrailer.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "TheTruthAboutCars",
@@ -9113,7 +9091,7 @@
           },
           "upstream_category": "Cars",
           "source_url": "https://www.thetruthaboutcars.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         }
       ]
     },
@@ -9138,7 +9116,7 @@
           },
           "upstream_category": "Beauty",
           "source_url": "https://www.elle.com/rss/beauty.xml/",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Fashion - ELLE",
@@ -9155,7 +9133,7 @@
           },
           "upstream_category": "Fashion",
           "source_url": "https://www.elle.com/rss/fashion.xml/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Fashion | The Guardian",
@@ -9172,7 +9150,7 @@
           },
           "upstream_category": "Fashion",
           "source_url": "https://www.theguardian.com/fashion/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "fashionbeans.com",
@@ -9189,7 +9167,7 @@
           },
           "upstream_category": "Fashion",
           "source_url": "https://www.fashionbeans.com/rss-feed/?category=fashion",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Fashionista Full",
@@ -9206,7 +9184,7 @@
           },
           "upstream_category": "Beauty",
           "source_url": "https://fashionista.com/.rss/excerpt/beauty",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Fashionista Full",
@@ -9223,7 +9201,7 @@
           },
           "upstream_category": "Fashion",
           "source_url": "https://fashionista.com/.rss/excerpt/",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Latest from Who What Wear",
@@ -9240,7 +9218,7 @@
           },
           "upstream_category": "Fashion",
           "source_url": "https://www.whowhatwear.com/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "NYT > Style",
@@ -9257,7 +9235,7 @@
           },
           "upstream_category": "Fashion",
           "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "POPSUGAR Beauty",
@@ -9274,7 +9252,7 @@
           },
           "upstream_category": "Beauty",
           "source_url": "https://www.popsugar.com/beauty/feed",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-18"
         },
         {
           "title": "POPSUGAR Fashion",
@@ -9291,7 +9269,7 @@
           },
           "upstream_category": "Fashion",
           "source_url": "https://www.popsugar.com/fashion/feed",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Refinery29",
@@ -9308,7 +9286,7 @@
           },
           "upstream_category": "Beauty",
           "source_url": "https://www.refinery29.com/beauty/rss.xml",
-          "last_item": "2026-12-08"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Refinery29",
@@ -9325,7 +9303,7 @@
           },
           "upstream_category": "Fashion",
           "source_url": "https://www.refinery29.com/fashion/rss.xml",
-          "last_item": "2026-12-08"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Sayidaty",
@@ -9342,7 +9320,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.sayidaty.net/rss.xml",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Beauty Look Book",
@@ -9382,7 +9360,7 @@
           },
           "upstream_category": "DIY",
           "source_url": "https://abeautifulmess.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Al-Aqarat Al-Yawm",
@@ -9397,7 +9375,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.alaqaratalyoum.com/feeds/posts/default?alt=rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "ArchDaily Global",
@@ -9414,7 +9392,7 @@
           },
           "upstream_category": "Architecture",
           "source_url": "http://feeds.feedburner.com/Archdaily",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Architectural Digest",
@@ -9431,7 +9409,7 @@
           },
           "upstream_category": "Architecture",
           "source_url": "https://www.architecturaldigest.com/feed/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Architectural Digest",
@@ -9448,7 +9426,7 @@
           },
           "upstream_category": "Architecture",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=ArchitecturalDigest",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Architecture",
@@ -9482,7 +9460,7 @@
           },
           "upstream_category": "Architecture",
           "source_url": "https://www.designboom.com/architecture/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Architecture news and projects | Dezeen",
@@ -9499,7 +9477,7 @@
           },
           "upstream_category": "Architecture",
           "source_url": "https://www.dezeen.com/architecture/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "BLOG - decor8",
@@ -9533,7 +9511,7 @@
           },
           "upstream_category": "DIY",
           "source_url": "https://hackaday.com/blog/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Centsational Style",
@@ -9548,7 +9526,7 @@
           },
           "upstream_category": "DIY",
           "source_url": "https://centsationalstyle.com/feed/",
-          "last_item": "2026-10-15"
+          "last_item": "2026-12-13"
         },
         {
           "title": "Core77",
@@ -9565,7 +9543,7 @@
           },
           "upstream_category": "Interior design",
           "source_url": "http://feeds.feedburner.com/core77/blog",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "design archives | designboom | architecture & design magazine",
@@ -9582,7 +9560,7 @@
           },
           "upstream_category": "Interior design",
           "source_url": "https://www.designboom.com/design/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Design MilkArchitecture, Architectural Designs, and House Designs | Design Milk",
@@ -9599,7 +9577,7 @@
           },
           "upstream_category": "Architecture",
           "source_url": "https://design-milk.com/category/architecture/feed/",
-          "last_item": "2026-12-02"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Design MilkInterior Design Ideas for Your Modern Home | Design Milk",
@@ -9616,7 +9594,7 @@
           },
           "upstream_category": "Interior design",
           "source_url": "https://design-milk.com/category/interior-design/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-17"
         },
         {
           "title": "How-To Geek",
@@ -9633,13 +9611,13 @@
           },
           "upstream_category": "DIY",
           "source_url": "https://www.howtogeek.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "IKEA Hackers",
           "url": "https://ikeahackers.net/feed",
           "site": "ikeahackers.net",
-          "homepage": "https://ikeahackers.net",
+          "homepage": "https://ikeahackers.net/",
           "language": "en",
           "popularity": {
             "feedly_subscribers": null,
@@ -9667,7 +9645,7 @@
           },
           "upstream_category": "Interior design",
           "source_url": "https://inmyownstyle.com/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Interior Design (Interior Architecture)",
@@ -9701,7 +9679,7 @@
           },
           "upstream_category": "Interior design",
           "source_url": "https://www.dezeen.com/interiors/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Latest from Ideal Home in News",
@@ -9718,7 +9696,7 @@
           },
           "upstream_category": "Interior design",
           "source_url": "https://www.idealhome.co.uk/feed",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Living Big In A Tiny House",
@@ -9735,7 +9713,7 @@
           },
           "upstream_category": "Architecture",
           "source_url": "https://www.youtube.com/feeds/videos.xml?user=livingbigtinyhouse",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "MakeUseOf",
@@ -9752,7 +9730,7 @@
           },
           "upstream_category": "DIY",
           "source_url": "https://www.makeuseof.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Property News Arabic",
@@ -9767,7 +9745,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.propertynewsarabic.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "PropertyPlus Egypt",
@@ -9782,7 +9760,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://propertypluseg.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Inspired Room",
@@ -9799,7 +9777,7 @@
           },
           "upstream_category": "Interior design",
           "source_url": "https://theinspiredroom.net/feed/",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Thrifty Decor Chick | Thrifty DIY, Decor and Organizing",
@@ -9816,7 +9794,7 @@
           },
           "upstream_category": "Interior design",
           "source_url": "http://feeds.feedburner.com/blogspot/ZBcZ",
-          "last_item": "2026-12-08"
+          "last_item": "2026-12-16"
         },
         {
           "title": "Trendir",
@@ -9833,7 +9811,7 @@
           },
           "upstream_category": "Interior design",
           "source_url": "https://www.trendir.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Yanko Design",
@@ -9850,7 +9828,7 @@
           },
           "upstream_category": "Interior design",
           "source_url": "http://feeds.feedburner.com/yankodesign",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Yatzer | Live Beautifully. Explore Endlessly.",
@@ -9867,7 +9845,7 @@
           },
           "upstream_category": "Interior design",
           "source_url": "https://www.yatzer.com/rss.xml",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Young House Love",
@@ -9916,7 +9894,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.aljazeera.net/aljazeerarss/opinion",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Al-Araby Opinion",
@@ -9950,7 +9928,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://aawsat.com/feed/opinion",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         }
       ]
     },
@@ -9992,7 +9970,7 @@
           },
           "upstream_category": "Science",
           "source_url": "http://rss.sciam.com/sciam/60secsciencepodcast",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Accidental Tech Podcast",
@@ -10009,7 +9987,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://atp.fm/rss",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Afford Anything®",
@@ -10024,7 +10002,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://affordanything.com/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Afford Anything®",
@@ -10039,7 +10017,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://feeds.feedburner.com/AffordAnythingFeed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Al Jazeera Arabic Podcasts",
@@ -10056,7 +10034,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.aljazeera.net/aljazeerarss/podcast",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "All About Android (Audio)",
@@ -10137,7 +10115,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://bitcoinaudible.com/feed/",
-          "last_item": "2026-12-06"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Blind Android Users Podcast",
@@ -10154,7 +10132,7 @@
           },
           "upstream_category": "Android",
           "source_url": "https://anchor.fm/s/4495abac/podcast/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Clockwise",
@@ -10171,7 +10149,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://www.relay.fm/clockwise/feed",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-16"
         },
         {
           "title": "CodeNewbie",
@@ -10186,7 +10164,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "http://feeds.codenewbie.org/cnpodcast.xml",
-          "last_item": "2026-12-02"
+          "last_item": "2026-12-16"
         },
         {
           "title": "CyberWire Daily",
@@ -10203,7 +10181,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "https://feeds.megaphone.fm/cyberwire-daily-podcast",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Darknet Diaries",
@@ -10220,7 +10198,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "https://feeds.megaphone.fm/darknetdiaries",
-          "last_item": "2026-12-01"
+          "last_item": "2026-12-15"
         },
         {
           "title": "Developer Tea",
@@ -10254,7 +10232,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://podcasts.files.bbci.co.uk/p002w557.rss",
-          "last_item": "2026-12-07"
+          "last_item": "2026-12-14"
         },
         {
           "title": "EconTalk",
@@ -10271,24 +10249,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://feeds.simplecast.com/wgl4xEgL",
-          "last_item": "2026-12-07"
-        },
-        {
-          "title": "Epicenter - Learn about Crypto, Blockchain, Ethereum, Bitcoin and Distributed Technologies",
-          "url": "https://feeds.simplecast.com/lKmQDG9R",
-          "site": "epicenter.tv",
-          "homepage": "https://epicenter.tv",
-          "language": "en",
-          "popularity": {
-            "feedly_subscribers": null,
-            "tranco_rank": 7470,
-            "source": [
-              "tranco"
-            ]
-          },
-          "upstream_category": "Cryptocurrency",
-          "source_url": "https://feeds.simplecast.com/lKmQDG9R",
-          "last_item": "2026-09-09"
+          "last_item": "2026-12-14"
         },
         {
           "title": "FLOSS Weekly (Audio)",
@@ -10337,7 +10298,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://www.omnycontent.com/d/playlist/aaea4e69-af51-495e-afc9-a9760146922b/2a195077-f014-41d2-8313-ab190186b4c2/277bcd5c-0a05-4c14-8ba6-ab190186b4d5/podcast.rss",
-          "last_item": "2026-12-01"
+          "last_item": "2026-12-15"
         },
         {
           "title": "Hacking Humans",
@@ -10354,7 +10315,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "https://feeds.megaphone.fm/hacking-humans",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Hanselminutes with Scott Hanselman",
@@ -10371,7 +10332,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://feeds.simplecast.com/gvtxUiIf",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "HBR IdeaCast",
@@ -10388,7 +10349,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "http://feeds.harvardbusiness.org/harvardbusiness/ideacast",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Hidden Brain",
@@ -10405,7 +10366,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://feeds.npr.org/510308/podcast.xml",
-          "last_item": "2026-12-07"
+          "last_item": "2026-12-14"
         },
         {
           "title": "How I Built This with Guy Raz",
@@ -10422,7 +10383,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://feeds.npr.org/510313/podcast.xml",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Indian Meme Templates",
@@ -10454,7 +10415,7 @@
           },
           "upstream_category": "Cryptocurrency",
           "source_url": "https://feed.podbean.com/nuggetsnews/feed.xml",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Invest Like the Best with Patrick O'Shaughnessy",
@@ -10471,7 +10432,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "http://investlikethebest.libsyn.com/rss",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-15"
         },
         {
           "title": "ISF Podcast",
@@ -10488,7 +10449,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "https://audioboom.com/channels/4991893.rss",
-          "last_item": "2026-12-08"
+          "last_item": "2026-12-15"
         },
         {
           "title": "Masters of Scale",
@@ -10505,7 +10466,7 @@
           },
           "upstream_category": "Startups",
           "source_url": "https://rss.art19.com/masters-of-scale",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Money For the Rest of Us",
@@ -10522,7 +10483,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://rss.art19.com/money-for-the-rest-of-us",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-16"
         },
         {
           "title": "MyWifeQuitHerJob.com",
@@ -10539,7 +10500,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://mywifequitherjob.com/feed/",
-          "last_item": "2026-12-07"
+          "last_item": "2026-12-14"
         },
         {
           "title": "Nerd's Eye View | Kitces.com",
@@ -10590,7 +10551,24 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://feeds.npr.org/510289/podcast.xml",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
+        },
+        {
+          "title": "PlayStation.Blog",
+          "url": "http://feeds.feedburner.com/psblog",
+          "site": "blog.playstation.com",
+          "homepage": "https://blog.playstation.com",
+          "language": "en",
+          "popularity": {
+            "feedly_subscribers": null,
+            "tranco_rank": 608,
+            "source": [
+              "tranco"
+            ]
+          },
+          "upstream_category": "Gaming",
+          "source_url": "http://feeds.feedburner.com/psblog",
+          "last_item": "2026-12-18"
         },
         {
           "title": "Podcast Archives - Software Engineering Daily",
@@ -10607,7 +10585,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://softwareengineeringdaily.com/category/podcast/feed",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Probably Science",
@@ -10658,7 +10636,7 @@
           },
           "upstream_category": "Science",
           "source_url": "http://feeds.wnyc.org/radiolab",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Risky Business",
@@ -10675,7 +10653,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "https://risky.biz/feeds/risky-business",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Sawbones: A Marital Tour of Misguided Medicine",
@@ -10692,7 +10670,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://feeds.simplecast.com/y1LF_sn2",
-          "last_item": "2026-12-08"
+          "last_item": "2026-12-15"
         },
         {
           "title": "Shirtloads of Science",
@@ -10724,7 +10702,7 @@
           },
           "upstream_category": "Cyber security",
           "source_url": "http://www.smashingsecurity.com/rss",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "So Money with Farnoosh Torabi",
@@ -10741,7 +10719,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://feeds.megaphone.fm/somoney",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Software Defined Talk",
@@ -10758,7 +10736,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://feeds.fireside.fm/sdt/rss",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Software Engineering Radio - The Podcast for Professional Software Developers",
@@ -10775,7 +10753,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "http://feeds.feedburner.com/se-radio",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-16"
         },
         {
           "title": "Song Exploder",
@@ -10792,7 +10770,7 @@
           },
           "upstream_category": "Music",
           "source_url": "http://feed.songexploder.net/songexploder",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-16"
         },
         {
           "title": "Startup Stories - Mixergy",
@@ -10841,7 +10819,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://podcasts.files.bbci.co.uk/p02gsrmh.rss",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Switch Hit Podcast",
@@ -10858,7 +10836,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://feeds.megaphone.fm/ESP9247246951",
-          "last_item": "2026-12-04"
+          "last_item": "2026-12-14"
         },
         {
           "title": "Tailenders",
@@ -10875,7 +10853,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://podcasts.files.bbci.co.uk/p02pcb4w.rss",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "TED Talks Daily",
@@ -10892,7 +10870,7 @@
           },
           "upstream_category": "Science",
           "source_url": "https://pa.tedcdn.com/feeds/talks.rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Test Match Special",
@@ -10909,7 +10887,7 @@
           },
           "upstream_category": "Cricket",
           "source_url": "https://podcasts.files.bbci.co.uk/p02nrsl2.rss",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-19"
         },
         {
           "title": "The Bitcoin Podcast",
@@ -10941,7 +10919,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://tim.blog/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-19"
         },
         {
           "title": "The Clark Howard Podcast",
@@ -10958,7 +10936,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://feeds.megaphone.fm/clarkhoward",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "The Cynical Developer",
@@ -10973,7 +10951,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://cynicaldeveloper.com/feed/podcast",
-          "last_item": "2026-12-07"
+          "last_item": "2026-12-14"
         },
         {
           "title": "The Duct Tape Marketing Podcast",
@@ -10990,7 +10968,7 @@
           },
           "upstream_category": "Business & Economy",
           "source_url": "https://ducttape.libsyn.com/rss",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-16"
         },
         {
           "title": "The Infinite Monkey Cage",
@@ -11039,7 +11017,7 @@
           },
           "upstream_category": "Personal finance",
           "source_url": "https://daveramsey.libsyn.com/rss",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "The Stack Overflow Podcast",
@@ -11056,7 +11034,7 @@
           },
           "upstream_category": "Programming",
           "source_url": "https://feeds.simplecast.com/XA_851k3",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "The Startup Junkies Podcast",
@@ -11073,7 +11051,7 @@
           },
           "upstream_category": "Startups",
           "source_url": "https://startupjunkie.libsyn.com/rss",
-          "last_item": "2026-12-02"
+          "last_item": "2026-12-15"
         },
         {
           "title": "The Tim Ferriss Show",
@@ -11090,7 +11068,7 @@
           },
           "upstream_category": "Startups",
           "source_url": "https://rss.art19.com/tim-ferriss-show",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "The Vergecast",
@@ -11107,7 +11085,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://feeds.megaphone.fm/vergecast",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "This Week in Science – The Kickass Science Podcast",
@@ -11139,7 +11117,7 @@
           },
           "upstream_category": "Tech",
           "source_url": "https://feeds.twit.tv/twit.xml",
-          "last_item": "2026-12-06"
+          "last_item": "2026-12-13"
         },
         {
           "title": "Throughline",
@@ -11156,7 +11134,7 @@
           },
           "upstream_category": "History",
           "source_url": "https://feeds.npr.org/510333/podcast.xml",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-17"
         },
         {
           "title": "Under the Radar",
@@ -11261,7 +11239,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.aljazeera.net/aljazeerarss/technology",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "dankmemes",
@@ -11295,7 +11273,7 @@
           },
           "upstream_category": "Funny",
           "source_url": "http://feeds.feedburner.com/failblog",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "I Can Has Cheezburger?",
@@ -11312,7 +11290,7 @@
           },
           "upstream_category": "Funny",
           "source_url": "http://feeds.feedburner.com/icanhascheezburger",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Indian Memes",
@@ -11363,7 +11341,7 @@
           },
           "upstream_category": "Memes",
           "source_url": "https://knowyourmeme.com/newsfeed.rss",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Memebase",
@@ -11380,13 +11358,13 @@
           },
           "upstream_category": "Memes",
           "source_url": "https://memebase.cheezburger.com/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Penny Arcade",
           "url": "https://www.penny-arcade.com/feed",
           "site": "penny-arcade.com",
-          "homepage": "https://www.penny-arcade.com/",
+          "homepage": "https://www.penny-arcade.com",
           "language": "en",
           "popularity": {
             "feedly_subscribers": null,
@@ -11397,7 +11375,7 @@
           },
           "upstream_category": "Funny",
           "source_url": "https://www.penny-arcade.com/feed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "PostSecret",
@@ -11414,7 +11392,7 @@
           },
           "upstream_category": "Funny",
           "source_url": "https://postsecret.com/feed/?alt=rss",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "PrequelMemes - Memes of the Star Wars Prequels",
@@ -11465,7 +11443,7 @@
           },
           "upstream_category": "Funny",
           "source_url": "https://www.smbc-comics.com/comic/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "selfies of the soul",
@@ -11499,7 +11477,7 @@
           },
           "upstream_category": "Funny",
           "source_url": "https://thebloggess.com/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-16"
         },
         {
           "title": "The Daily WTF",
@@ -11516,7 +11494,7 @@
           },
           "upstream_category": "Funny",
           "source_url": "http://syndication.thedailywtf.com/TheDailyWtf",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "The Oatmeal - Comics by Matthew Inman",
@@ -11550,7 +11528,7 @@
           },
           "upstream_category": "Funny",
           "source_url": "https://www.theonion.com/rss",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-18"
         },
         {
           "title": "when things get too real for meirl",
@@ -11584,7 +11562,7 @@
           },
           "upstream_category": "Funny",
           "source_url": "https://xkcd.com/rss.xml",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "😎HAHA DAE MINIONS!!!😎",
@@ -11643,7 +11621,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://magazine.sebastianraschka.com/feed",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Anthropic News",
@@ -11660,7 +11638,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Apple Machine Learning Research",
@@ -11677,7 +11655,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://machinelearning.apple.com/rss.xml",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Berkeley AI Research (BAIR) Blog",
@@ -11692,7 +11670,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://bair.berkeley.edu/blog/feed.xml",
-          "last_item": "2026-12-05"
+          "last_item": "2026-12-14"
         },
         {
           "title": "EntArabi AI",
@@ -11707,7 +11685,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://entarabi.com/ai/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "Google AI (The Keyword)",
@@ -11724,7 +11702,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
-          "last_item": "2026-12-10"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Google DeepMind Blog",
@@ -11741,7 +11719,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://deepmind.google/blog/rss.xml",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-16"
         },
         {
           "title": "Google Research Blog",
@@ -11758,7 +11736,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://research.google/blog/rss/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Hugging Face Blog",
@@ -11775,7 +11753,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://huggingface.co/blog/feed.xml",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Import AI (Jack Clark)",
@@ -11809,7 +11787,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.interconnects.ai/feed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Last Week in AI",
@@ -11841,7 +11819,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.latent.space/feed",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         },
         {
           "title": "Microsoft Research Blog",
@@ -11858,7 +11836,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.microsoft.com/en-us/research/feed/",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-14"
         },
         {
           "title": "MIT Technology Review AI",
@@ -11875,7 +11853,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-17"
         },
         {
           "title": "One Useful Thing (Ethan Mollick)",
@@ -11909,7 +11887,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://openai.com/news/rss.xml",
-          "last_item": "2026-12-11"
+          "last_item": "2026-12-18"
         },
         {
           "title": "Simon Willison's Weblog",
@@ -11926,7 +11904,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://simonwillison.net/atom/entries/",
-          "last_item": "2026-12-09"
+          "last_item": "2026-12-13"
         },
         {
           "title": "TechCrunch AI",
@@ -11943,7 +11921,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-19"
         },
         {
           "title": "The Decoder",
@@ -11960,7 +11938,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://the-decoder.com/feed/",
-          "last_item": "2026-12-13"
+          "last_item": "2026-12-20"
         },
         {
           "title": "The Verge AI",
@@ -11977,7 +11955,7 @@
           },
           "upstream_category": "Curated",
           "source_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-          "last_item": "2026-12-12"
+          "last_item": "2026-12-19"
         }
       ]
     }

@@ -37,12 +37,12 @@
 ## הקטלוג
 
 <!-- catalog:start -->
-**692 פידים מאומתים ב-18 מתוך 21 קטגוריות** (עודכן 2026-12-20; 233 פידים מהמקור נפסלו בבדיקה - הפירוט ב-[`FEEDS-STATUS.md`](FEEDS-STATUS.md)).
+**689 פידים מאומתים ב-18 מתוך 21 קטגוריות** (עודכן 2026-12-27; 236 פידים מהמקור נפסלו בבדיקה - הפירוט ב-[`FEEDS-STATUS.md`](FEEDS-STATUS.md)).
 
 | קטגוריה | פידים | קטגוריות במקור |
 |---|---|---|
 | חדשות ואקטואליה (News & Current Affairs) | 194 | News, כל קובצי המדינות, רשימה ידנית (curated.json) |
-| טכנולוגיה וגאדג'טים (Technology & Gadgets) | 100 | Tech, Android, Apple, Programming, Android Development, iOS Development, Web Development, UI - UX, Cyber security, רשימה ידנית (curated.json) |
+| טכנולוגיה וגאדג'טים (Technology & Gadgets) | 97 | Tech, Android, Apple, Programming, Android Development, iOS Development, Web Development, UI - UX, Cyber security, רשימה ידנית (curated.json) |
 | כלכלה ועסקים (Economy & Business) | 52 | Business & Economy, Startups, Personal finance, Cryptocurrency, רשימה ידנית (curated.json) |
 | ספורט (Sports) | 36 | Sports, Football, Cricket, Tennis, רשימה ידנית (curated.json) |
 | תרבות ופנאי (Culture & Entertainment) | 24 | Movies, Television, Books, History, Photography, רשימה ידנית (curated.json) |
@@ -164,7 +164,6 @@
 | [Latest And Breaking Hindi News Headlines, News In Hindi \| अमर उजाला हिंदी न्यूज़ \| - Amar Ujala](https://www.amarujala.com/rss/breaking-news.xml) | amarujala.com | hi | Country: India |
 | [NDTV News -   Topstories](https://feeds.feedburner.com/ndtvnews-top-stories) | ndtv.com | en | Country: India |
 | [OpIndia](https://feeds.feedburner.com/opindia) | opindia.com | en | Country: India |
-| [Scroll.in](http://feeds.feedburner.com/ScrollinArticles.rss) | scroll.in | en | Country: India |
 | [Swarajya](https://prod-qt-images.s3.amazonaws.com/production/swarajya/feed.xml) | swarajyamag.com | en | Country: India |
 | [TechGenyz](http://feeds.feedburner.com/techgenyz) | techgenyz.com | en | Country: India |
 | [The Hindu - Home](https://www.thehindu.com/feeder/default.rss) | thehindu.com | en | Country: India |
@@ -173,6 +172,7 @@
 | [ઈન્ડિયા \| દિવ્ય ભાસ્કર](https://www.divyabhaskar.co.in/rss-feed/1037/) | divyabhaskar.co.in | gu | Country: India |
 | [تابناک \| TABNAK](https://tabnak.ir/fa/rss/allnews) | tabnak.ir | fa | Country: Iran |
 | [خبرگزاری ایسنا \| صفحه اصلی \|  ISNA News Agency](https://www.isna.ir/rss) | isna.ir | fa | Country: Iran |
+| [خبرگزاری باشگاه خبرنگاران \| آخرین اخبار ایران و جهان \| YJC](https://www.yjc.ir/fa/rss/allnews) | yjc.ir | fa | Country: Iran |
 | [خبرگزاری خبرآنلاین - آخرین اخبار ایران و جهان \| Khabaronline](https://www.khabaronline.ir/rss) | khabaronline.ir | fa | Country: Iran |
 | [خبرگزاری مهر \| اخبار ایران و جهان \| Mehr News Agency](https://www.mehrnews.com/rss) | mehrnews.com | fa | Country: Iran |
 | [عصر ايران](https://www.asriran.com/fa/rss/allnews) | asriran.com | fa | Country: Iran |
@@ -269,7 +269,6 @@
 | [3DNews](https://3dnews.ru/news/rss/) | 3dnews.ru | ru | Curated |
 | [9to5Mac](https://9to5mac.com/feed/) | 9to5mac.com | en | Apple |
 | [Aitnews](https://aitnews.com/feed/) | aitnews.com | ar | Curated |
-| [Alberto De Bortoli](https://albertodebortoli.com/rss/) | albertodebortoli.com | en | iOS Development |
 | [Android](https://blog.google/products/android/rss) | blog.google | en | Android |
 | [Android](https://www.reddit.com/r/android/.rss) | reddit.com | en | Android |
 | [Android Authority](https://www.androidauthority.com/feed/) | androidauthority.com | en | Android |
@@ -294,7 +293,6 @@
 | [Cult of Mac](https://www.cultofmac.com/feed) | cultofmac.com | en | Apple |
 | [cybersecurity](https://www.reddit.com/r/cybersecurity/.rss) | reddit.com | en | Cyber security |
 | [cybersecurity \| TechCrunch](https://techcrunch.com/tag/cybersecurity/feed/) | techcrunch.com | en | Cyber security |
-| [Dan Lew Codes](https://blog.danlew.net/rss/) | blog.danlew.net | en | Android Development |
 | [Daring Fireball](https://daringfireball.net/feeds/main) | daringfireball.net | en | Apple |
 | [Darknet – Hacking Tools, Hacker News & Cyber Security](http://feeds.feedburner.com/darknethackers) | darknet.org.uk | en | Cyber security |
 | [David Walsh Blog](https://davidwalsh.name/feed) | davidwalsh.name | en | Web Development |
@@ -329,7 +327,6 @@
 | [NN/g latest articles and announcements](https://www.nngroup.com/feed/rss/) | nngroup.com | en | UI - UX |
 | [NYT > Technology](https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml) | nytimes.com | en | Tech |
 | [OS X Daily](http://feeds.feedburner.com/osxdaily) | osxdaily.com | en | Apple |
-| [overreacted — A blog by Dan Abramov](https://overreacted.io/rss.xml) | overreacted.io | en | Programming |
 | [Phandroid](http://feeds2.feedburner.com/AndroidPhoneFans) | phandroid.com | en | Android |
 | [ProAndroidDev - Medium](https://proandroiddev.com/feed) | proandroiddev.com | en | Android Development |
 | [programming](https://www.reddit.com/r/programming/.rss) | reddit.com | en | Programming |

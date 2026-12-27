@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>World RSS - News &amp; Current Affairs</title>
-    <dateCreated>2026-12-20</dateCreated>
+    <dateCreated>2026-12-27</dateCreated>
     <ownerName>israeli-rss-feeds</ownerName>
   </head>
   <body>
@@ -104,7 +104,6 @@
       <outline type="rss" text="Latest And Breaking Hindi News Headlines, News In Hindi | अमर उजाला हिंदी न्यूज़ | - Amar Ujala" title="Latest And Breaking Hindi News Headlines, News In Hindi | अमर उजाला हिंदी न्यूज़ | - Amar Ujala" xmlUrl="https://www.amarujala.com/rss/breaking-news.xml" htmlUrl="https://www.amarujala.com"/>
       <outline type="rss" text="NDTV News -   Topstories" title="NDTV News -   Topstories" xmlUrl="https://feeds.feedburner.com/ndtvnews-top-stories" htmlUrl="https://www.ndtv.com/"/>
       <outline type="rss" text="OpIndia" title="OpIndia" xmlUrl="https://feeds.feedburner.com/opindia" htmlUrl="https://www.opindia.com/"/>
-      <outline type="rss" text="Scroll.in" title="Scroll.in" xmlUrl="http://feeds.feedburner.com/ScrollinArticles.rss" htmlUrl="https://scroll.in"/>
       <outline type="rss" text="Swarajya" title="Swarajya" xmlUrl="https://prod-qt-images.s3.amazonaws.com/production/swarajya/feed.xml" htmlUrl="https://swarajyamag.com"/>
       <outline type="rss" text="TechGenyz" title="TechGenyz" xmlUrl="http://feeds.feedburner.com/techgenyz" htmlUrl="https://techgenyz.com"/>
       <outline type="rss" text="The Hindu - Home" title="The Hindu - Home" xmlUrl="https://www.thehindu.com/feeder/default.rss" htmlUrl="https://www.thehindu.com/"/>
@@ -113,7 +112,8 @@
       <outline type="rss" text="ઈન્ડિયા | દિવ્ય ભાસ્કર" title="ઈન્ડિયા | દિવ્ય ભાસ્કર" xmlUrl="https://www.divyabhaskar.co.in/rss-feed/1037/" htmlUrl="https://www.divyabhaskar.co.in/national/"/>
       <outline type="rss" text="تابناک | TABNAK" title="تابناک | TABNAK" xmlUrl="https://tabnak.ir/fa/rss/allnews" htmlUrl="https://tabnak.ir/"/>
       <outline type="rss" text="خبرگزاری ایسنا | صفحه اصلی |  ISNA News Agency" title="خبرگزاری ایسنا | صفحه اصلی |  ISNA News Agency" xmlUrl="https://www.isna.ir/rss" htmlUrl="https://www.isna.ir/rss"/>
-      <outline type="rss" text="خبرگزاری خبرآنلاین - آخرین اخبار ایران و جهان | Khabaronline" title="خبرگزاری خبرآنلاین - آخرین اخبار ایران و جهان | Khabaronline" xmlUrl="https://www.khabaronline.ir/rss" htmlUrl="https://www.khabaronline.ir/rss"/>
+      <outline type="rss" text="خبرگزاری باشگاه خبرنگاران | آخرین اخبار ایران و جهان | YJC" title="خبرگزاری باشگاه خبرنگاران | آخرین اخبار ایران و جهان | YJC" xmlUrl="https://www.yjc.ir/fa/rss/allnews" htmlUrl="https://www.yjc.ir"/>
+      <outline type="rss" text="خبرگزاری خبرآنلاین - آخرین اخبار ایران و جهان | Khabaronline" title="خبرگزاری خبرآنلاین - آخرین اخبار ایران و جهان | Khabaronline" xmlUrl="https://www.khabaronline.ir/rss" htmlUrl="https://www.khabaronline.ir"/>
       <outline type="rss" text="خبرگزاری مهر | اخبار ایران و جهان | Mehr News Agency" title="خبرگزاری مهر | اخبار ایران و جهان | Mehr News Agency" xmlUrl="https://www.mehrnews.com/rss" htmlUrl="https://www.mehrnews.com/rss"/>
       <outline type="rss" text="عصر ايران" title="عصر ايران" xmlUrl="https://www.asriran.com/fa/rss/allnews" htmlUrl="https://www.asriran.com"/>
       <outline type="rss" text="Adnkronos - ultimoratop" title="Adnkronos - ultimoratop" xmlUrl="http://rss.adnkronos.com/RSS_PrimaPagina.xml" htmlUrl="https://www.adnkronos.com"/>
